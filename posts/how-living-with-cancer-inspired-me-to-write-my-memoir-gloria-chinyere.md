@@ -1,0 +1,27 @@
+---
+title: How living with cancer inspired me to write my memoir – Gloria Chinyere Okwu
+kind: story
+date: ''
+date_display: ''
+city: lagos
+excerpt: The writer and cancer advocate on turning years of violence and illness into On Close Examination.
+image:
+  image: ''
+  caption: How living with cancer inspired me to write my memoir – Gloria Chinyere Okwu
+  credit: ''
+tags:
+- Conversations
+outlet: TheNEWS / P.M. News
+byline: Nehru Odeh
+source_url: ''
+recording_url: ''
+quote: I remember it was on this same stage two years ago that I came to talk about cancer.
+status: published
+order: 2
+---
+
+Gloria Chinyere Okwu, a writer, communications specialist and cancer advocate now living with stage four cancer, told an Aké audience how her memoir On Close Examination came to be. Published by Ouida Books in 2026, it traces years of domestic violence, first in her parents’ home and later in her marriage, and her long fight with cancer.
+
+She said the first nudge to write her own story came in 2009, but she did not think anyone would find it interesting. She began much later in a 60-leaf notebook, without a laptop, starting and stopping until the book finally took shape.
+
+It was her second time on the Aké stage: in 2024 she sat on a panel about cancer with Dr Olaokun Soyinka. This time she read from the memoir in a book chat with Hadiza Kere Abdulrahman on Saturday 21 November, and the reading moved the room.

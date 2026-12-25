@@ -1,0 +1,13 @@
+{
+  "name": "Gateway House",
+  "kind": "venue",
+  "city": "london",
+  "logo": {
+    "image": "",
+    "caption": "Gateway House",
+    "credit": ""
+  },
+  "url": "",
+  "blurb": "",
+  "order": 9
+}

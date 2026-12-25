@@ -1,0 +1,12 @@
+{
+  "city": "london",
+  "name": "Add-on: Eat the Book",
+  "includes": [
+    "Lunch from three chefs, with readings"
+  ],
+  "note": "Add to a day pass · Limited places",
+  "price_display": "£[price]",
+  "status": "placeholder",
+  "add_ons": [],
+  "order": 2
+}

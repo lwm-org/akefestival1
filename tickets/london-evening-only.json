@@ -1,0 +1,12 @@
+{
+  "city": "london",
+  "name": "Evening only",
+  "includes": [
+    "Word and Song: poetry and live music"
+  ],
+  "note": "Closes the day",
+  "price_display": "",
+  "status": "placeholder",
+  "add_ons": [],
+  "order": 3
+}

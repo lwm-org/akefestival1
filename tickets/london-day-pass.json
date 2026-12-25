@@ -1,0 +1,15 @@
+{
+  "city": "london",
+  "name": "Day pass",
+  "includes": [
+    "All book chats and panels",
+    "Word and Song evening"
+  ],
+  "note": "Early bird: £[price]",
+  "price_display": "£[price]",
+  "status": "placeholder",
+  "add_ons": [
+    "london-eat-the-book"
+  ],
+  "order": 1
+}

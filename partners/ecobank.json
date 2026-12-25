@@ -1,0 +1,13 @@
+{
+  "name": "Ecobank",
+  "kind": "partner",
+  "city": "lagos",
+  "logo": {
+    "image": "",
+    "caption": "Ecobank",
+    "credit": ""
+  },
+  "url": "",
+  "blurb": "",
+  "order": 7
+}

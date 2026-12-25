@@ -1,0 +1,13 @@
+{
+  "name": "British Council",
+  "kind": "partner",
+  "city": "lagos",
+  "logo": {
+    "image": "",
+    "caption": "British Council",
+    "credit": ""
+  },
+  "url": "",
+  "blurb": "",
+  "order": 3
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Sterling Bank",
+  "kind": "partner",
+  "city": "both",
+  "logo": {
+    "image": "",
+    "caption": "Sterling Bank",
+    "credit": ""
+  },
+  "url": "",
+  "blurb": "",
+  "order": 2
+}

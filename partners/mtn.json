@@ -1,0 +1,13 @@
+{
+  "name": "MTN",
+  "kind": "partner",
+  "city": "lagos",
+  "logo": {
+    "image": "",
+    "caption": "MTN",
+    "credit": ""
+  },
+  "url": "",
+  "blurb": "",
+  "order": 5
+}

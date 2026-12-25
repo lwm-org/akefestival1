@@ -1,0 +1,13 @@
+{
+  "city": "london",
+  "name": "Groups and book clubs",
+  "includes": [
+    "Book clubs, schools",
+    "Groups of 10 or more"
+  ],
+  "note": "Ask us",
+  "price_display": "",
+  "status": "enquire",
+  "add_ons": [],
+  "order": 4
+}
