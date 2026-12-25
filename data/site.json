@@ -1,0 +1,383 @@
+{
+  "name": "Aké Arts & Book Festival · Lagos and London",
+  "short_name": "Aké Arts & Book Festival",
+  "tab_title_pattern": "{page name} · Aké Arts & Book Festival",
+  "seo_description": "The Aké Arts & Book Festival: Aké Lagos (14th edition, Native Intelligence, 19–21 November 2026) and Aké London on Saturday 3 July 2027 at Gateway House, Woolwich.",
+  "welcome_lines": [
+    "Welcome to",
+    "AKÉ",
+    "ARTS & BOOK FESTIVAL"
+  ],
+  "logo": "/images/brand/ake-festival-white.png",
+  "topbar": {
+    "logo_label_lagos": "Aké Arts & Book Festival, home",
+    "logo_label_london": "Aké London, home",
+    "city_switcher_label": "Festivals: Aké Lagos · London, 3 July 2027",
+    "cart_label": "Your cart, {count} item(s)",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "london_cta": "Get tickets"
+  },
+  "footer": {
+    "newsletter": {
+      "title": "Newsletter",
+      "lead": "Stay close to the story.",
+      "body": "Festival news, dates and early bird reminders, a few times a year. Nothing else.",
+      "fields": [
+        {
+          "name": "first_name",
+          "label": "First name",
+          "placeholder": "Your first name"
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "placeholder": "you@example.com"
+        }
+      ],
+      "options": {
+        "label": "Send me news about:",
+        "choices": [
+          "Lagos",
+          "London",
+          "Both"
+        ]
+      },
+      "button": "Sign up"
+    },
+    "follow_label": "Follow Aké",
+    "social": [
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/akefestival/",
+        "label": "Instagram"
+      },
+      {
+        "name": "X",
+        "url": "https://twitter.com/akefestival",
+        "label": "X"
+      },
+      {
+        "name": "Facebook",
+        "url": "https://www.facebook.com/AkeFestival/",
+        "label": "Facebook"
+      },
+      {
+        "name": "YouTube",
+        "url": "https://www.youtube.com/@AkefestivalOrg/",
+        "label": "YouTube"
+      },
+      {
+        "name": "WhatsApp",
+        "url": "",
+        "label": "Chat with the Book Buzz Foundation on WhatsApp"
+      },
+      {
+        "name": "TikTok",
+        "url": "",
+        "label": "TikTok"
+      }
+    ],
+    "columns": [
+      {
+        "title": "Aké Lagos",
+        "links": [
+          {
+            "label": "Aké Lagos",
+            "href": "/lagos"
+          },
+          {
+            "label": "What’s On",
+            "href": "/lagos/whats-on"
+          },
+          {
+            "label": "Register",
+            "href": "/lagos/register"
+          },
+          {
+            "label": "Past festivals",
+            "href": "/lagos/past-festivals"
+          }
+        ]
+      },
+      {
+        "title": "Aké London",
+        "links": [
+          {
+            "label": "Aké London",
+            "href": "/london"
+          }
+        ]
+      },
+      {
+        "title": "About",
+        "links": [
+          {
+            "label": "About Us",
+            "href": "/about"
+          },
+          {
+            "label": "Contact",
+            "href": "/about#contact"
+          },
+          {
+            "label": "Partners",
+            "href": "/about#partners"
+          },
+          {
+            "label": "Press",
+            "href": "/media/press"
+          },
+          {
+            "label": "Privacy policy",
+            "href": "/privacy"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Book Buzz Foundation · Aké Arts & Book Festival",
+    "back_to_top": "Back to top"
+  },
+  "on_this_page": {
+    "title": "On this page",
+    "back_to_top": "Back to top",
+    "coming_soon_pattern": "{button}: coming soon",
+    "soon": "Soon"
+  },
+  "labels": {
+    "photo_credit": "Photo: {credit}",
+    "watch_on_youtube_caption": "Watch on YouTube: {caption}",
+    "open_photo": "Open this photo",
+    "photo_alt_default": "A photo from Aké Festival",
+    "you_are_here": "You are here",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "back_to_top": "Back to top",
+    "order_statuses": [
+      "Awaiting payment",
+      "Paid",
+      "Payment failed",
+      "Abandoned",
+      "Packed",
+      "Shipped",
+      "Ready to collect",
+      "Completed",
+      "Refunded"
+    ],
+    "lagos_subpage_header": {
+      "kicker": "{page} · Aké Lagos",
+      "line": "14th Aké Festival · 19–21 November 2026",
+      "breadcrumb": "You are here: Aké Lagos › {page}"
+    },
+    "book_popup": {
+      "kicker": "Aké {year} · Festival book",
+      "by": "by {author}",
+      "discussed_at": "Discussed at {session}",
+      "hosted_by": "Hosted by {host}",
+      "watch": "Watch the book chat",
+      "previous": "Previous book",
+      "next": "Next book",
+      "close": "Close"
+    },
+    "guest_popup": {
+      "kicker": "{role} · Aké 2026",
+      "book": "Book",
+      "line_guest": "{name} joined the 2026 festival as a guest in the session below.",
+      "line_host": "{name} joined the 2026 festival as the host of the session below.",
+      "line_performer": "{name} joined the 2026 festival as the performer in the session below.",
+      "watch": "Watch the session",
+      "watch_note": "On our YouTube channel",
+      "previous": "Previous guest",
+      "next": "Next guest",
+      "close": "Close"
+    },
+    "photo_viewer": {
+      "position": "Photo {n} of {total}: {caption}",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "close": "Close the gallery"
+    },
+    "recordings": {
+      "year_line": "Aké Lagos {year} · {n} recording(s) · The {year} playlist",
+      "not_yet": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet.",
+      "event_types": [
+        "All",
+        "Bookchats",
+        "Panel discussions",
+        "Film",
+        "Poetry",
+        "Music",
+        "Interviews"
+      ],
+      "watch": "Watch on YouTube",
+      "show_all": "Show all {n}",
+      "show_fewer": "Show fewer",
+      "editor_note": "The recording titles come straight from the YouTube playlists, so they are not listed here. Change them on YouTube if needed."
+    },
+    "session": {
+      "watch": "Watch the recording",
+      "watch_note": "On our YouTube channel",
+      "empty_title": "To be added",
+      "empty_body": "A session from the 2026 programme"
+    },
+    "story": {
+      "breadcrumb": "You are here: News · {n} min read",
+      "summary_note": "This is a summary. Read the full story from the outlets that ran it",
+      "read_on": "Read it on {outlet}",
+      "watch": "Watch the session",
+      "watch_note": "The full recording on Aké’s YouTube channel",
+      "tags": "Tags",
+      "related": "Related",
+      "more": "More stories",
+      "newer": "Newer",
+      "all": "All news",
+      "older": "Older",
+      "share": "Share this story",
+      "share_targets": [
+        "X",
+        "Facebook",
+        "WhatsApp",
+        "LinkedIn"
+      ],
+      "copy_link": "Copy link",
+      "link_copied": "Link copied",
+      "card_labels": {
+        "series": "Ten Questions",
+        "dateline": "{city}: {date}",
+        "byline": "by the Aké team",
+        "layout": "See the layout"
+      }
+    },
+    "interview_card": {
+      "year": "Aké {year}",
+      "kind": "Interview",
+      "length": "{n} min",
+      "on": "On",
+      "with": "With",
+      "topics": "Topics",
+      "watch": "Watch the interview"
+    },
+    "socials_feed": {
+      "title": "On our socials",
+      "follow": "Follow",
+      "platform": "Platform",
+      "platforms": [
+        "All",
+        "Instagram",
+        "TikTok",
+        "Facebook",
+        "X"
+      ],
+      "view_on": "View on {platform}",
+      "latest_on": "Latest on {platform}",
+      "see_posts": "See the posts",
+      "today": "Today",
+      "days_ago": "{n}d ago"
+    },
+    "review": {
+      "cover": "Aké Review {year}, {price}",
+      "add": "Add to cart",
+      "added": "Added to your cart",
+      "strip": [
+        "Aké Review",
+        "New writing",
+        "Art",
+        "Back issues",
+        "Since 2014"
+      ],
+      "issue_tab_title": "Aké Review {year}",
+      "past_issues": "Past issues",
+      "inside": "Inside",
+      "also": "Also in this issue",
+      "delivery_note": "Delivered in Nigeria, or collect your copy at Aké Lagos or Aké London.",
+      "description_pattern": "{volume} of Aké Review, the official journal of the Aké Arts and Book Festival, published in {year}.",
+      "description_tails": {
+        "interview": "The cover story is an interview with {name}.",
+        "quote": "This issue is {quote}.",
+        "guide": "It carries the festival guide alongside new writing and art."
+      }
+    },
+    "gallery": {
+      "year_tile": "{n} recordings",
+      "archive": "Archive",
+      "events_in_pictures": "{n} event(s) in pictures",
+      "year_tab_title": "Aké {year} · Gallery",
+      "breadcrumb": "You are here: Media › Gallery",
+      "year_not_online": "Photos from Aké {year} aren’t online yet.",
+      "watch_recordings": "Watch the {year} recordings.",
+      "event_title": "{event} at Aké {year}",
+      "other_years": "Other years",
+      "newer": "Newer",
+      "older": "Older",
+      "photos": "Photos",
+      "city": "Aké Lagos",
+      "photo_n": "Photo {n}",
+      "coming_soon": "photos coming soon",
+      "all_photos": "All photos",
+      "previous": "Previous photo",
+      "next": "Next photo",
+      "close": "Close the photos"
+    },
+    "product": {
+      "breadcrumb": "Shop › {category} › {product} · Aké Arts & Book Festival",
+      "pictures": [
+        "Front",
+        "Back",
+        "Close-up",
+        "Photo",
+        "Cover"
+      ],
+      "colour": "Colour",
+      "size": "Size (Unisex, UK)",
+      "choose_size_first": "Choose a size first.",
+      "size_guide": "Size guide",
+      "size_guide_columns": [
+        "Size",
+        "Chest (cm)",
+        "Length (cm)"
+      ],
+      "add": "Add to cart",
+      "price": "{price}",
+      "added": "Added to your cart",
+      "free_delivery_lagos": "Free delivery in Nigeria on orders over {amount}",
+      "free_delivery_london": "Free delivery in the UK on orders over {amount}",
+      "collect": "or collect at the festival",
+      "details": "Details",
+      "supports": "Every sale supports Book Buzz Foundation, the non-profit behind Aké.",
+      "more": "More from Aké",
+      "whole_shop": "The whole shop"
+    },
+    "cart_drawer": {
+      "title": "Your cart",
+      "close": "Close the cart",
+      "empty_title": "Your cart is empty",
+      "empty_body": "Tees, mugs, bottles, key holders and every issue of Aké Review.",
+      "empty_button": "Go to the shop",
+      "remove": "Remove",
+      "one_more": "One more {item}",
+      "one_fewer": "One fewer {item}",
+      "free_delivery_gap_lagos": "Add {amount} more for free delivery in Nigeria",
+      "free_delivery_gap_london": "Add {amount} more for free delivery in the UK",
+      "free_delivery_reached": "Your order has free delivery",
+      "subtotal": "Subtotal",
+      "delivery_note": "Delivery is worked out at checkout.",
+      "buttons": [
+        "Checkout",
+        "View cart",
+        "Keep shopping"
+      ]
+    }
+  },
+  "not_found": {
+    "tab_title": "Page not found · Aké Arts & Book Festival",
+    "title": "We couldn’t find that page",
+    "body": "It may have moved, or the address may have a typo. Everything is still a click away.",
+    "links": [
+      {
+        "label": "Go to the homepage",
+        "href": "/"
+      }
+    ]
+  }
+}

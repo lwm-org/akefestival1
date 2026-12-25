@@ -1,0 +1,77 @@
+{
+  "shops": [
+    {
+      "id": "lagos",
+      "label": "Shop Aké Lagos",
+      "currency": "NGN",
+      "note": "Prices in naira · delivery in Nigeria or collect at Aké Lagos",
+      "collect_label": "Collect at Aké Lagos",
+      "free_delivery_from": 3000000,
+      "pay_note": "Paid securely in naira through Paystack (card, bank transfer or USSD; cards from abroad work too). Orders are packed by the Aké team in Lagos."
+    },
+    {
+      "id": "london",
+      "label": "Shop Aké London",
+      "currency": "GBP",
+      "note": "Prices in pounds · collect at Aké London, 3 July 2027",
+      "collect_label": "Collect at Aké London",
+      "free_delivery_from": 6000,
+      "pay_note": "Paid securely in pounds once Shop Aké London’s payment is switched on. Orders are packed by the Aké London team."
+    }
+  ],
+  "choose_label": "Choose a shop:",
+  "filter_label": "Filter the shop:",
+  "filters": [
+    {
+      "label": "All",
+      "value": "all"
+    },
+    {
+      "label": "T-shirts",
+      "value": "tee"
+    },
+    {
+      "label": "Mugs",
+      "value": "mug"
+    },
+    {
+      "label": "Water bottles",
+      "value": "bottle"
+    },
+    {
+      "label": "Key holders",
+      "value": "keyholder"
+    },
+    {
+      "label": "Aké Review",
+      "value": "review"
+    }
+  ],
+  "sort_label": "Sort:",
+  "sorts": [
+    {
+      "label": "Featured",
+      "value": "featured"
+    },
+    {
+      "label": "Price, low to high",
+      "value": "price_asc"
+    },
+    {
+      "label": "Price, high to low",
+      "value": "price_desc"
+    }
+  ],
+  "card_buttons": {
+    "choose_size": "Choose size",
+    "add": "Add to cart",
+    "colours": "{product} colours"
+  },
+  "price_note": "Prices are placeholders for Aké to confirm. London prices in pounds are worked out from the naira price for now.",
+  "free_delivery_note": "Free delivery from ₦30,000 (Lagos shop) and £60 (London shop).",
+  "review_product": {
+    "name": "Aké Review {year}",
+    "label": "Latest issue",
+    "description": "{volume} of the festival’s journal of new writing and art."
+  }
+}

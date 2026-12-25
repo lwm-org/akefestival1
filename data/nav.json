@@ -1,0 +1,504 @@
+{
+  "lagos_menu": [
+    {
+      "label": "Festivals",
+      "href": "",
+      "description": "",
+      "children": [
+        {
+          "label": "Aké Lagos",
+          "href": "/lagos",
+          "description": "",
+          "children": [
+            {
+              "label": "Theme",
+              "href": "/lagos/theme",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Programme",
+              "href": "/lagos/programme",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Venue",
+              "href": "/lagos/venue",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Guests",
+              "href": "/lagos/guests",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "What’s On",
+              "href": "/lagos/whats-on",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Apply",
+              "href": "/lagos/apply",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Volunteering",
+              "href": "/lagos/apply/volunteering",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Vendors",
+              "href": "/lagos/apply/vendors",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Partners",
+              "href": "/lagos/partners",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Media",
+              "href": "/media",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "News",
+              "href": "/lagos/news",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Merch",
+              "href": "/merch",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Past festivals",
+              "href": "/lagos/past-festivals",
+              "description": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "label": "Aké London",
+          "href": "/london",
+          "description": "",
+          "children": [
+            {
+              "label": "Programme",
+              "href": "/london/programme",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Guests",
+              "href": "/london/guests",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "What’s On",
+              "href": "/london#whats-on",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Apply",
+              "href": "/london/apply",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Volunteering",
+              "href": "/london/apply/volunteering",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Vendors",
+              "href": "/london/apply/vendors",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Partners",
+              "href": "/london/partners",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Media",
+              "href": "/london/media",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Press Pass",
+              "href": "/media/press#press-pass",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "News",
+              "href": "/london/news",
+              "description": "",
+              "children": []
+            },
+            {
+              "label": "Merch",
+              "href": "/london/merch",
+              "description": "",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Aké Review",
+      "href": "/review",
+      "description": "",
+      "children": []
+    },
+    {
+      "label": "Media",
+      "href": "/media",
+      "description": "",
+      "children": [
+        {
+          "label": "Gallery",
+          "href": "/media/gallery",
+          "description": "Photos from the festival",
+          "children": []
+        },
+        {
+          "label": "Watch on demand",
+          "href": "/media/watch",
+          "description": "Recorded sessions, free to watch",
+          "children": []
+        },
+        {
+          "label": "Press",
+          "href": "/media/press",
+          "description": "Releases, logos, photos and press passes",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "News",
+      "href": "/news",
+      "description": "",
+      "children": []
+    },
+    {
+      "label": "Shop",
+      "href": "/shop",
+      "description": "",
+      "children": []
+    },
+    {
+      "label": "About Us",
+      "href": "/about",
+      "description": "",
+      "children": [
+        {
+          "label": "Book Buzz Foundation",
+          "href": "/about#book-buzz-foundation",
+          "description": "The non-profit that organises Aké",
+          "children": []
+        },
+        {
+          "label": "Team",
+          "href": "/about#team",
+          "description": "The people who make Aké happen",
+          "children": []
+        },
+        {
+          "label": "Partners",
+          "href": "/about#partners",
+          "description": "The organisations behind the festival",
+          "children": []
+        },
+        {
+          "label": "Contact",
+          "href": "/about#contact",
+          "description": "Write to the Aké team",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "london_menu": [
+    {
+      "label": "About the day",
+      "href": "/london",
+      "description": "",
+      "children": [
+        {
+          "label": "About the day",
+          "href": "/london",
+          "description": "Saturday 3 July 2027, Gateway House",
+          "children": []
+        },
+        {
+          "label": "Programme",
+          "href": "/london/programme",
+          "description": "The day, 09:00 to 21:00",
+          "children": []
+        },
+        {
+          "label": "Eat the Book",
+          "href": "/london/eat-the-book",
+          "description": "Dishes from African novels, at lunch",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Media",
+      "href": "/london/media",
+      "description": "",
+      "children": [
+        {
+          "label": "Gallery",
+          "href": "/media/gallery",
+          "description": "Photos from the festival",
+          "children": []
+        },
+        {
+          "label": "Press",
+          "href": "/media/press",
+          "description": "Releases, logos, photos and press passes",
+          "children": []
+        },
+        {
+          "label": "FAQs",
+          "href": "/media/press#faq",
+          "description": "Questions from the press",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "News",
+      "href": "/london/news",
+      "description": "",
+      "children": [
+        {
+          "label": "News",
+          "href": "/london/news",
+          "description": "Stories from the festival",
+          "children": []
+        },
+        {
+          "label": "Social media",
+          "href": "/news#socials",
+          "description": "The latest from @akefestival",
+          "children": []
+        }
+      ]
+    },
+    {
+      "label": "Shop",
+      "href": "/london/shop",
+      "description": "",
+      "children": []
+    },
+    {
+      "label": "About Us",
+      "href": "/london/about",
+      "description": "",
+      "children": [
+        {
+          "label": "About Aké Festival",
+          "href": "/london/about",
+          "description": "Who we are and what we do",
+          "children": []
+        },
+        {
+          "label": "Team",
+          "href": "/london/about#team",
+          "description": "The people who make Aké happen",
+          "children": []
+        },
+        {
+          "label": "Partners",
+          "href": "/london/partners",
+          "description": "The organisations behind the festival",
+          "children": []
+        },
+        {
+          "label": "Contact us",
+          "href": "/london/about#contact",
+          "description": "Write to the Aké team",
+          "children": []
+        }
+      ]
+    }
+  ],
+  "shop_categories": [
+    {
+      "label": "T-shirts",
+      "href": "/shop?filter=tee",
+      "description": "Aké festival tees",
+      "children": []
+    },
+    {
+      "label": "Key holders",
+      "href": "/shop?filter=keyholder",
+      "description": "Aké key holders",
+      "children": []
+    },
+    {
+      "label": "Mugs",
+      "href": "/shop?filter=mug",
+      "description": "Aké mugs",
+      "children": []
+    },
+    {
+      "label": "Water bottles",
+      "href": "/shop?filter=bottle",
+      "description": "Aké water bottles",
+      "children": []
+    }
+  ],
+  "festivals_panel": {
+    "lagos": {
+      "kicker": "Aké Lagos",
+      "title": "Every November · Lagos, Nigeria",
+      "lines": [
+        "14th edition · 19–21 November 2026 · Native Intelligence"
+      ],
+      "cta": {
+        "label": "Past festivals",
+        "href": "/lagos/past-festivals"
+      }
+    },
+    "london": {
+      "kicker": "Aké London",
+      "title": "3 July 2027 · Gateway House, Woolwich",
+      "lines": [
+        "Saturday 3 July 2027 · 09:00 to 21:00 · Woolwich"
+      ],
+      "cta": {
+        "label": "Get tickets",
+        "href": "/london/tickets"
+      }
+    },
+    "columns": [
+      {
+        "title": "The festival",
+        "links": [
+          {
+            "label": "Theme",
+            "href": "/lagos/theme"
+          },
+          {
+            "label": "Programme",
+            "href": "/lagos/programme"
+          },
+          {
+            "label": "Venue",
+            "href": "/lagos/venue"
+          },
+          {
+            "label": "Guests",
+            "href": "/lagos/guests"
+          },
+          {
+            "label": "What’s On",
+            "href": "/lagos/whats-on"
+          },
+          {
+            "label": "Past festivals",
+            "href": "/lagos/past-festivals"
+          }
+        ]
+      },
+      {
+        "title": "Take part",
+        "links": [
+          {
+            "label": "Apply",
+            "href": "/lagos/apply"
+          },
+          {
+            "label": "Partners",
+            "href": "/lagos/partners"
+          }
+        ]
+      },
+      {
+        "title": "Follow along",
+        "links": [
+          {
+            "label": "Media",
+            "href": "/media"
+          },
+          {
+            "label": "News",
+            "href": "/news"
+          },
+          {
+            "label": "Merch",
+            "href": "/merch"
+          }
+        ]
+      }
+    ]
+  },
+  "london_submenu": [
+    {
+      "label": "About the day",
+      "href": "/london"
+    },
+    {
+      "label": "Tickets",
+      "href": "/london/tickets"
+    },
+    {
+      "label": "Eat the Book",
+      "href": "/london/eat-the-book"
+    },
+    {
+      "label": "Programme",
+      "href": "/london/programme"
+    },
+    {
+      "label": "Guests",
+      "href": "/london/guests"
+    },
+    {
+      "label": "Partners",
+      "href": "/london/partners"
+    }
+  ],
+  "mobile_card": {
+    "badge": "New",
+    "title": "Aké London",
+    "lines": [
+      "3 July 2027",
+      "Gateway House, Woolwich"
+    ],
+    "cta": {
+      "label": "Get tickets",
+      "href": "/london/tickets"
+    }
+  },
+  "phone_bottom_bar": {
+    "label": "Get tickets for Aké London",
+    "href": "/london/tickets"
+  }
+}
