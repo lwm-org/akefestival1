@@ -1,0 +1,50 @@
+{
+  "name": "Aké Classic Tee",
+  "slug": "ake-classic-tee",
+  "category": "tee",
+  "price_ngn_minor": 1000000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Black",
+    "White",
+    "Aké red"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "label": "Bestseller",
+  "description": "The festival shirt: soft cotton with the Aké rings and wordmark embroidered small on the chest.",
+  "details": [
+    "100% cotton, mid-weight",
+    "Embroidered chest logo",
+    "Regular fit",
+    "Machine wash cold, inside out"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Classic Tee: Front",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké Classic Tee: Back",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké Classic Tee: Close-up",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 1
+}

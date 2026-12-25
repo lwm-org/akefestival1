@@ -1,0 +1,30 @@
+{
+  "name": "Aké Steel Water Bottle",
+  "slug": "ake-steel-water-bottle",
+  "category": "bottle",
+  "price_ngn_minor": 1200000,
+  "price_gbp_minor": null,
+  "colours": [],
+  "sizes": [],
+  "label": "Bestseller",
+  "description": "A double-walled steel bottle that keeps water cold through a full day of sessions.",
+  "details": [
+    "Stainless steel, 750 ml",
+    "Double-walled: cold for 24 hours",
+    "Leak-proof screw cap",
+    "Hand wash"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Steel Water Bottle: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 8
+}

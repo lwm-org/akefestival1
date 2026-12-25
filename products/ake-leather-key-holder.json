@@ -1,0 +1,31 @@
+{
+  "name": "Aké Leather Key Holder",
+  "slug": "ake-leather-key-holder",
+  "category": "keyholder",
+  "price_ngn_minor": 500000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Tan"
+  ],
+  "sizes": [],
+  "label": "",
+  "description": "A leather tag with the Aké wordmark pressed in, that wears in the longer you carry it.",
+  "details": [
+    "Leather tag, 8 cm",
+    "Debossed wordmark",
+    "Brass ring"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Leather Key Holder: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 11
+}

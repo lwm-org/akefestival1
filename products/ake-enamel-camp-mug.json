@@ -1,0 +1,31 @@
+{
+  "name": "Aké Enamel Camp Mug",
+  "slug": "ake-enamel-camp-mug",
+  "category": "mug",
+  "price_ngn_minor": 850000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Navy"
+  ],
+  "sizes": [],
+  "label": "",
+  "description": "A light enamel mug with a steel rim: for the festival grounds, the garden and the road.",
+  "details": [
+    "Enamel on steel, 350 ml",
+    "Steel rim",
+    "Hand wash"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Enamel Camp Mug: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 7
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Aké Wordmark Tee",
+  "slug": "ake-wordmark-tee",
+  "category": "tee",
+  "price_ngn_minor": 1100000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Bone",
+    "Orange"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "label": "",
+  "description": "The full Aké Arts & Book Festival mark across the chest.",
+  "details": [
+    "Front print: Aké Arts & Book Festival",
+    "Regular fit",
+    "Machine wash cold, inside out"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Wordmark Tee: Front",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké Wordmark Tee: Back",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké Wordmark Tee: Close-up",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 4
+}

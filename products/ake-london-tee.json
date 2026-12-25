@@ -1,0 +1,47 @@
+{
+  "name": "Aké London Tee",
+  "slug": "ake-london-tee",
+  "category": "tee",
+  "price_ngn_minor": 1200000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Logo blue"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "label": "New",
+  "description": "Made for the first Aké London: Saturday 3 July 2027, Gateway House, Woolwich.",
+  "details": [
+    "Front print: Aké London, 3 July 2027",
+    "Regular fit",
+    "Machine wash cold, inside out"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké London Tee: Front",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké London Tee: Back",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Aké London Tee: Close-up",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 3
+}

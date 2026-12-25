@@ -1,0 +1,29 @@
+{
+  "name": "Aké Logo Mug",
+  "slug": "ake-logo-mug",
+  "category": "mug",
+  "price_ngn_minor": 750000,
+  "price_gbp_minor": null,
+  "colours": [],
+  "sizes": [],
+  "label": "",
+  "description": "A ceramic mug for the long read: the Aké rings on one side, the wordmark on the other.",
+  "details": [
+    "Ceramic, 330 ml",
+    "Printed both sides",
+    "Dishwasher and microwave safe"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Logo Mug: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 5
+}

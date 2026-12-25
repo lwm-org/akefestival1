@@ -1,0 +1,47 @@
+{
+  "name": "Native Intelligence Tee",
+  "slug": "native-intelligence-tee",
+  "category": "tee",
+  "price_ngn_minor": 1200000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Sand"
+  ],
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "label": "2026 theme",
+  "description": "The 2026 theme, printed large: for readers who keep deep reading, memory and original thought close.",
+  "details": [
+    "Front print: Native Intelligence, Aké 2026",
+    "Relaxed fit",
+    "Machine wash cold, inside out"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Native Intelligence Tee: Front",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Native Intelligence Tee: Back",
+      "credit": ""
+    },
+    {
+      "image": "",
+      "caption": "Native Intelligence Tee: Close-up",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 2
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Aké Rings Key Holder",
+  "slug": "ake-rings-key-holder",
+  "category": "keyholder",
+  "price_ngn_minor": 350000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Orange"
+  ],
+  "sizes": [],
+  "label": "",
+  "description": "The three Aké rings in acrylic, on a steel ring: a small piece of the festival for your keys.",
+  "details": [
+    "Acrylic, 5 cm",
+    "Steel split ring",
+    "Printed both sides"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Rings Key Holder: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 10
+}

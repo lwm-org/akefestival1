@@ -1,0 +1,32 @@
+{
+  "name": "Aké Sports Bottle",
+  "slug": "ake-sports-bottle",
+  "category": "bottle",
+  "price_ngn_minor": 800000,
+  "price_gbp_minor": null,
+  "colours": [
+    "Orange",
+    "Logo blue"
+  ],
+  "sizes": [],
+  "label": "",
+  "description": "A light, BPA-free bottle with a flip spout, made for festival days in the Lagos heat.",
+  "details": [
+    "BPA-free plastic, 600 ml",
+    "Flip-top spout",
+    "Dishwasher safe (top rack)"
+  ],
+  "images": [
+    {
+      "image": "",
+      "caption": "Aké Sports Bottle: Photo",
+      "credit": ""
+    }
+  ],
+  "shops": [
+    "lagos",
+    "london"
+  ],
+  "featured": false,
+  "order": 9
+}
