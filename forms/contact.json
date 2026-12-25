@@ -1,0 +1,105 @@
+{
+  "id": "contact",
+  "title": "Contact us",
+  "fields": [
+    {
+      "name": "name",
+      "label": "Name",
+      "placeholder": "Your name",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "about",
+      "label": "About",
+      "placeholder": "",
+      "type": "select",
+      "options": [
+        "Aké Lagos",
+        "Aké London",
+        "Partnership",
+        "Press",
+        "Stands and vendors"
+      ],
+      "required": true
+    },
+    {
+      "name": "message",
+      "label": "Message",
+      "placeholder": "How can we help?",
+      "type": "textarea",
+      "options": [],
+      "required": true
+    }
+  ],
+  "button": "Send message",
+  "messages": {
+    "under_form": {
+      "sending": "Sending…",
+      "sent": "Thanks, {first name}. We’ve got your message and sent a copy to {email}.",
+      "not_connected": "Thanks, {first name}. This form isn’t connected yet, so nothing was sent."
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "You’ve sent this form a few times already. Please try again in an hour, or email office@akefestival.org.",
+      "about": "Please choose what your message is about.",
+      "message": "Please write a message.",
+      "message_too_long": "Please keep your message under 5,000 characters.",
+      "failed": "Sorry, something went wrong and your message wasn’t sent. Please try again in a moment, or email office@akefestival.org."
+    },
+    "success_popup": {
+      "kicker": "Message sent",
+      "title": "Thank you, {first name}. Now check your email.",
+      "body": "We’ve sent a confirmation to {email}",
+      "summary": {
+        "title": "Your message",
+        "fields": [
+          "About",
+          "Message"
+        ]
+      },
+      "items": [
+        {
+          "title": "Look for our email",
+          "body": "A copy of your message is on its way. Not there in a few minutes? Check spam or promotions and mark us as safe."
+        },
+        {
+          "title": "We’ll reply to that address",
+          "body": "Someone from the Aké team reads every message, usually within a few working days."
+        },
+        {
+          "title": "Anything urgent?",
+          "body": "Write to office@akefestival.org and mention the website form."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Explore the festival",
+          "href": "/"
+        },
+        {
+          "label": "Done"
+        },
+        {
+          "label": "Close"
+        }
+      ]
+    }
+  }
+}

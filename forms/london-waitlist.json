@@ -1,0 +1,94 @@
+{
+  "id": "london-waitlist",
+  "title": "The waitlist",
+  "fields": [
+    {
+      "name": "first_name",
+      "label": "First name",
+      "placeholder": "Your first name",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "interest",
+      "label": "I’m interested in:",
+      "placeholder": "",
+      "type": "radio",
+      "options": [
+        "London",
+        "Lagos",
+        "Both"
+      ],
+      "required": true
+    }
+  ],
+  "button": "Sign up",
+  "messages": {
+    "under_form": {
+      "sending": "Sending…",
+      "sent": "Thanks, {first name}. You’re on the list, and we’ve emailed {email}.",
+      "not_connected": "Thanks, {first name}. This form isn’t connected yet, so nothing was sent."
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "You’ve sent this form a few times already. Please try again in an hour, or email office@akefestival.org.",
+      "interest": "Please choose London, Lagos or Both.",
+      "failed": "Sorry, something went wrong and you weren’t signed up. Please try again in a moment, or email office@akefestival.org."
+    },
+    "success_popup": {
+      "kicker": "You’re on the waitlist",
+      "title": "You’re on the list, {first name}. Now check your email.",
+      "body": "",
+      "summary": {
+        "title": "Your sign-up",
+        "fields": [
+          "Name",
+          "Interested in"
+        ]
+      },
+      "items": [
+        {
+          "title": "Look for our email",
+          "body": "Your confirmation is on its way. Not there in a few minutes? Check spam or promotions, so the line-up news finds you."
+        },
+        {
+          "title": "What you’ll hear about",
+          "body": "The line-up as soon as it’s announced, and a reminder before early bird prices end."
+        },
+        {
+          "title": "Leave whenever you like",
+          "body": "Every email we send has an unsubscribe link at the bottom: one click and you’re off the list."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Add 3 July to calendar"
+        },
+        {
+          "label": "Done"
+        }
+      ],
+      "graphic": [
+        "AKÉ",
+        "LONDON",
+        "3 JULY"
+      ]
+    }
+  }
+}

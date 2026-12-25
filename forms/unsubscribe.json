@@ -1,0 +1,67 @@
+{
+  "id": "unsubscribe",
+  "title": "Unsubscribe",
+  "fields": [
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "reason",
+      "label": "Tell us why (optional)",
+      "placeholder": "",
+      "type": "radio",
+      "options": [
+        "Too many emails",
+        "Not relevant to me",
+        "I never signed up",
+        "Something else"
+      ],
+      "required": false
+    }
+  ],
+  "button": "Unsubscribe",
+  "messages": {
+    "under_form": {
+      "sending": "Sending…",
+      "sent": "",
+      "not_connected": "Thanks, {first name}. This form isn’t connected yet, so nothing was sent."
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "You’ve sent this form a few times already. Please try again in an hour, or email office@akefestival.org."
+    },
+    "success_popup": {
+      "kicker": "",
+      "title": "You’ve been unsubscribed",
+      "body": "{email} won’t get the Aké newsletter any more.",
+      "items": [
+        {
+          "title": "",
+          "body": "You can still follow the festival on our News page."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Go to News",
+          "href": "/news"
+        },
+        {
+          "label": "Unsubscribed by mistake? Sign up again",
+          "href": "/#newsletter"
+        }
+      ]
+    }
+  }
+}

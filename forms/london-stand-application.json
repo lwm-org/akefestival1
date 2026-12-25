@@ -1,0 +1,93 @@
+{
+  "id": "london-stand-application",
+  "title": "Stands and vendors",
+  "fields": [
+    {
+      "name": "business",
+      "label": "Business name",
+      "placeholder": "Your business",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "selling",
+      "label": "What do you sell?",
+      "placeholder": "",
+      "type": "select",
+      "options": [
+        "Food and drink",
+        "Skincare and beauty",
+        "Fashion",
+        "Crafts",
+        "Books",
+        "Other"
+      ],
+      "required": true
+    }
+  ],
+  "button": "Apply for a stand",
+  "messages": {
+    "under_form": {
+      "sending": "Sending…",
+      "sent": "Thank you, {business}. Your stand application is in, and we’ve emailed {email}.",
+      "not_connected": "Thanks, {first name}. This form isn’t connected yet, so nothing was sent."
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "You’ve sent this form a few times already. Please try again in an hour, or email office@akefestival.org.",
+      "selling": "Please choose what you sell.",
+      "failed": "Sorry, something went wrong and your application wasn’t sent. Please try again in a moment, or email office@akefestival.org."
+    },
+    "success_popup": {
+      "kicker": "Stand application sent",
+      "title": "Thank you, {name}. Now check your email.",
+      "body": "",
+      "summary": {
+        "title": "Your application",
+        "fields": [
+          "Business",
+          "Selling"
+        ]
+      },
+      "items": [
+        {
+          "title": "Look for our email",
+          "body": "A confirmation with your application is on its way. Not there in a few minutes? Check spam or promotions."
+        },
+        {
+          "title": "What happens next",
+          "body": "The Aké London team will send the stand price, size and set-up times, and confirm your place."
+        },
+        {
+          "title": "Questions before then?",
+          "body": "Write to office@akefestival.org with your business name."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Explore Aké London",
+          "href": "/london"
+        },
+        {
+          "label": "Done"
+        }
+      ]
+    }
+  }
+}

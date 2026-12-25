@@ -1,0 +1,86 @@
+{
+  "id": "newsletter",
+  "title": "Newsletter",
+  "fields": [
+    {
+      "name": "first_name",
+      "label": "First name",
+      "placeholder": "Your first name",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "interest",
+      "label": "Send me news about:",
+      "placeholder": "",
+      "type": "radio",
+      "options": [
+        "Lagos",
+        "London",
+        "Both"
+      ],
+      "required": true
+    }
+  ],
+  "button": "Sign up",
+  "messages": {
+    "under_form": {
+      "sending": "Sending…",
+      "sent": "Thanks, {first name}. You’re on the list, and we’ve emailed {email}.",
+      "not_connected": "Thanks, {first name}. This form isn’t connected yet, so nothing was sent."
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "You’ve sent this form a few times already. Please try again in an hour, or email office@akefestival.org.",
+      "interest": "Please choose London, Lagos or Both.",
+      "failed": "Sorry, something went wrong and you weren’t signed up. Please try again in a moment, or email office@akefestival.org."
+    },
+    "success_popup": {
+      "kicker": "Aké newsletter",
+      "title": "You’re on the list, {first name}",
+      "body": "Thank you for signing up. We’ll send news about {Aké Lagos / Aké London / Aké Lagos and Aké London} to {email}.",
+      "items": [
+        {
+          "title": "1. Look out for our welcome email",
+          "body": "If it isn’t in your inbox, check your spam or promotions folder and mark us as safe, so the next one finds you."
+        },
+        {
+          "title": "2. What you’ll get",
+          "body": "New stories from our News page, guest and programme announcements, and ticket news."
+        },
+        {
+          "title": "3. Leave whenever you like",
+          "body": "Every email has an unsubscribe link at the bottom: one click and you’re off the list. You can also unsubscribe here."
+        }
+      ],
+      "buttons": [
+        {
+          "label": "Read the latest news",
+          "href": "/news"
+        },
+        {
+          "label": "Done"
+        },
+        {
+          "label": "Close"
+        }
+      ]
+    }
+  }
+}

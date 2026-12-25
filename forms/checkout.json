@@ -1,0 +1,130 @@
+{
+  "id": "checkout",
+  "title": "Checkout",
+  "fields": [
+    {
+      "name": "full_name",
+      "label": "Full name",
+      "placeholder": "Your full name",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "email",
+      "label": "Email",
+      "placeholder": "you@example.com",
+      "type": "email",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "phone",
+      "label": "Phone",
+      "placeholder": "for the courier",
+      "type": "tel",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "delivery",
+      "label": "Delivery",
+      "placeholder": "",
+      "type": "radio",
+      "options": [
+        "Deliver to my address / Deliver to a UK address",
+        "Collect at Aké Lagos / Collect at Aké London"
+      ],
+      "required": true
+    },
+    {
+      "name": "address_1",
+      "label": "Address line 1",
+      "placeholder": "House number and street; e.g. 12 Allen Avenue",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "address_2",
+      "label": "Address line 2",
+      "placeholder": "Flat, building; e.g. opposite the filling station",
+      "type": "text",
+      "options": [],
+      "required": false
+    },
+    {
+      "name": "town",
+      "label": "Town or city",
+      "placeholder": "e.g. Ikeja / e.g. London",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "postcode",
+      "label": "Postcode",
+      "placeholder": "SW1A 1AA",
+      "type": "text",
+      "options": [],
+      "required": true
+    },
+    {
+      "name": "state",
+      "label": "State",
+      "placeholder": "Choose your state",
+      "type": "select",
+      "options": [
+        "all 36 states and Abuja (FCT)"
+      ],
+      "required": true
+    },
+    {
+      "name": "country",
+      "label": "Country",
+      "placeholder": "",
+      "type": "select",
+      "options": [
+        "Nigeria",
+        "United Kingdom"
+      ],
+      "required": true
+    }
+  ],
+  "button": "Pay {total} / Continue to payment",
+  "messages": {
+    "under_form": {
+      "sending": "Checking your details… / Opening secure payment…",
+      "sent": "",
+      "not_connected": ""
+    },
+    "errors": {
+      "required": "Please enter your {field}.",
+      "too_long": "Please keep your {field} under {max} characters.",
+      "invalid": "Please check your {field}.",
+      "email_required": "Please enter your email.",
+      "email_too_long": "That email address is too long.",
+      "email_invalid": "Please enter a valid email address.",
+      "check_highlighted": "Please check the highlighted fields.",
+      "robot": "We couldn’t confirm you’re not a robot. Please wait a second and try again.",
+      "rate_limited": "Too many checkout attempts. Please try again in an hour, or email office@akefestival.org.",
+      "phone_required": "Please enter your phone number.",
+      "phone_invalid": "Please check your phone number.",
+      "phone_example": "Please enter a phone number the courier can call, e.g. {example}",
+      "delivery": "Please choose delivery or collection.",
+      "state": "Please choose your state.",
+      "postcode_required": "Please enter your postcode.",
+      "postcode_uk": "Please enter a UK postcode, like SW1A 1AA. We deliver in the UK only.",
+      "cart_unreadable": "Your cart couldn’t be read. Please refresh the page and try again.",
+      "failed": "Sorry, something went wrong and your order wasn’t placed. Please try again in a moment, or email office@akefestival.org.",
+      "london_payment_off": "Thanks, your details are all fine. Online payment for Shop Aké London isn’t switched on yet, so nothing has been charged. Your cart is saved. For now, write to office@akefestival.org to order."
+    },
+    "success_popup": {}
+  },
+  "field_notes": {
+    "address_1": "Street address",
+    "address_2": "Landmark or directions, optional",
+    "postcode": "London only",
+    "state": "Lagos only"
+  }
+}
