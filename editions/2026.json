@@ -1,0 +1,19 @@
+{
+  "year": 2026,
+  "city": "Lagos",
+  "held_online": false,
+  "theme": "Native Intelligence",
+  "dates": {
+    "start": "2026-11-19",
+    "end": "2026-11-21",
+    "display": "19 to 21 November 2026"
+  },
+  "status": "just_closed",
+  "venue_ref": "lagos-silkwood-2026",
+  "featured_book_ref": "whyteface",
+  "summary": "Native Intelligence argued for the lasting value of deep reading. Writers, artists and thinkers asked what we lose when machines do our thinking, and what African knowledge, memory and storytelling can still teach.",
+  "theme_statement": "Long before the algorithm, there was the elder and the proverb. Native Intelligence sits at the crossroads of what we have long known and what the machine is only now learning to mimic.\n\nAcross the continent, artificial intelligence is reshaping how stories are told, how elections are fought, and how truth itself is reported. Yet beneath the noise, other ways of knowing persist, carried in language, in ritual, and in our communities. But whose intelligence are we building the future on? Join us for the 14th edition of Aké Arts and Book Festival 19–21 November 2026.\n\nWhile the world asks what artificial intelligence can do, the 14th Aké Festival asked what human intelligence must keep protecting: deep reading, memory, indigenous knowledge and original thought.",
+  "theme_image": "/images/theme/2026-native-intelligence.png",
+  "edition_number": 14,
+  "recordings_ref": "2026"
+}

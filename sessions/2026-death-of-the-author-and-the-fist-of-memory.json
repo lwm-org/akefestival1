@@ -1,0 +1,27 @@
+{
+  "title": "Death of the Author and The Fist of Memory",
+  "edition_year": 2026,
+  "city": "lagos",
+  "strand_ref": "bookchats",
+  "day": "Sat 21 Nov",
+  "start": "16:30",
+  "end": "",
+  "venue_room": "",
+  "people": [
+    {
+      "name": "Nnedi Okorafor",
+      "role": "Author"
+    },
+    {
+      "name": "Wole Talabi",
+      "role": "Author"
+    },
+    {
+      "name": "Abdulkareem Baba-Aminu",
+      "role": "Host"
+    }
+  ],
+  "description": "",
+  "recording_url": "",
+  "status": "scheduled"
+}

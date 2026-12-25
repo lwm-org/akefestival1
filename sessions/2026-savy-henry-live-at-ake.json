@@ -1,0 +1,23 @@
+{
+  "title": "Savy Henry live at Aké",
+  "edition_year": 2026,
+  "city": "lagos",
+  "strand_ref": "music",
+  "day": "Fri 20 Nov",
+  "start": "19:00",
+  "end": "",
+  "venue_room": "",
+  "people": [
+    {
+      "name": "Savy Henry",
+      "role": "Performer"
+    },
+    {
+      "name": "Lola Shoneyin",
+      "role": "Host"
+    }
+  ],
+  "description": "",
+  "recording_url": "",
+  "status": "scheduled"
+}

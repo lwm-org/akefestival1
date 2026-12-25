@@ -1,0 +1,8 @@
+{
+  "id": "film",
+  "name": "Film",
+  "short": "Screenings of African films, with the filmmakers where possible.",
+  "description": "Screenings of African films, with the filmmakers where possible. Each screening is followed by a candid conversation about the film’s creative journey, its social commentary, and the personal stories behind the script.",
+  "order": 3,
+  "icon_hint": "film"
+}

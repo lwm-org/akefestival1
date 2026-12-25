@@ -1,0 +1,8 @@
+{
+  "id": "bookstore",
+  "name": "Bookstore",
+  "short": "The festival bookshop, with signings after sessions.",
+  "description": "Prepare to be dazzled by the array of books at the Ake Festival Bookstore. The Ake Festival bookstore stocks over 10,000 books, primarily by writers of African descent, books about Africa, and books that center black bodies and the black experience. Books authored by past Ake Festival guests are also available. We work with local and international publishers to bring you the best prices. Come and stock up for the year!",
+  "order": 5,
+  "icon_hint": "shelf"
+}

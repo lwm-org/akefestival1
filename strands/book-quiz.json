@@ -1,0 +1,8 @@
+{
+  "id": "book-quiz",
+  "name": "Book quiz",
+  "short": "A team quiz for readers who think they know their books.",
+  "description": "A team quiz for readers who think they know their books.",
+  "order": 7,
+  "icon_hint": "question"
+}

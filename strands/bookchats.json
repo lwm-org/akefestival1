@@ -1,0 +1,8 @@
+{
+  "id": "bookchats",
+  "name": "Bookchats",
+  "short": "Writers talk about their new books with a host and the audience.",
+  "description": "We pride ourselves in featuring the finest writers of African descent at Ake Festival. Our hour-long book chats are hosted by book lovers who tease out the juiciest secrets from our guest writers. From characterisation to plot, from writing style to thematic preoccupation, our book chats are lively and memorable.",
+  "order": 1,
+  "icon_hint": "book"
+}

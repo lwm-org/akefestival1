@@ -1,0 +1,19 @@
+{
+  "year": 2027,
+  "city": "London",
+  "held_online": false,
+  "theme": "",
+  "dates": {
+    "start": "2027-07-03",
+    "end": "2027-07-03",
+    "display": "Saturday 3 July 2027 · 09:00 to 21:00 · Gateway House, Woolwich"
+  },
+  "status": "next",
+  "venue_ref": "london-gateway-house",
+  "featured_book_ref": "",
+  "summary": "One day of African books in London: book chats, Eat the Book, the Ginjaa Bookshop and an evening of Word and Song.",
+  "theme_statement": "",
+  "theme_image": "",
+  "edition_number": null,
+  "recordings_ref": ""
+}

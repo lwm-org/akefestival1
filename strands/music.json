@@ -1,0 +1,8 @@
+{
+  "id": "music",
+  "name": "Music",
+  "short": "Live concerts to close the festival days.",
+  "description": "Live concerts close the festival days: a night of artistic brilliance that journeys through sound, rhythm, and emotion. Let the melodies move you, the music lift you, and the artistry remind us why we gather.",
+  "order": 6,
+  "icon_hint": "music"
+}
