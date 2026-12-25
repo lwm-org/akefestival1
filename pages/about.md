@@ -1,0 +1,126 @@
+---
+route: /about
+title: About Us
+tab_title: About Us
+description: ''
+city: shared
+side_menu:
+- label: Our story
+  href: '#book-buzz-foundation'
+- label: Team
+  href: '#team'
+- label: Partners
+  href: '#partners'
+- label: Contact
+  href: '#contact'
+- label: Privacy
+  href: '#privacy'
+hero:
+  kicker: Book Buzz Foundation
+  title: About Us
+  lead: The Aké Arts & Book Festival is organised by Book Buzz Foundation, a Nigerian non-profit that has run Aké for fourteen years. In 2027 the festival adds a day in London.
+  buttons:
+  - label: Contact us
+    href: '#contact'
+    status: live
+  - label: Meet the team
+    href: '#team'
+    status: live
+  address: Book Buzz Foundation, 34 Ajanaku Street, Off Salvation Road, Awuse Estate, Opebi, Ikeja, Lagos.
+blocks:
+- type: cards
+  id: facts
+  kicker: ''
+  title: ''
+  lead: ''
+  variant: facts
+  source: ''
+  filter: {}
+  items:
+  - title: ''
+    body: Years
+  - title: Lagos · London
+    body: Cities
+  - title: ''
+    body: Since
+  buttons: []
+- type: cards
+  id: book-buzz-foundation
+  kicker: Our story
+  title: Fourteen years of Aké
+  lead: ''
+  variant: timeline
+  source: ''
+  filter: {}
+  items:
+  - title: The first Aké
+    body: The festival begins in Nigeria.
+    year: 2013
+  - title: Reclaiming Truth
+    body: The 13th edition.
+    year: 2025
+  - title: Native Intelligence
+    body: The 14th edition, in Lagos.
+    year: 2026
+  - title: Aké London
+    body: The festival adds a day in London.
+    year: 2027
+  buttons: []
+- type: cards
+  id: team
+  kicker: Book Buzz Foundation · {n} people · {n} trustees
+  title: Meet the team
+  lead: Fourteen years of Aké, run by a small team in Lagos who love books, readers and the people who write them.
+  variant: ''
+  source: team
+  filter: {}
+  items: []
+  buttons:
+  - label: Work with us
+    href: '#contact'
+    status: live
+  groups:
+    team: Meet the team
+    trustees: Board of Trustees
+- type: cards
+  id: partners
+  kicker: With thanks
+  title: Partners
+  lead: ''
+  variant: ''
+  source: partners
+  filter: {}
+  items: []
+  buttons:
+  - label: Become a partner
+    href: '#contact'
+    status: live
+- type: form
+  id: contact
+  form_ref: contact
+  kicker: Write to us
+  title: Contact us
+  lead: General questions, partnerships, press and stands.
+  address: Book Buzz Foundation, 34 Ajanaku Street, Off Salvation Road, Awuse Estate, Opebi, Ikeja, Lagos.
+- type: cards
+  id: privacy
+  kicker: UK GDPR
+  title: Privacy policy
+  lead: Text to be written and checked before launch.
+  variant: ''
+  source: ''
+  filter: {}
+  items:
+  - title: What we collect
+    body: Newsletter sign-ups, tickets and contact messages.
+  - title: Why we collect it
+    body: To send festival news, run ticketing and answer you.
+  - title: How long we keep it
+    body: Kept only as long as it is needed, then deleted.
+  - title: Asking for deletion
+    body: How to ask for your details to be deleted.
+  buttons:
+  - label: Privacy policy
+    href: /privacy
+    status: live
+---
