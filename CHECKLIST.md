@@ -31,11 +31,11 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [ ] Programme slots marked "To be added": Thu 19 Nov 10:00, 12:30, 15:30; Fri 20 Nov 10:00, 14:00; Sat 21 Nov 11:15.
 - [ ] Day and time for the ten book chats named under Festival books, The Future of Creative Work with Artificial Intelligence panel and the Opening ceremony (Programme sessions, status *unscheduled*).
 - [ ] The 2026 programme PDF ("coming soon").
-- [ ] Recording link for every 2026 session. The current akefestival.org links four videos in a 2026 playlist; confirm and paste them into each session's *Recording link*:
-  - Book chat, Shae Primus and Nana Darkoa Sekyiamah: `https://www.youtube.com/watch?v=9yPCuqHNgjI`
-  - Heroes Of Our Own panel: `https://www.youtube.com/watch?v=c5WHll53maw`
-  - Music, Savy Henry: `https://www.youtube.com/watch?v=OvVZQNy3X3c`
-  - Book chat, Nnedi Okorafor and Wole Talabi: `https://www.youtube.com/watch?v=TNK0x_i-VM8`
+- [ ] Recording link for every other 2026 session. These four, published on akefestival.org, are placed; confirm them:
+  - Book chat, Shae Primus and Nana Darkoa Sekyiamah: `https://www.youtube.com/watch?v=9yPCuqHNgjI` (placed)
+  - Heroes Of Our Own panel: `https://www.youtube.com/watch?v=c5WHll53maw` (placed)
+  - Music, Savy Henry: `https://www.youtube.com/watch?v=OvVZQNy3X3c` (placed)
+  - Book chat, Nnedi Okorafor and Wole Talabi: `https://www.youtube.com/watch?v=TNK0x_i-VM8` (placed)
 - [ ] Venue page: "{minutes} from Murtala Muhammed International Airport" and "{number} hotels". The welcome paragraph says "twelve minutes" and spells the airport "Murtala Mohammed"; pick one spelling.
 - [ ] Hotel websites, walking minutes ("{n} min walk") and The Classio Hotel's email (Venues > Silkwood Hotel Ikeja > Hotels).
 - [ ] Book covers (18) and buy links (Festival books).
@@ -43,7 +43,8 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## Watch on demand (`/media/watch`)
 
-- [ ] Playlist link for each year, 2013 to 2026, and the number of recordings in each (Recordings). The current site's 2026 playlist is `https://www.youtube.com/playlist?list=PLIQoT2R_0WG8`; confirm and paste into Recordings > 2026.
+- [ ] Playlist link for each year, 2013 to 2025, and the number of recordings in every year (Recordings).
+- [x] Placed: 2026 playlist `https://www.youtube.com/playlist?list=PLIQoT2R_0WG8`, from akefestival.org; confirm.
 - [ ] Featured recording link: "Opening ceremony" (Recordings > 2026 > Featured > Link).
 
 ## Aké London (`/london` and sub-pages)
