@@ -1,0 +1,3587 @@
+# Sveltia CMS configuration for the Aké Arts & Book Festival content.
+# CMS_REPO is replaced with the real GitHub repository by the site build.
+# Fields follow the files: add a field to CONTENT-SCHEMA and the files first, then here.
+backend:
+  name: github
+  repo: CMS_REPO
+  branch: main
+media_folder: public/images
+public_folder: /images
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: '-'
+collections:
+- name: settings
+  label: Site settings
+  files:
+  - name: site
+    label: Site-wide text
+    file: data/site.json
+    format: json
+    fields:
+    - label: Name
+      name: name
+      required: false
+      widget: string
+    - label: Short name
+      name: short_name
+      required: false
+      widget: string
+    - label: Browser tab pattern
+      name: tab_title_pattern
+      required: false
+      widget: string
+    - label: Google description
+      name: seo_description
+      required: false
+      widget: text
+    - label: Welcome screen
+      name: welcome_lines
+      required: false
+      widget: list
+    - label: Logo
+      name: logo
+      required: false
+      widget: image
+    - label: Top bar
+      name: topbar
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Logo label lagos
+        name: logo_label_lagos
+        required: false
+        widget: string
+      - label: Logo label london
+        name: logo_label_london
+        required: false
+        widget: string
+      - label: City switcher label
+        name: city_switcher_label
+        required: false
+        widget: string
+      - label: Cart label
+        name: cart_label
+        required: false
+        widget: string
+      - label: Menu open
+        name: menu_open
+        required: false
+        widget: string
+      - label: Menu close
+        name: menu_close
+        required: false
+        widget: string
+      - label: London cta
+        name: london_cta
+        required: false
+        widget: string
+    - label: Footer
+      name: footer
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Newsletter
+        name: newsletter
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Lead text
+          name: lead
+          required: false
+          widget: text
+        - label: Text
+          name: body
+          required: false
+          widget: markdown
+        - label: Fields
+          name: fields
+          required: false
+          widget: list
+          collapsed: true
+          fields:
+          - label: Name
+            name: name
+            required: false
+            widget: string
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Example text
+            name: placeholder
+            required: false
+            widget: string
+        - label: Choices
+          name: options
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Choices
+            name: choices
+            required: false
+            widget: list
+        - label: Button
+          name: button
+          required: false
+          widget: string
+      - label: Follow heading
+        name: follow_label
+        required: false
+        widget: string
+      - label: Social links
+        name: social
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Name
+          name: name
+          required: false
+          widget: string
+        - label: Link
+          name: url
+          required: false
+          widget: string
+        - label: Label
+          name: label
+          required: false
+          widget: string
+      - label: Columns
+        name: columns
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Links
+          name: links
+          required: false
+          widget: list
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+      - label: Copyright line
+        name: copyright
+        required: false
+        widget: string
+      - label: Back to top
+        name: back_to_top
+        required: false
+        widget: string
+    - label: On this page menu
+      name: on_this_page
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Back to top
+        name: back_to_top
+        required: false
+        widget: string
+      - label: Coming soon pattern
+        name: coming_soon_pattern
+        required: false
+        widget: string
+      - label: Soon
+        name: soon
+        required: false
+        widget: string
+    - label: Labels
+      name: labels
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Photo credit
+        name: photo_credit
+        required: false
+        widget: string
+      - label: Watch on youtube caption
+        name: watch_on_youtube_caption
+        required: false
+        widget: string
+      - label: Open photo
+        name: open_photo
+        required: false
+        widget: string
+      - label: Photo alt default
+        name: photo_alt_default
+        required: false
+        widget: string
+      - label: You are here
+        name: you_are_here
+        required: false
+        widget: string
+      - label: Close
+        name: close
+        required: false
+        widget: string
+      - label: Previous
+        name: previous
+        required: false
+        widget: string
+      - label: Next
+        name: next
+        required: false
+        widget: string
+      - label: Back to top
+        name: back_to_top
+        required: false
+        widget: string
+      - label: Order statuses
+        name: order_statuses
+        required: false
+        widget: list
+      - label: Lagos subpage header
+        name: lagos_subpage_header
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: Line
+          name: line
+          required: false
+          widget: string
+        - label: Breadcrumb
+          name: breadcrumb
+          required: false
+          widget: string
+      - label: Book popup
+        name: book_popup
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: By
+          name: by
+          required: false
+          widget: string
+        - label: Discussed at
+          name: discussed_at
+          required: false
+          widget: string
+        - label: Hosted by
+          name: hosted_by
+          required: false
+          widget: string
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Previous
+          name: previous
+          required: false
+          widget: string
+        - label: Next
+          name: next
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+      - label: Guest popup
+        name: guest_popup
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: Book
+          name: book
+          required: false
+          widget: string
+        - label: Line guest
+          name: line_guest
+          required: false
+          widget: string
+        - label: Line host
+          name: line_host
+          required: false
+          widget: string
+        - label: Line performer
+          name: line_performer
+          required: false
+          widget: string
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Watch note
+          name: watch_note
+          required: false
+          widget: string
+        - label: Previous
+          name: previous
+          required: false
+          widget: string
+        - label: Next
+          name: next
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+      - label: Photo viewer
+        name: photo_viewer
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Position
+          name: position
+          required: false
+          widget: string
+        - label: Previous
+          name: previous
+          required: false
+          widget: string
+        - label: Next
+          name: next
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+      - label: Recordings
+        name: recordings
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Year line
+          name: year_line
+          required: false
+          widget: string
+        - label: Not yet
+          name: not_yet
+          required: false
+          widget: string
+        - label: Event types
+          name: event_types
+          required: false
+          widget: list
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Show all
+          name: show_all
+          required: false
+          widget: string
+        - label: Show fewer
+          name: show_fewer
+          required: false
+          widget: string
+        - label: Editor note
+          name: editor_note
+          required: false
+          widget: text
+      - label: Session
+        name: session
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Watch note
+          name: watch_note
+          required: false
+          widget: string
+        - label: Empty title
+          name: empty_title
+          required: false
+          widget: string
+        - label: Empty body
+          name: empty_body
+          required: false
+          widget: string
+      - label: Story
+        name: story
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Breadcrumb
+          name: breadcrumb
+          required: false
+          widget: string
+        - label: Summary note
+          name: summary_note
+          required: false
+          widget: string
+        - label: Read on
+          name: read_on
+          required: false
+          widget: string
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Watch note
+          name: watch_note
+          required: false
+          widget: string
+        - label: Tags
+          name: tags
+          required: false
+          widget: string
+        - label: Related
+          name: related
+          required: false
+          widget: string
+        - label: More
+          name: more
+          required: false
+          widget: string
+        - label: Newer
+          name: newer
+          required: false
+          widget: string
+        - label: All
+          name: all
+          required: false
+          widget: string
+        - label: Older
+          name: older
+          required: false
+          widget: string
+        - label: Share
+          name: share
+          required: false
+          widget: string
+        - label: Share targets
+          name: share_targets
+          required: false
+          widget: list
+        - label: Copy link
+          name: copy_link
+          required: false
+          widget: string
+        - label: Link copied
+          name: link_copied
+          required: false
+          widget: string
+        - label: Card labels
+          name: card_labels
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Series
+            name: series
+            required: false
+            widget: string
+          - label: Dateline
+            name: dateline
+            required: false
+            widget: string
+          - label: Written by
+            name: byline
+            required: false
+            widget: string
+          - label: Layout
+            name: layout
+            required: false
+            widget: string
+      - label: Interview card
+        name: interview_card
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Year
+          name: year
+          required: false
+          widget: string
+        - label: Kind
+          name: kind
+          required: false
+          widget: string
+        - label: Length
+          name: length
+          required: false
+          widget: string
+        - label: 'On'
+          name: 'on'
+          required: false
+          widget: string
+        - label: With
+          name: with
+          required: false
+          widget: string
+        - label: Topics
+          name: topics
+          required: false
+          widget: string
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+      - label: Socials feed
+        name: socials_feed
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Follow
+          name: follow
+          required: false
+          widget: string
+        - label: Platform
+          name: platform
+          required: false
+          widget: string
+        - label: Platforms
+          name: platforms
+          required: false
+          widget: list
+        - label: View on
+          name: view_on
+          required: false
+          widget: string
+        - label: Latest on
+          name: latest_on
+          required: false
+          widget: string
+        - label: See posts
+          name: see_posts
+          required: false
+          widget: string
+        - label: Today
+          name: today
+          required: false
+          widget: string
+        - label: Days ago
+          name: days_ago
+          required: false
+          widget: string
+      - label: Review
+        name: review
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Cover
+          name: cover
+          required: false
+          widget: string
+        - label: Add
+          name: add
+          required: false
+          widget: string
+        - label: Added
+          name: added
+          required: false
+          widget: string
+        - label: Strip
+          name: strip
+          required: false
+          widget: list
+        - label: Issue tab title
+          name: issue_tab_title
+          required: false
+          widget: string
+        - label: Past issues
+          name: past_issues
+          required: false
+          widget: string
+        - label: Inside
+          name: inside
+          required: false
+          widget: string
+        - label: Also in this issue
+          name: also
+          required: false
+          widget: string
+        - label: Delivery note
+          name: delivery_note
+          required: false
+          widget: string
+        - label: Description pattern
+          name: description_pattern
+          required: false
+          widget: text
+        - label: Description tails
+          name: description_tails
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Interview
+            name: interview
+            required: false
+            widget: string
+          - label: Quote
+            name: quote
+            required: false
+            widget: string
+          - label: Guide
+            name: guide
+            required: false
+            widget: string
+      - label: Gallery
+        name: gallery
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Year tile
+          name: year_tile
+          required: false
+          widget: string
+        - label: Archive
+          name: archive
+          required: false
+          widget: string
+        - label: Events in pictures
+          name: events_in_pictures
+          required: false
+          widget: string
+        - label: Year tab title
+          name: year_tab_title
+          required: false
+          widget: string
+        - label: Breadcrumb
+          name: breadcrumb
+          required: false
+          widget: string
+        - label: Year not online
+          name: year_not_online
+          required: false
+          widget: string
+        - label: Watch recordings
+          name: watch_recordings
+          required: false
+          widget: string
+        - label: Event title
+          name: event_title
+          required: false
+          widget: string
+        - label: Other years
+          name: other_years
+          required: false
+          widget: string
+        - label: Newer
+          name: newer
+          required: false
+          widget: string
+        - label: Older
+          name: older
+          required: false
+          widget: string
+        - label: Photos
+          name: photos
+          required: false
+          widget: string
+        - label: City
+          name: city
+          required: false
+          widget: string
+        - label: Photo n
+          name: photo_n
+          required: false
+          widget: string
+        - label: Coming soon
+          name: coming_soon
+          required: false
+          widget: string
+        - label: All photos
+          name: all_photos
+          required: false
+          widget: string
+        - label: Previous
+          name: previous
+          required: false
+          widget: string
+        - label: Next
+          name: next
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+      - label: Product
+        name: product
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Breadcrumb
+          name: breadcrumb
+          required: false
+          widget: string
+        - label: Pictures
+          name: pictures
+          required: false
+          widget: list
+        - label: Colour
+          name: colour
+          required: false
+          widget: string
+        - label: Size
+          name: size
+          required: false
+          widget: string
+        - label: Choose size first
+          name: choose_size_first
+          required: false
+          widget: string
+        - label: Size guide
+          name: size_guide
+          required: false
+          widget: string
+        - label: Size guide columns
+          name: size_guide_columns
+          required: false
+          widget: list
+        - label: Add
+          name: add
+          required: false
+          widget: string
+        - label: Price
+          name: price
+          required: false
+          widget: string
+        - label: Added
+          name: added
+          required: false
+          widget: string
+        - label: Free delivery lagos
+          name: free_delivery_lagos
+          required: false
+          widget: string
+        - label: Free delivery london
+          name: free_delivery_london
+          required: false
+          widget: string
+        - label: Collect
+          name: collect
+          required: false
+          widget: string
+        - label: Details
+          name: details
+          required: false
+          widget: string
+        - label: Supports
+          name: supports
+          required: false
+          widget: string
+        - label: More
+          name: more
+          required: false
+          widget: string
+        - label: Whole shop
+          name: whole_shop
+          required: false
+          widget: string
+      - label: Cart drawer
+        name: cart_drawer
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+        - label: Empty title
+          name: empty_title
+          required: false
+          widget: string
+        - label: Empty body
+          name: empty_body
+          required: false
+          widget: string
+        - label: Empty button
+          name: empty_button
+          required: false
+          widget: string
+        - label: Remove
+          name: remove
+          required: false
+          widget: string
+        - label: One more
+          name: one_more
+          required: false
+          widget: string
+        - label: One fewer
+          name: one_fewer
+          required: false
+          widget: string
+        - label: Free delivery gap lagos
+          name: free_delivery_gap_lagos
+          required: false
+          widget: string
+        - label: Free delivery gap london
+          name: free_delivery_gap_london
+          required: false
+          widget: string
+        - label: Free delivery reached
+          name: free_delivery_reached
+          required: false
+          widget: string
+        - label: Subtotal
+          name: subtotal
+          required: false
+          widget: string
+        - label: Delivery note
+          name: delivery_note
+          required: false
+          widget: string
+        - label: Buttons
+          name: buttons
+          required: false
+          widget: list
+    - label: Page not found
+      name: not_found
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Browser tab title
+        name: tab_title
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Text
+        name: body
+        required: false
+        widget: markdown
+      - label: Links
+        name: links
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+  - name: nav
+    label: Menus
+    file: data/nav.json
+    format: json
+    fields:
+    - label: Menu on Lagos pages
+      name: lagos_menu
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+      - label: Description
+        name: description
+        required: false
+        widget: text
+      - label: Dropdown links
+        name: children
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Description
+          name: description
+          required: false
+          widget: text
+        - label: Dropdown links
+          name: children
+          required: false
+          widget: list
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+          - label: Description
+            name: description
+            required: false
+            widget: text
+          - label: Dropdown links
+            name: children
+            required: false
+            widget: list
+    - label: Menu on London pages
+      name: london_menu
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+      - label: Description
+        name: description
+        required: false
+        widget: text
+      - label: Dropdown links
+        name: children
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Description
+          name: description
+          required: false
+          widget: text
+        - label: Dropdown links
+          name: children
+          required: false
+          widget: list
+    - label: Shop categories
+      name: shop_categories
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+      - label: Description
+        name: description
+        required: false
+        widget: text
+      - label: Dropdown links
+        name: children
+        required: false
+        widget: list
+    - label: Festivals panel
+      name: festivals_panel
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Lagos
+        name: lagos
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Lines
+          name: lines
+          required: false
+          widget: list
+        - label: Button
+          name: cta
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+      - label: London
+        name: london
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Lines
+          name: lines
+          required: false
+          widget: list
+        - label: Button
+          name: cta
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+      - label: Columns
+        name: columns
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Links
+          name: links
+          required: false
+          widget: list
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+    - label: London sub-menu
+      name: london_submenu
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+    - label: Phone menu card
+      name: mobile_card
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Badge
+        name: badge
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Lines
+        name: lines
+        required: false
+        widget: list
+      - label: Button
+        name: cta
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+    - label: Phone bottom bar
+      name: phone_bottom_bar
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+  - name: shops
+    label: Shops
+    file: data/shops.json
+    format: json
+    fields:
+    - label: Shops
+      name: shops
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Currency
+        name: currency
+        required: false
+        widget: string
+      - label: Note
+        name: note
+        required: false
+        widget: string
+      - label: Collection label
+        name: collect_label
+        required: false
+        widget: string
+      - label: Free delivery from (kobo or pence)
+        name: free_delivery_from
+        required: false
+        widget: number
+        value_type: int
+      - label: Payment note
+        name: pay_note
+        required: false
+        widget: text
+    - label: Choose label
+      name: choose_label
+      required: false
+      widget: string
+    - label: Filter label
+      name: filter_label
+      required: false
+      widget: string
+    - label: Filters
+      name: filters
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Value
+        name: value
+        required: false
+        widget: string
+    - label: Sort label
+      name: sort_label
+      required: false
+      widget: string
+    - label: Sort options
+      name: sorts
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Value
+        name: value
+        required: false
+        widget: string
+    - label: Product card buttons
+      name: card_buttons
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Choose size
+        name: choose_size
+        required: false
+        widget: string
+      - label: Add
+        name: add
+        required: false
+        widget: string
+      - label: Colours
+        name: colours
+        required: false
+        widget: string
+    - label: Price note
+      name: price_note
+      required: false
+      widget: text
+    - label: Free delivery note
+      name: free_delivery_note
+      required: false
+      widget: string
+    - label: Review product
+      name: review_product
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Name
+        name: name
+        required: false
+        widget: string
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Description
+        name: description
+        required: false
+        widget: text
+  - name: channel
+    label: YouTube channel
+    file: recordings/_channel.json
+    format: json
+    fields:
+    - label: YouTube channel link
+      name: channel_url
+      widget: string
+      required: false
+- name: editions
+  label: Festivals
+  label_singular: Festival
+  folder: editions
+  extension: json
+  format: json
+  create: true
+  summary: '{{year}} {{city}}: {{theme}}'
+  fields:
+  - label: Year
+    name: year
+    required: true
+    widget: number
+    value_type: int
+  - label: City
+    name: city
+    required: false
+    widget: string
+  - label: Held online
+    name: held_online
+    required: false
+    widget: boolean
+  - label: Theme
+    name: theme
+    required: false
+    widget: string
+  - label: Dates
+    name: dates
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Start
+      name: start
+      required: false
+      widget: string
+    - label: End
+      name: end
+      required: false
+      widget: string
+    - label: Shown as
+      name: display
+      required: false
+      widget: string
+  - label: Status
+    name: status
+    required: false
+    widget: select
+    options:
+    - past
+    - just_closed
+    - next
+    - announced
+  - label: Venue
+    name: venue_ref
+    required: false
+    widget: string
+  - label: Featured book
+    name: featured_book_ref
+    required: false
+    widget: string
+  - label: Summary
+    name: summary
+    required: false
+    widget: text
+  - label: Theme statement
+    name: theme_statement
+    required: false
+    widget: markdown
+  - label: Theme picture
+    name: theme_image
+    required: false
+    widget: image
+  - label: Edition number
+    name: edition_number
+    required: false
+    widget: number
+    value_type: int
+  - label: Recordings
+    name: recordings_ref
+    required: false
+    widget: string
+- name: strands
+  label: What’s On strands
+  label_singular: Strand
+  folder: strands
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}}'
+  fields:
+  - label: Short name (no spaces)
+    name: id
+    required: true
+    widget: string
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Short description
+    name: short
+    required: false
+    widget: text
+  - label: Description
+    name: description
+    required: false
+    widget: text
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+  - label: Icon
+    name: icon_hint
+    required: false
+    widget: string
+- name: sessions
+  label: Programme sessions
+  label_singular: Session
+  folder: sessions
+  extension: json
+  format: json
+  create: true
+  summary: '{{edition_year}} {{day}} {{start}}: {{title}}'
+  fields:
+  - label: Title
+    name: title
+    required: true
+    widget: string
+  - label: Festival year
+    name: edition_year
+    required: true
+    widget: number
+    value_type: int
+  - label: City
+    name: city
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+  - label: Strand
+    name: strand_ref
+    required: false
+    widget: string
+  - label: Day
+    name: day
+    required: false
+    widget: string
+  - label: Start
+    name: start
+    required: false
+    widget: string
+  - label: End
+    name: end
+    required: false
+    widget: string
+  - label: Room
+    name: venue_room
+    required: false
+    widget: string
+  - label: People
+    name: people
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Name
+      name: name
+      required: false
+      widget: string
+    - label: Role
+      name: role
+      required: false
+      widget: string
+  - label: Description
+    name: description
+    required: false
+    widget: text
+  - label: Recording link
+    name: recording_url
+    required: false
+    widget: string
+  - label: Status
+    name: status
+    required: false
+    widget: select
+    options:
+    - scheduled
+    - to_be_added
+    - unscheduled
+    - announced
+- name: guests
+  label: Guests
+  label_singular: Guest
+  folder: guests
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}} ({{role}}, {{edition_year}})'
+  fields:
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Role
+    name: role
+    required: false
+    widget: string
+  - label: Festival year
+    name: edition_year
+    required: false
+    widget: number
+    value_type: int
+  - label: City
+    name: city
+    required: false
+    widget: string
+  - label: Biography
+    name: bio
+    required: false
+    widget: text
+  - label: Book
+    name: book
+    required: false
+    widget: string
+  - label: Sessions
+    name: session_refs
+    required: false
+    widget: list
+  - label: Portrait
+    name: portrait
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+- name: books
+  label: Festival books
+  label_singular: Book
+  folder: books
+  extension: json
+  format: json
+  create: true
+  summary: '{{title}}, {{author}}'
+  fields:
+  - label: Title
+    name: title
+    required: true
+    widget: string
+  - label: Author
+    name: author
+    required: true
+    widget: string
+  - label: Festival year
+    name: edition_year
+    required: false
+    widget: number
+    value_type: int
+  - label: Session
+    name: session_ref
+    required: false
+    widget: string
+  - label: Book chat
+    name: book_chat
+    required: false
+    widget: string
+  - label: Host
+    name: host
+    required: false
+    widget: string
+  - label: Cover
+    name: cover
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+  - label: Blurb
+    name: blurb
+    required: false
+    widget: text
+  - label: Buy link
+    name: buy_url
+    required: false
+    widget: string
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: review_issues
+  label: Aké Review issues
+  label_singular: Issue
+  folder: review_issues
+  extension: json
+  format: json
+  create: true
+  summary: Aké Review {{year}}
+  fields:
+  - label: Year
+    name: year
+    required: true
+    widget: number
+    value_type: int
+  - label: Volume
+    name: volume
+    required: false
+    widget: string
+  - label: Price in kobo (₦1 = 100)
+    name: price_ngn_minor
+    required: false
+    widget: number
+    value_type: int
+  - label: Cover
+    name: cover_image
+    required: false
+    widget: image
+  - label: Cover quote
+    name: cover_quote
+    required: false
+    widget: string
+  - label: Cover interview with
+    name: interviewee
+    required: false
+    widget: string
+  - label: Inside
+    name: inside
+    required: false
+    widget: list
+  - label: Also in this issue
+    name: also
+    required: false
+    widget: list
+  - label: Description
+    name: description_sentence
+    required: false
+    widget: text
+  - label: Order email
+    name: buy_email
+    required: false
+    widget: string
+- name: recordings
+  label: Recordings
+  label_singular: Recording year
+  folder: recordings
+  extension: json
+  format: json
+  create: true
+  summary: '{{edition_year}}: {{theme}}'
+  fields:
+  - label: Festival year
+    name: edition_year
+    required: true
+    widget: number
+    value_type: int
+  - label: Theme
+    name: theme
+    required: false
+    widget: string
+  - label: Playlist link
+    name: playlist_url
+    required: false
+    widget: string
+  - label: Number of recordings
+    name: count
+    required: false
+    widget: number
+    value_type: int
+  - label: Featured
+    name: featured
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Title
+      name: title
+      required: false
+      widget: string
+    - label: Description
+      name: description
+      required: false
+      widget: text
+    - label: Link
+      name: url
+      required: false
+      widget: string
+  - label: Text when not online yet
+    name: not_yet_text
+    required: false
+    widget: text
+- name: posts
+  label: News stories
+  label_singular: Story
+  folder: posts
+  extension: md
+  format: frontmatter
+  create: true
+  summary: '{{title}}'
+  fields:
+  - label: Title
+    name: title
+    required: true
+    widget: text
+  - label: Kind
+    name: kind
+    required: false
+    widget: select
+    options:
+    - story
+    - interview
+  - label: Date (YYYY-MM-DD)
+    name: date
+    required: false
+    widget: string
+  - label: Date shown as
+    name: date_display
+    required: false
+    widget: string
+  - label: City
+    name: city
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+    - shared
+  - label: Summary
+    name: excerpt
+    required: false
+    widget: text
+  - label: Picture
+    name: image
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: text
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+  - label: Tags
+    name: tags
+    required: false
+    widget: list
+  - label: Outlet
+    name: outlet
+    required: false
+    widget: string
+  - label: Written by
+    name: byline
+    required: false
+    widget: string
+  - label: Link to the original
+    name: source_url
+    required: false
+    widget: string
+  - label: Recording link
+    name: recording_url
+    required: false
+    widget: string
+  - label: Quote
+    name: quote
+    required: false
+    widget: string
+  - label: Status
+    name: status
+    required: false
+    widget: select
+    options:
+    - published
+    - placeholder
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+  - label: Text
+    name: body
+    required: false
+    widget: markdown
+  - label: Guest
+    name: guest
+    required: false
+    widget: string
+  - label: About the guest
+    name: guest_description
+    required: false
+    widget: string
+  - label: Interviewer
+    name: interviewer
+    required: false
+    widget: string
+- name: press
+  label: Press kit
+  label_singular: Press item
+  folder: press
+  extension: json
+  format: json
+  create: true
+  summary: '{{title}}'
+  fields:
+  - label: Kind
+    name: kind
+    required: true
+    widget: select
+    options:
+    - release
+    - logo
+    - photo
+    - story
+  - label: Title
+    name: title
+    required: true
+    widget: string
+  - label: Date (YYYY-MM-DD)
+    name: date
+    required: false
+    widget: string
+  - label: Summary
+    name: summary
+    required: false
+    widget: text
+  - label: File link
+    name: file_url
+    required: false
+    widget: string
+  - label: Outlet
+    name: outlet
+    required: false
+    widget: string
+- name: gallery
+  label: Gallery
+  label_singular: Gallery year
+  folder: gallery
+  extension: json
+  format: json
+  create: true
+  summary: '{{year}}: {{title}}'
+  fields:
+  - label: Year
+    name: year
+    required: true
+    widget: number
+    value_type: int
+  - label: Title
+    name: title
+    required: false
+    widget: string
+  - label: Introduction
+    name: intro
+    required: false
+    widget: text
+  - label: Photos
+    name: photos
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+- name: partners
+  label: Partners
+  label_singular: Partner
+  folder: partners
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}}'
+  fields:
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Kind
+    name: kind
+    required: false
+    widget: select
+    options:
+    - organiser
+    - sponsor
+    - partner
+    - media
+    - venue
+  - label: City
+    name: city
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+    - both
+  - label: Logo
+    name: logo
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+  - label: Link
+    name: url
+    required: false
+    widget: string
+  - label: Blurb
+    name: blurb
+    required: false
+    widget: text
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: team
+  label: Team
+  label_singular: Person
+  folder: team
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}}, {{role}}'
+  fields:
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Role
+    name: role
+    required: false
+    widget: string
+  - label: Group
+    name: group
+    required: false
+    widget: select
+    options:
+    - team
+    - trustees
+  - label: Biography
+    name: bio
+    required: false
+    widget: text
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: venues
+  label: Venues
+  label_singular: Venue
+  folder: venues
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}}'
+  fields:
+  - label: Short name (no spaces)
+    name: id
+    required: true
+    widget: string
+  - label: City
+    name: city
+    required: false
+    widget: string
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Address
+    name: address
+    required: false
+    widget: string
+  - label: Map note
+    name: map_note
+    required: false
+    widget: string
+  - label: Getting there
+    name: travel
+    required: false
+    widget: markdown
+  - label: Hotels
+    name: hotels
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Name
+      name: name
+      required: false
+      widget: string
+    - label: Note
+      name: note
+      required: false
+      widget: string
+    - label: Link
+      name: url
+      required: false
+      widget: string
+    - label: Address
+      name: address
+      required: false
+      widget: string
+    - label: Email
+      name: email
+      required: false
+      widget: string
+    - label: Rooms and rates
+      name: rooms
+      required: false
+      widget: list
+    - label: Minutes on foot
+      name: walk_minutes
+      required: false
+      widget: number
+      value_type: int
+  - label: Accessibility
+    name: accessibility
+    required: false
+    widget: text
+- name: tickets
+  label: Tickets
+  label_singular: Ticket
+  folder: tickets
+  extension: json
+  format: json
+  create: true
+  summary: '{{city}}: {{name}}'
+  fields:
+  - label: City
+    name: city
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Includes
+    name: includes
+    required: false
+    widget: list
+  - label: Note
+    name: note
+    required: false
+    widget: text
+  - label: Price shown as
+    name: price_display
+    required: false
+    widget: string
+  - label: Status
+    name: status
+    required: false
+    widget: string
+  - label: Add-ons
+    name: add_ons
+    required: false
+    widget: list
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: products
+  label: Shop products
+  label_singular: Product
+  folder: products
+  extension: json
+  format: json
+  create: true
+  summary: '{{name}}'
+  fields:
+  - label: Name
+    name: name
+    required: true
+    widget: string
+  - label: Web address name
+    name: slug
+    required: true
+    widget: string
+  - label: Category
+    name: category
+    required: false
+    widget: select
+    options:
+    - tee
+    - mug
+    - bottle
+    - keyholder
+    - review
+  - label: Price in kobo (₦1 = 100)
+    name: price_ngn_minor
+    required: false
+    widget: number
+    value_type: int
+  - label: Price in pence (£1 = 100)
+    name: price_gbp_minor
+    required: false
+    widget: number
+    value_type: int
+  - label: Colours
+    name: colours
+    required: false
+    widget: list
+  - label: Sizes
+    name: sizes
+    required: false
+    widget: list
+  - label: Label
+    name: label
+    required: false
+    widget: string
+  - label: Description
+    name: description
+    required: false
+    widget: text
+  - label: Details
+    name: details
+    required: false
+    widget: list
+  - label: Pictures
+    name: images
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+  - label: Shops
+    name: shops
+    required: false
+    widget: list
+  - label: Featured
+    name: featured
+    required: false
+    widget: boolean
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: delivery_options
+  label: Delivery options
+  label_singular: Delivery option
+  folder: delivery_options
+  extension: json
+  format: json
+  create: true
+  summary: '{{shop}}: {{option}}'
+  fields:
+  - label: Shop
+    name: shop
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+  - label: Option
+    name: option
+    required: true
+    widget: string
+  - label: Price (kobo or pence)
+    name: price_minor
+    required: false
+    widget: number
+    value_type: int
+  - label: Currency
+    name: currency
+    required: false
+    widget: select
+    options:
+    - NGN
+    - GBP
+  - label: Note
+    name: note
+    required: false
+    widget: string
+  - label: Free from (kobo or pence)
+    name: free_from_minor
+    required: false
+    widget: number
+    value_type: int
+- name: faqs
+  label: Questions and answers
+  label_singular: Question
+  folder: faqs
+  extension: json
+  format: json
+  create: true
+  summary: '{{group}}: {{question}}'
+  fields:
+  - label: Group
+    name: group
+    required: false
+    widget: select
+    options:
+    - london
+    - press
+  - label: Question
+    name: question
+    required: true
+    widget: string
+  - label: Answer
+    name: answer
+    required: false
+    widget: text
+  - label: Order
+    name: order
+    required: false
+    widget: number
+    value_type: int
+- name: pages
+  label: Pages
+  label_singular: Page
+  folder: pages
+  extension: md
+  format: frontmatter
+  create: true
+  summary: '{{route}}: {{title}}'
+  fields:
+  - label: Web address
+    name: route
+    required: true
+    widget: string
+  - label: Title
+    name: title
+    required: true
+    widget: string
+  - label: Browser tab title
+    name: tab_title
+    required: false
+    widget: string
+  - label: Description
+    name: description
+    required: false
+    widget: text
+  - label: City
+    name: city
+    required: false
+    widget: select
+    options:
+    - lagos
+    - london
+    - shared
+  - label: On this page menu
+    name: side_menu
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Label
+      name: label
+      required: false
+      widget: string
+    - label: Link
+      name: href
+      required: false
+      widget: string
+  - label: Top of the page
+    name: hero
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Small heading
+      name: kicker
+      required: false
+      widget: string
+    - label: Title
+      name: title
+      required: false
+      widget: string
+    - label: Lead text
+      name: lead
+      required: false
+      widget: text
+    - label: Buttons
+      name: buttons
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+      - label: Status
+        name: status
+        required: false
+        widget: string
+    - label: Address
+      name: address
+      required: false
+      widget: text
+    - label: Marquee
+      name: marquee
+      required: false
+      widget: list
+    - label: Switch buttons
+      name: switch_buttons
+      required: false
+      widget: list
+      collapsed: true
+      fields:
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Link
+        name: href
+        required: false
+        widget: string
+      - label: Status
+        name: status
+        required: false
+        widget: string
+    - label: Note
+      name: note
+      required: false
+      widget: string
+    - label: Kicker2
+      name: kicker2
+      required: false
+      widget: string
+    - label: Edition ref
+      name: edition_ref
+      required: false
+      widget: string
+    - label: Second line
+      name: subtitle
+      required: false
+      widget: string
+    - label: Notice
+      name: notice
+      required: false
+      widget: string
+    - label: Subtitle2
+      name: subtitle2
+      required: false
+      widget: string
+    - label: Venue
+      name: venue_ref
+      required: false
+      widget: string
+    - label: Countdown
+      name: countdown
+      required: false
+      widget: string
+    - label: Date card
+      name: date_card
+      required: false
+      widget: list
+    - label: Video
+      name: video
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Label
+        name: label
+        required: false
+        widget: string
+      - label: Note
+        name: note
+        required: false
+        widget: string
+      - label: Press ref
+        name: press_ref
+        required: false
+        widget: string
+  - label: Sections
+    name: blocks
+    required: false
+    widget: list
+    typeKey: type
+    types:
+    - label: Cards
+      name: cards
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Lead text
+        name: lead
+        required: false
+        widget: text
+      - label: Style
+        name: variant
+        required: false
+        widget: string
+      - label: Content from
+        name: source
+        required: false
+        widget: string
+      - label: Show only
+        name: filter
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Festival year
+          name: edition_year
+          required: false
+          widget: number
+          value_type: int
+        - label: Year
+          name: year
+          required: false
+          widget: number
+          value_type: int
+        - label: City
+          name: city
+          required: false
+          widget: list
+        - label: Status
+          name: status
+          required: false
+          widget: list
+        - label: Name
+          name: name
+          required: false
+          widget: list
+        - label: Group
+          name: group
+          required: false
+          widget: string
+        - label: Category
+          name: category
+          required: false
+          widget: list
+        - label: Kind
+          name: kind
+          required: false
+          widget: string
+      - label: Items
+        name: items
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Text
+          name: body
+          required: false
+          widget: markdown
+        - label: Year
+          name: year
+          required: false
+          widget: number
+          value_type: int
+        - label: Button
+          name: cta
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Label
+            name: label
+            required: false
+            widget: string
+          - label: Link
+            name: href
+            required: false
+            widget: string
+          - label: Status
+            name: status
+            required: false
+            widget: string
+        - label: Places
+          name: places
+          required: false
+          widget: number
+          value_type: int
+      - label: Buttons
+        name: buttons
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Status
+          name: status
+          required: false
+          widget: string
+      - label: Groups
+        name: groups
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Team
+          name: team
+          required: false
+          widget: string
+        - label: Trustees
+          name: trustees
+          required: false
+          widget: string
+      - label: Labels
+        name: labels
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Play
+          name: play
+          required: false
+          widget: string
+        - label: Watch
+          name: watch
+          required: false
+          widget: string
+        - label: Close
+          name: close
+          required: false
+          widget: string
+        - label: Drag to explore
+          name: drag_to_explore
+          required: false
+          widget: string
+        - label: View
+          name: view
+          required: false
+          widget: string
+        - label: Drag
+          name: drag
+          required: false
+          widget: string
+        - label: More
+          name: more
+          required: false
+          widget: string
+        - label: Flash
+          name: flash
+          required: false
+          widget: string
+        - label: In the press
+          name: in_the_press
+          required: false
+          widget: string
+        - label: Number of recordings
+          name: count
+          required: false
+          widget: string
+        - label: Tags
+          name: tags
+          required: false
+          widget: string
+        - label: Topics
+          name: topics
+          required: false
+          widget: string
+        - label: Follow
+          name: follow
+          required: false
+          widget: string
+        - label: Portrait
+          name: portrait
+          required: false
+          widget: string
+        - label: Book
+          name: book
+          required: false
+          widget: string
+        - label: Book alt
+          name: book_alt
+          required: false
+          widget: string
+        - label: Name
+          name: name
+          required: false
+          widget: string
+        - label: Buy
+          name: buy
+          required: false
+          widget: string
+        - label: Answer
+          name: answer
+          required: false
+          widget: text
+      - label: Filters
+        name: filters
+        required: false
+        widget: list
+      - label: Hidden
+        name: hidden
+        required: false
+        widget: boolean
+      - label: Question
+        name: question
+        required: false
+        widget: string
+      - label: Days
+        name: days
+        required: false
+        widget: list
+      - label: Search
+        name: search
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Example text
+          name: placeholder
+          required: false
+          widget: string
+        - label: Distance label
+          name: distance_label
+          required: false
+          widget: string
+        - label: Distance options
+          name: distance_options
+          required: false
+          widget: list
+        - label: Empty
+          name: empty
+          required: false
+          widget: string
+      - label: Product card buttons
+        name: card_buttons
+        required: false
+        widget: list
+      - label: Note
+        name: note
+        required: false
+        widget: string
+      - label: Show
+        name: show
+        required: false
+        widget: string
+      - label: Item cta
+        name: item_cta
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Status
+          name: status
+          required: false
+          widget: string
+      - label: Item note
+        name: item_note
+        required: false
+        widget: string
+      - label: Item labels
+        name: item_labels
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Places
+          name: places
+          required: false
+          widget: string
+        - label: Open
+          name: open
+          required: false
+          widget: string
+        - label: Enquire
+          name: enquire
+          required: false
+          widget: string
+      - label: Ticket buttons
+        name: ticket_buttons
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Select
+          name: select
+          required: false
+          widget: string
+        - label: Selected
+          name: selected
+          required: false
+          widget: string
+        - label: Add
+          name: add
+          required: false
+          widget: string
+        - label: Added
+          name: added
+          required: false
+          widget: string
+        - label: Enquire
+          name: enquire
+          required: false
+          widget: string
+      - label: Year groups
+        name: year_groups
+        required: false
+        widget: list
+      - label: Featured
+        name: featured
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Small heading
+          name: kicker
+          required: false
+          widget: string
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Text
+          name: body
+          required: false
+          widget: markdown
+        - label: Note
+          name: note
+          required: false
+          widget: string
+      - label: Picture
+        name: picture
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Picture
+          name: image
+          required: false
+          widget: image
+        - label: Caption
+          name: caption
+          required: false
+          widget: string
+        - label: Photo credit
+          name: credit
+          required: false
+          widget: string
+      - label: Picture note
+        name: picture_note
+        required: false
+        widget: string
+    - label: Form
+      name: form
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Form
+        name: form_ref
+        required: false
+        widget: string
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Lead text
+        name: lead
+        required: false
+        widget: text
+      - label: Address
+        name: address
+        required: false
+        widget: text
+      - label: Delivery choices
+        name: delivery_choices
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Lagos
+          name: lagos
+          required: false
+          widget: list
+        - label: London
+          name: london
+          required: false
+          widget: list
+      - label: London note
+        name: london_note
+        required: false
+        widget: string
+      - label: Graphic
+        name: graphic
+        required: false
+        widget: list
+    - label: Call to action
+      name: cta
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Text
+        name: body
+        required: false
+        widget: markdown
+      - label: Buttons
+        name: buttons
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Status
+          name: status
+          required: false
+          widget: string
+      - label: Delivery line
+        name: delivery_line
+        required: false
+        widget: string
+      - label: Collection line
+        name: collection_line
+        required: false
+        widget: string
+      - label: Working
+        name: working
+        required: false
+        widget: list
+      - label: Notes ref
+        name: notes_ref
+        required: false
+        widget: string
+      - label: Venue
+        name: venue_ref
+        required: false
+        widget: string
+      - label: Graphic
+        name: graphic
+        required: false
+        widget: list
+      - label: Labels
+        name: labels
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Basket
+          name: basket
+          required: false
+          widget: string
+        - label: Add on
+          name: add_on
+          required: false
+          widget: string
+        - label: Add on price
+          name: add_on_price
+          required: false
+          widget: string
+        - label: Empty
+          name: empty
+          required: false
+          widget: string
+        - label: Selected
+          name: selected
+          required: false
+          widget: string
+      - label: Placeholder note
+        name: placeholder_note
+        required: false
+        widget: text
+    - label: Text
+      name: text
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Text
+        name: body
+        required: false
+        widget: markdown
+      - label: Content from
+        name: source
+        required: false
+        widget: string
+      - label: Edition ref
+        name: edition_ref
+        required: false
+        widget: string
+      - label: Side
+        name: side
+        required: false
+        widget: string
+      - label: Buttons
+        name: buttons
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+        - label: Status
+          name: status
+          required: false
+          widget: string
+      - label: Pictures
+        name: pictures
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Picture
+          name: image
+          required: false
+          widget: image
+        - label: Caption
+          name: caption
+          required: false
+          widget: string
+        - label: Photo credit
+          name: credit
+          required: false
+          widget: string
+      - label: Second line
+        name: subtitle
+        required: false
+        widget: string
+      - label: Fact
+        name: fact
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Value
+          name: value
+          required: false
+          widget: string
+        - label: Note
+          name: note
+          required: false
+          widget: string
+      - label: Picture
+        name: picture
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Picture
+          name: image
+          required: false
+          widget: image
+        - label: Caption
+          name: caption
+          required: false
+          widget: string
+        - label: Photo credit
+          name: credit
+          required: false
+          widget: string
+      - label: Footnote
+        name: footnote
+        required: false
+        widget: string
+      - label: Map label
+        name: map_label
+        required: false
+        widget: string
+      - label: Stops
+        name: stops
+        required: false
+        widget: list
+      - label: Venue
+        name: venue_ref
+        required: false
+        widget: string
+    - label: Table
+      name: table
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Lead text
+        name: lead
+        required: false
+        widget: text
+      - label: Columns
+        name: columns
+        required: false
+        widget: list
+      - label: Rows
+        name: rows
+        required: false
+        widget: list
+        field:
+          label: Row
+          name: row
+          widget: list
+      - label: Content from
+        name: source
+        required: false
+        widget: string
+      - label: Show only
+        name: filter
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Festival year
+          name: edition_year
+          required: false
+          widget: number
+          value_type: int
+        - label: City
+          name: city
+          required: false
+          widget: string
+    - label: Picture
+      name: picture_slot
+      widget: object
+      fields:
+      - label: Short name (no spaces)
+        name: id
+        required: false
+        widget: string
+      - label: Picture
+        name: image
+        required: false
+        widget: image
+      - label: Caption
+        name: caption
+        required: false
+        widget: string
+      - label: Photo credit
+        name: credit
+        required: false
+        widget: string
+  - label: Text
+    name: body
+    required: false
+    widget: markdown
+- name: forms
+  label: Forms
+  label_singular: Form
+  folder: forms
+  extension: json
+  format: json
+  create: false
+  summary: '{{id}}'
+  fields:
+  - label: Short name (no spaces)
+    name: id
+    required: true
+    widget: string
+  - label: Title
+    name: title
+    required: false
+    widget: string
+  - label: Fields
+    name: fields
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Name
+      name: name
+      required: false
+      widget: string
+    - label: Label
+      name: label
+      required: false
+      widget: string
+    - label: Example text
+      name: placeholder
+      required: false
+      widget: string
+    - label: Type
+      name: type
+      required: false
+      widget: string
+    - label: Choices
+      name: options
+      required: false
+      widget: list
+    - label: Required
+      name: required
+      required: false
+      widget: boolean
+  - label: Button
+    name: button
+    required: false
+    widget: string
+  - label: Messages
+    name: messages
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Under the form
+      name: under_form
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Sending
+        name: sending
+        required: false
+        widget: string
+      - label: Sent
+        name: sent
+        required: false
+        widget: string
+      - label: Not connected
+        name: not_connected
+        required: false
+        widget: string
+    - label: Error messages
+      name: errors
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Required
+        name: required
+        required: false
+        widget: string
+      - label: Too long
+        name: too_long
+        required: false
+        widget: string
+      - label: Invalid
+        name: invalid
+        required: false
+        widget: string
+      - label: Email required
+        name: email_required
+        required: false
+        widget: string
+      - label: Email too long
+        name: email_too_long
+        required: false
+        widget: string
+      - label: Email invalid
+        name: email_invalid
+        required: false
+        widget: string
+      - label: Check highlighted
+        name: check_highlighted
+        required: false
+        widget: string
+      - label: Robot
+        name: robot
+        required: false
+        widget: string
+      - label: Rate limited
+        name: rate_limited
+        required: false
+        widget: string
+      - label: Phone required
+        name: phone_required
+        required: false
+        widget: string
+      - label: Phone invalid
+        name: phone_invalid
+        required: false
+        widget: string
+      - label: Phone example
+        name: phone_example
+        required: false
+        widget: string
+      - label: Delivery
+        name: delivery
+        required: false
+        widget: string
+      - label: State
+        name: state
+        required: false
+        widget: string
+      - label: Postcode required
+        name: postcode_required
+        required: false
+        widget: string
+      - label: Postcode uk
+        name: postcode_uk
+        required: false
+        widget: string
+      - label: Cart unreadable
+        name: cart_unreadable
+        required: false
+        widget: string
+      - label: Failed
+        name: failed
+        required: false
+        widget: text
+      - label: London payment off
+        name: london_payment_off
+        required: false
+        widget: text
+      - label: About
+        name: about
+        required: false
+        widget: string
+      - label: Message
+        name: message
+        required: false
+        widget: string
+      - label: Message too long
+        name: message_too_long
+        required: false
+        widget: string
+      - label: Selling
+        name: selling
+        required: false
+        widget: string
+      - label: Interest
+        name: interest
+        required: false
+        widget: string
+    - label: Pop-up after sending
+      name: success_popup
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Small heading
+        name: kicker
+        required: false
+        widget: string
+      - label: Title
+        name: title
+        required: false
+        widget: string
+      - label: Text
+        name: body
+        required: false
+        widget: markdown
+      - label: Summary
+        name: summary
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Fields
+          name: fields
+          required: false
+          widget: list
+      - label: Items
+        name: items
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Text
+          name: body
+          required: false
+          widget: markdown
+      - label: Buttons
+        name: buttons
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Label
+          name: label
+          required: false
+          widget: string
+        - label: Link
+          name: href
+          required: false
+          widget: string
+      - label: Graphic
+        name: graphic
+        required: false
+        widget: list
+  - label: Field notes
+    name: field_notes
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Address 1
+      name: address_1
+      required: false
+      widget: string
+    - label: Address 2
+      name: address_2
+      required: false
+      widget: string
+    - label: Postcode
+      name: postcode
+      required: false
+      widget: string
+    - label: State
+      name: state
+      required: false
+      widget: string
+  - label: Note
+    name: note
+    required: false
+    widget: string
+- name: emails
+  label: Emails
+  label_singular: Email
+  folder: emails
+  extension: md
+  format: frontmatter
+  create: false
+  summary: '{{id}}: {{subject}}'
+  fields:
+  - label: Short name (no spaces)
+    name: id
+    required: true
+    widget: string
+  - label: Subject line
+    name: subject
+    required: false
+    widget: string
+  - label: Preview line
+    name: preview
+    required: false
+    widget: string
+  - label: Small heading
+    name: kicker
+    required: false
+    widget: string
+  - label: Main heading
+    name: heading
+    required: false
+    widget: string
+  - label: Footer
+    name: footer
+    required: false
+    widget: string
+  - label: Summary
+    name: summary
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Title
+      name: title
+      required: false
+      widget: string
+    - label: Fields
+      name: fields
+      required: false
+      widget: list
+  - label: Band
+    name: band
+    required: false
+    widget: string
+  - label: Text
+    name: body
+    required: false
+    widget: markdown
+  - label: Button
+    name: button
+    required: false
+    widget: string
+  - label: Small print
+    name: small_print
+    required: false
+    widget: string
+  - label: Order email
+    name: order_email
+    required: false
+    widget: boolean
+  - label: Totals
+    name: totals
+    required: false
+    widget: list
+  - label: Body collection
+    name: body_collection
+    required: false
+    widget: string
+  - label: Band button
+    name: band_button
+    required: false
+    widget: string
+  - label: Logo alt
+    name: logo_alt
+    required: false
+    widget: string
+  - label: Footer lines
+    name: footer_lines
+    required: false
+    widget: list
+  - label: Band buttons
+    name: band_buttons
+    required: false
+    widget: list
+  - label: Order parts
+    name: order_parts
+    required: false
+    widget: list
+  - label: Order questions
+    name: order_questions
+    required: false
+    widget: string
+  - label: To
+    name: to
+    required: false
+    widget: string
+  - label: Fields
+    name: fields
+    required: false
+    widget: list
+  - label: Oversold prefix
+    name: oversold_prefix
+    required: false
+    widget: string
+  - label: Test prefix
+    name: test_prefix
+    required: false
+    widget: string
+  - label: Test note
+    name: test_note
+    required: false
+    widget: string
