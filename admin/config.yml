@@ -1870,6 +1870,24 @@ collections:
       name: credit
       required: false
       widget: string
+  - label: Picture in the text
+    name: inline_image
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
   - label: Tags
     name: tags
     required: false
@@ -1956,6 +1974,24 @@ collections:
     name: file_url
     required: false
     widget: string
+  - label: Photos
+    name: photos
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
   - label: Outlet
     name: outlet
     required: false
@@ -2009,6 +2045,31 @@ collections:
       name: image
       required: false
       widget: image
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+    - label: Credit link
+      name: credit_url
+      required: false
+      widget: string
+    - label: Event type
+      name: event_type
+      required: false
+      widget: select
+      options:
+      - Bookchats
+      - Panel discussions
+      - Conversations
+      - Film
+      - Poetry
+      - Music
+      - Bookstore
+      - Marketplace
+      - Eat the Book
+      - School visits
+      - Volunteers
+      - Interviews
 - name: partners
   label: Partners
   label_singular: Partner
@@ -2062,6 +2123,10 @@ collections:
     name: url
     required: false
     widget: string
+  - label: Logo, one colour
+    name: logo_ink
+    required: false
+    widget: image
   - label: Blurb
     name: blurb
     required: false
@@ -2099,6 +2164,24 @@ collections:
     name: bio
     required: false
     widget: text
+  - label: Photo
+    name: photo
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
   - label: Order
     name: order
     required: false
@@ -2172,6 +2255,68 @@ collections:
       required: false
       widget: number
       value_type: int
+    - label: Photo
+      name: photo
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Picture
+        name: image
+        required: false
+        widget: image
+      - label: Caption
+        name: caption
+        required: false
+        widget: string
+      - label: Photo credit
+        name: credit
+        required: false
+        widget: string
+  - label: Main photo
+    name: photo
+    required: false
+    widget: object
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+    - label: Credit link
+      name: credit_url
+      required: false
+      widget: string
+  - label: Photos
+    name: photos
+    required: false
+    widget: list
+    collapsed: true
+    fields:
+    - label: Picture
+      name: image
+      required: false
+      widget: image
+    - label: Caption
+      name: caption
+      required: false
+      widget: string
+    - label: Photo credit
+      name: credit
+      required: false
+      widget: string
+    - label: Credit link
+      name: credit_url
+      required: false
+      widget: string
   - label: Accessibility
     name: accessibility
     required: false
