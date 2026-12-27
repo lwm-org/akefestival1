@@ -37,18 +37,18 @@ blocks:
   source: ''
   filter: {}
   items:
-  - title: ''
+  - title: '14'
     body: Years
   - title: Lagos · London
     body: Cities
-  - title: ''
+  - title: '2013'
     body: Since
   buttons: []
 - type: cards
   id: book-buzz-foundation
   kicker: Our story
   title: Fourteen years of Aké
-  lead: ''
+  lead: Writers, readers and artists, brought together in Nigeria every year since 2013, and from 2027 for a day in London.
   variant: timeline
   source: ''
   filter: {}
@@ -68,8 +68,8 @@ blocks:
   buttons: []
 - type: cards
   id: team
-  kicker: Book Buzz Foundation · {n} people · {n} trustees
-  title: Meet the team
+  kicker: A small team of women · {n} people, {n} trustees
+  title: Meet the Aké Team
   lead: Fourteen years of Aké, run by a small team in Lagos who love books, readers and the people who write them.
   variant: ''
   source: team
@@ -80,7 +80,7 @@ blocks:
     href: '#contact'
     status: live
   groups:
-    team: Meet the team
+    team: Meet the Aké Team
     trustees: Board of Trustees
 - type: cards
   id: partners
