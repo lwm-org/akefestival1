@@ -1,6 +1,7 @@
 {
   "name": "Lagos State Government",
   "kind": "partner",
+  "tier": "partner",
   "city": "lagos",
   "logo": {
     "image": "/images/partners/lasg.png",

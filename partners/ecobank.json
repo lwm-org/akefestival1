@@ -1,6 +1,7 @@
 {
   "name": "Ecobank",
   "kind": "partner",
+  "tier": "",
   "city": "lagos",
   "logo": {
     "image": "",

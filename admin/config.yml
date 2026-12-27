@@ -2162,6 +2162,14 @@ collections:
     - partner
     - media
     - venue
+  - label: Tier (applies in every city the partner is listed for)
+    name: tier
+    required: false
+    widget: select
+    options:
+    - partner
+    - sponsor
+    - supporter
   - label: City
     name: city
     required: false
@@ -3262,6 +3270,28 @@ collections:
         name: picture_note
         required: false
         widget: string
+      - label: Tiers
+        name: tiers
+        required: false
+        widget: list
+        collapsed: true
+        fields:
+        - label: Tier
+          name: tier
+          required: false
+          widget: select
+          options:
+          - partner
+          - sponsor
+          - supporter
+        - label: Title
+          name: title
+          required: false
+          widget: string
+        - label: Text
+          name: body
+          required: false
+          widget: string
     - label: Form
       name: form
       widget: object

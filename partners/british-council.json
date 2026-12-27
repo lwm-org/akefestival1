@@ -1,6 +1,7 @@
 {
   "name": "British Council",
   "kind": "partner",
+  "tier": "sponsor",
   "city": "lagos",
   "logo": {
     "image": "/images/partners/british-council-supported.png",

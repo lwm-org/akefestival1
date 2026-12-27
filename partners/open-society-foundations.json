@@ -1,6 +1,7 @@
 {
   "name": "Open Society Foundations",
   "kind": "partner",
+  "tier": "partner",
   "city": "lagos",
   "logo": {
     "image": "/images/partners/osf.png",

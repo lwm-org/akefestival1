@@ -1,6 +1,7 @@
 {
   "name": "Ginjaa Bookshop",
   "kind": "partner",
+  "tier": "supporter",
   "city": "london",
   "logo": {
     "image": "",

@@ -9,7 +9,7 @@ side_menu:
   href: '#book-buzz-foundation'
 - label: Team
   href: '#team'
-- label: Partners
+- label: Collaborators
   href: '#partners'
 - label: Contact
   href: '#contact'
@@ -85,11 +85,21 @@ blocks:
 - type: cards
   id: partners
   kicker: With thanks
-  title: Partners
-  lead: ''
+  title: Collaborators
+  lead: The partners, sponsors and supporters behind Aké Lagos and Aké London.
   variant: ''
   source: partners
   filter: {}
+  tiers:
+  - tier: partner
+    title: Partners
+    body: Our closest partners, with us from the start.
+  - tier: sponsor
+    title: Sponsors
+    body: Named on a session, a space or a part of the festival.
+  - tier: supporter
+    title: Supporters
+    body: The organisations that help make the festival happen.
   items: []
   buttons:
   - label: Become a partner

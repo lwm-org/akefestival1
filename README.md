@@ -61,6 +61,7 @@ House rule: no long dashes (em-dashes) anywhere. Use a comma, a colon, a full st
   - `books`: `book_chat` (the book chat's name as printed);
   - `review_issues`: `also` (the "Also in this issue" lines);
   - `posts`: `kind` (story or interview), `date_display`, `outlet`, `byline`, `source_url`, `recording_url`, `quote`, `status` (published or placeholder), and for interviews `guest`, `guest_description`, `interviewer`;
+  - `partners`: `tier` (partner, sponsor or supporter, empty when not placed), one tier for every city in the entry's `city`; `kind` still says what the organisation is (organiser, venue and so on);
   - `venues.hotels[]`: `address`, `email`, `rooms`, `walk_minutes`, `walk_distance` (as the venue states it, e.g. "400 m"), `whatsapp` (a wa.me link) and `whatsapp_display` (the number as printed);
   - `tickets`: `price_minor` and `currency` (see Money below), `takes_add_ons` (an add-on can be added to this ticket), `add_on` (this ticket is itself an add-on), `highlight` (the ticket to draw attention to);
   - `editions/2027-lagos.json`: a stub, because the dump names Aké Lagos 2027 with dates to be announced.

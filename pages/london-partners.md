@@ -78,13 +78,23 @@ blocks:
   id: partners
   kicker: ''
   title: London partners
-  lead: ''
+  lead: The partners, sponsors and supporters of Aké London.
   variant: ''
   source: partners
   filter:
     city:
     - london
     - both
+  tiers:
+  - tier: partner
+    title: Partners
+    body: Our closest partners, with us from the start.
+  - tier: sponsor
+    title: Sponsors
+    body: Named on a session, a space or a part of the festival.
+  - tier: supporter
+    title: Supporters
+    body: The organisations that help make the festival happen.
   items: []
   buttons: []
 ---

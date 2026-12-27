@@ -1,6 +1,7 @@
 {
   "name": "Sterling Bank",
   "kind": "partner",
+  "tier": "partner",
   "city": "both",
   "logo": {
     "image": "/images/partners/sterling-bank.png",

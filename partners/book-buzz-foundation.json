@@ -1,6 +1,7 @@
 {
   "name": "Book Buzz Foundation",
   "kind": "organiser",
+  "tier": "",
   "city": "both",
   "logo": {
     "image": "",

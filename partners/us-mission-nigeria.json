@@ -1,6 +1,7 @@
 {
   "name": "U.S. Mission Nigeria",
   "kind": "partner",
+  "tier": "sponsor",
   "city": "lagos",
   "logo": {
     "image": "/images/partners/us-mission.png",

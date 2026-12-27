@@ -1,6 +1,7 @@
 {
   "name": "Gateway House",
   "kind": "venue",
+  "tier": "partner",
   "city": "london",
   "logo": {
     "image": "",
