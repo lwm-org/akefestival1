@@ -6,5 +6,55 @@
   "map_note": "South-east London · Elizabeth line",
   "travel": "Gateway House is in Woolwich, south-east London. Woolwich station is on the Elizabeth line, so central London is a direct ride away.\n\nA modern conference venue with its own kitchen, a short walk from Woolwich station.",
   "hotels": [],
-  "accessibility": "Step-free routes, seating, quiet space and companion tickets. Details to be confirmed with the venue before launch."
+  "accessibility": "Step-free routes, seating, quiet space and companion tickets. Details to be confirmed with the venue before launch.",
+  "photos": [
+    {
+      "image": "/images/london/gateway-house.webp",
+      "caption": "Gateway House, Woolwich",
+      "credit": "Photo: Tom Page, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Gateway_House,_Woolwich_2024-09-19.jpg"
+    },
+    {
+      "image": "/images/london/gateway-house-side.webp",
+      "caption": "Gateway House, Woolwich",
+      "credit": "Photo: Kleon3, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:2016_Woolwich,_Gateway_House_1.jpg"
+    },
+    {
+      "image": "/images/london/gateway-house-entrance.webp",
+      "caption": "The entrance to Gateway House, Woolwich",
+      "credit": "Photo: Kleon3, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:2016_Woolwich,_Gateway_House_4.jpg"
+    },
+    {
+      "image": "/images/london/woolwich-elizabeth-line.webp",
+      "caption": "Woolwich Elizabeth line station",
+      "credit": "Photo: Marathon, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Woolwich_Elizabeth_Line_station_-_geograph.org.uk_-_7185010.jpg"
+    },
+    {
+      "image": "/images/london/woolwich-station-square.webp",
+      "caption": "Woolwich Elizabeth line station entrance",
+      "credit": "Photo: Marathon, CC BY-SA 2.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Woolwich_Elizabeth_Line_station_-_geograph.org.uk_-_7203522.jpg"
+    },
+    {
+      "image": "/images/london/royal-arsenal.webp",
+      "caption": "The Royal Arsenal, Woolwich",
+      "credit": "Photo: Braveheart, CC BY-SA 4.0",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Royal_Arsenal_Brass_Foundry,_Woolwich.jpg"
+    },
+    {
+      "image": "/images/london/woolwich-pier.webp",
+      "caption": "Woolwich Arsenal Pier on the Thames",
+      "credit": "Photo: Oxyman, CC BY 2.5",
+      "credit_url": "https://commons.wikimedia.org/wiki/File:Woolwich_Arsenal_Pier_1.jpg"
+    }
+  ],
+  "photo": {
+    "image": "/images/london/gateway-house.webp",
+    "caption": "Gateway House, Woolwich",
+    "credit": "Photo: Tom Page, CC BY-SA 2.0",
+    "credit_url": "https://commons.wikimedia.org/wiki/File:Gateway_House,_Woolwich_2024-09-19.jpg"
+  }
 }

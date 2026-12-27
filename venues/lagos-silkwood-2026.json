@@ -17,7 +17,12 @@
         "Superior Room, 1 Queen Size Bed, N110,000",
         "Deluxe Room, 1 Queen Size Bed, N130,000"
       ],
-      "walk_minutes": null
+      "walk_minutes": null,
+      "photo": {
+        "image": "/images/venues/ivy-emerald.webp",
+        "caption": "Ivy Emerald Hotel",
+        "credit": ""
+      }
     },
     {
       "name": "Radisson Blu Hotel, Ikeja",
@@ -29,7 +34,12 @@
         "Superior Bedroom, 1 Queen Size Bed, N400,000",
         "Executive Room- Lounge Access, 1 Queen Size Bed, N460,000"
       ],
-      "walk_minutes": null
+      "walk_minutes": null,
+      "photo": {
+        "image": "/images/venues/radisson.webp",
+        "caption": "Radisson Blu Hotel, Ikeja",
+        "credit": ""
+      }
     },
     {
       "name": "LimeRidge Signature Hotel",
@@ -42,7 +52,12 @@
         "Executive Room, 1 Full Bed Size, N110,000",
         "Superior Room, 1 Full Bed Size, N120,000"
       ],
-      "walk_minutes": null
+      "walk_minutes": null,
+      "photo": {
+        "image": "/images/venues/limeridge.webp",
+        "caption": "LimeRidge Signature Hotel",
+        "credit": ""
+      }
     },
     {
       "name": "Savoy Summerset Hotel",
@@ -54,7 +69,12 @@
         "Standard Room, 1 Full Size Bed, N100,000",
         "Executive Room, 1 Full Size Bed, N115,000"
       ],
-      "walk_minutes": null
+      "walk_minutes": null,
+      "photo": {
+        "image": "/images/venues/savoy.webp",
+        "caption": "Savoy Summerset Hotel",
+        "credit": ""
+      }
     },
     {
       "name": "The Classio Hotel by House J",
@@ -66,8 +86,19 @@
         "Standard Bedroom, 1 Full Size Bed, N60,000",
         "Deluxe Bedroom, 1 Full Size Bed, N70,000 (Breakfast for 1 guest)"
       ],
-      "walk_minutes": null
+      "walk_minutes": null,
+      "photo": {
+        "image": "",
+        "caption": "The Classio Hotel by House J",
+        "credit": ""
+      }
     }
   ],
-  "accessibility": ""
+  "accessibility": "",
+  "photo": {
+    "image": "/images/venues/silkwood.webp",
+    "caption": "Silkwood Hotel Ikeja",
+    "credit": ""
+  },
+  "photos": []
 }
