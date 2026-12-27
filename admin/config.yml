@@ -1763,6 +1763,10 @@ collections:
     name: description_sentence
     required: false
     widget: text
+  - label: Buy link (Ouida Books)
+    name: buy_url
+    required: false
+    widget: string
   - label: Order email
     name: buy_email
     required: false

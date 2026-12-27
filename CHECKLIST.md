@@ -94,7 +94,8 @@ Everything the source text leaves open, by page. Each line says where the answer
 ## Aké Review (`/review`)
 
 - [ ] 2026 cover (Volume XIII): no picture yet.
-- [ ] 2014 volume number: not stated.
+- [ ] 2014 volume number: not stated (the redesign has none either).
+- [x] Buy link on every issue, its Ouida Books page (`https://ouidalagos.com/product/ake-review-<year>/`); prices match Ouida's December 2026 list (₦20,000, 2026 ₦25,000).
 - [ ] Order email for issues is set to office@akefestival.org (from the London shop note); confirm.
 
 ## Shop (`/shop`, `/merch`, `/cart`)

@@ -20,7 +20,7 @@ REQUIRED = {
     "sessions": ["title", "edition_year", "city", "strand_ref", "day", "start", "end", "people", "description", "recording_url", "status"],
     "guests": ["name", "role", "edition_year", "city", "bio", "book", "session_refs", "portrait"],
     "books": ["title", "author", "edition_year", "session_ref", "host", "cover", "blurb", "buy_url", "recording_url"],
-    "review_issues": ["year", "volume", "price_ngn_minor", "cover_image", "cover_quote", "interviewee", "inside", "description_sentence", "buy_email"],
+    "review_issues": ["year", "volume", "price_ngn_minor", "cover_image", "cover_quote", "interviewee", "inside", "description_sentence", "buy_url", "buy_email"],
     "recordings": ["edition_year", "theme", "playlist_url", "count", "featured", "items", "not_yet_text"],
     "posts": ["title", "date", "city", "excerpt", "image", "tags"],
     "press": ["kind", "title", "date", "summary", "file_url", "outlet"],
@@ -139,6 +139,8 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
                 check_required(rel, data.keys(), REQUIRED[collection])
                 if collection == "recordings":
                     check_recordings(rel, data)
+                if collection == "review_issues" and data.get("buy_url") and not str(data["buy_url"]).startswith("https://"):
+                    problems.append(f"{rel}: 'buy_url' must start with https://")
                 if collection in ("books", "sessions"):
                     check_youtube(rel, "recording_url", data.get("recording_url", ""))
                 for (coll, field), allowed in ENUMS.items():
