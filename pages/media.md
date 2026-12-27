@@ -71,8 +71,8 @@ blocks:
     href: /media/press#press-pass
     status: live
   picture:
-    image: ''
-    caption: A panel on stage at Aké 2026
+    image: /images/photos/dsc-2969.webp
+    caption: Hands up for questions, Aké 2025
     credit: ''
   picture_note: Press photo · Aké 2026
 - type: cards

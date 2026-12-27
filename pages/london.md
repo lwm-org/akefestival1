@@ -55,8 +55,8 @@ blocks:
     href: '#whats-on'
     status: live
   picture:
-    image: ''
-    caption: Aké Festival, Lagos
+    image: /images/photos/dsc04137.webp
+    caption: The audience at a book chat, Aké 2025
     credit: ''
   footnote: Organised by Book Buzz Foundation.
 - type: cards

@@ -4,5 +4,37 @@
   "date": "",
   "summary": "Festival photography, cleared for press use.",
   "file_url": "",
-  "outlet": ""
+  "outlet": "",
+  "photos": [
+    {
+      "image": "/images/photos/dsc-2830.webp",
+      "caption": "A panel on stage, Aké 2025",
+      "credit": ""
+    },
+    {
+      "image": "/images/photos/dsc-2969.webp",
+      "caption": "Hands up for questions, Aké 2025",
+      "credit": ""
+    },
+    {
+      "image": "/images/photos/dsc-3162.webp",
+      "caption": "A performance on the main stage, Aké 2025",
+      "credit": ""
+    },
+    {
+      "image": "/images/photos/dsc04137.webp",
+      "caption": "The audience at a book chat, Aké 2025",
+      "credit": ""
+    },
+    {
+      "image": "/images/photos/dsc04184.webp",
+      "caption": "The band at the evening concert, Aké 2025",
+      "credit": ""
+    },
+    {
+      "image": "/images/photos/dsc05161.webp",
+      "caption": "Friends at the photo wall, Aké 2025",
+      "credit": ""
+    }
+  ]
 }

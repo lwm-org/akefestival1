@@ -25,8 +25,8 @@ hero:
 blocks:
 - type: picture_slot
   id: photo
-  image: ''
-  caption: A panel on stage at Aké 2026
+  image: /images/photos/dsc-2830.webp
+  caption: A panel on stage, Aké 2025
   credit: ''
 - type: cards
   id: press-kit
