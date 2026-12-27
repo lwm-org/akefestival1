@@ -16,7 +16,8 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [ ] Gallery band: "{number} moments from four days in Lagos". The 2026 festival ran three days. Confirm.
 - [ ] Eight hero photos (four Lagos, four London): only descriptions exist. Pages > `/` > lagos-side / london-side > Pictures.
 - [ ] Seven home news cards are placeholders (status *placeholder* in News stories): write them or remove them.
-- [ ] Partner logos and website links for every partner (Partners).
+- [x] Partner logos for Lagos State Government, Open Society Foundations, Sterling Bank, British Council and U.S. Mission Nigeria, colour and one-colour (Partners > Logo).
+- [ ] Logos for Book Buzz Foundation, Ecobank, MTN, Gateway House and Ginjaa Bookshop, and website links for every partner. Logos for the five sponsor-only names are in `public/images/partners/` until the partner list is settled.
 
 ## Festivals (all years)
 
@@ -28,7 +29,8 @@ Everything the source text leaves open, by page. Each line says where the answer
 ## Aké Lagos (`/lagos` and sub-pages)
 
 - [ ] Guest bios marked "(no bio yet)": Shae Primus, Jide Martin, Olufikayo Adeola, Savy Henry, Halima Mason, Abdulkareem Baba-Aminu, Damilola Solesi.
-- [ ] Guest portraits (12). Lola Shoneyin's credit is in place: "Photo credit: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons".
+- [x] Guest portraits for 11 guests (Guests > Portrait).
+- [ ] Lola Shoneyin's portrait: Aké's own photo (parked in `parked-needs-decision/team/`) or the Wikimedia one, whose credit is in place: "Photo credit: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons".
 - [ ] Programme slots marked "To be added": Thu 19 Nov 10:00, 12:30, 15:30; Fri 20 Nov 10:00, 14:00; Sat 21 Nov 11:15.
 - [ ] Day and time for the ten book chats named under Festival books, The Future of Creative Work with Artificial Intelligence panel and the Opening ceremony (Programme sessions, status *unscheduled*).
 - [ ] The 2026 programme PDF ("coming soon").
@@ -75,17 +77,20 @@ Everything the source text leaves open, by page. Each line says where the answer
 ## About Us (`/about`)
 
 - [x] The facts strip: 14 years, since 2013, as on the sponsor's About page. Pages > `/about` > facts.
-- [ ] Team bios (all but Lola Shoneyin) and photos.
+- [x] Team photos for Tobechukwu Anyachebelu, Ayomide Oshunluyi and Oyeshola Oloyede (Team > Photo).
+- [ ] Team bios (all but Lola Shoneyin), Lola Shoneyin's team photo (see Guests) and the trustees' photos.
 - [ ] Nancy Sabo is removed from the team, following the sponsor's team list. Confirm.
 
 ## Media and press (`/media`, `/media/press`, `/media/gallery`)
 
 - [ ] The 2026 press release file: "available for download here" (Press kit > press release > File link).
-- [ ] Logo files and press photos (Press kit).
+- [x] Logo files (5000 px PNG, both logos) and six Aké 2025 photos in the press kit (Press kit > Logos, Photos). Confirm the photos are cleared for press use.
 - [ ] ARISE News report link (Press kit > ARISE News).
 - [ ] Press pass form: the source text names the form but not its fields (Forms > press-pass).
-- [ ] 2026 gallery: 29 captions, no photos yet (Gallery > 2026). Photos for every other year: "Photos from Aké {year} aren't online yet."
-- [ ] Photo: "A panel on stage at Aké 2026".
+- [x] 2026 gallery: the 19 festival photos with their captions replace the 29 caption-only slots (Gallery > 2026).
+- [x] Gallery 2016 to 2025: 61 festival photos by event type (Gallery > each year). 2013 to 2015, 2020 and 2021 have none.
+- [ ] 29 untagged festival photos (`DSC_*`, `IMG_*`): year and caption not stated; parked in `parked-needs-decision/gallery/`.
+- [x] Photo slots on `/media` and `/media/press`: Aké 2025 stage photos (no 2026 stage photo was sent; captions say 2025).
 
 ## News (`/news`)
 
@@ -97,7 +102,7 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## Aké Review (`/review`)
 
-- [ ] 2026 cover (Volume XIII): no picture yet.
+- [x] 2026 cover (Volume XIII).
 - [ ] 2014 volume number: not stated (the redesign has none either).
 - [x] Buy link on every issue, its Ouida Books page (`https://ouidalagos.com/product/ake-review-<year>/`); prices match Ouida's December 2026 list (₦20,000, 2026 ₦25,000).
 - [ ] Order email for issues is set to office@akefestival.org (from the London shop note); confirm.
@@ -107,7 +112,7 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [ ] All prices: "Prices are placeholders for Aké to confirm."
 - [ ] London prices in pounds for every product (Shop products > Price in pence; empty for now).
 - [ ] Colours: Native Intelligence Tee is "Sand and others" and Aké London Tee "Logo blue and others"; name the others.
-- [ ] Product photos (front, back, close-up for tees; one photo otherwise).
+- [ ] Product photos (front, back, close-up for tees; one photo otherwise). Only the Aké Classic Tee front is in.
 - [ ] Size guide: chest and length in cm for S to XXL.
 - [ ] Which products are *Featured*.
 - [ ] London shop payment: "Online payment for Shop Aké London isn't switched on yet"; Checkout on the London tickets page reads "Soon".

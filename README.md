@@ -30,7 +30,8 @@ You can change things in two ways:
 | `pages/` | One file per page of the site: its top section and the sections below it, in order |
 | `forms/` | Form fields, the messages under each form, error messages and the pop-up after sending |
 | `emails/` | Every email the site sends |
-| `public/images/` | Pictures, served at `/images/...` |
+| `public/images/` | Pictures, served at `/images/...`; `public/files/` holds downloads; `public/favicon.ico`, `icon.png` and `apple-touch-icon.png` are the site icons |
+| `parked-needs-decision/` | Pictures waiting for a decision; no site reads them |
 | `admin/config.yml` | The content manager's setup |
 | `CHECKLIST.md` | Everything still to fill in |
 
@@ -58,12 +59,19 @@ House rule: no long dashes (em-dashes) anywhere. Use a comma, a colon, a full st
 - To add a field: change the schema first, then add the field to the files (with a value or an empty one on every entry), then declare it in `admin/config.yml` so editors see it and the content manager keeps it when it saves, then add it to `REQUIRED` in `scripts/validate.py` if every entry must carry it.
 - Fields this repository carries beyond the schema's list, all declared in `admin/config.yml`:
   - every collection: `order` where entries have a set order;
-  - `books`: `book_chat` (the book chat's name as printed);
-  - `review_issues`: `also` (the "Also in this issue" lines);
-  - `posts`: `kind` (story or interview), `date_display`, `outlet`, `byline`, `source_url`, `recording_url`, `quote`, `status` (published or placeholder), and for interviews `guest`, `guest_description`, `interviewer`;
+  - `books`: `book_chat` (the book chat's name as printed), `recording_url` (the book chat on YouTube);
+  - `review_issues`: `also` (the "Also in this issue" lines), `buy_url` (the issue on Ouida Books);
+  - `recordings`: `items`, each `{title, url, event_type, thumbnail}`; `event_type` is one of Bookchats, Panel discussions, Conversations, Film, Poetry, Music, Bookstore, Marketplace, Eat the Book, School visits, Volunteers, Interviews; an empty `thumbnail` means YouTube's own;
+  - `gallery.photos[]`: `credit`, `credit_url`, `event_type` (same labels as recordings);
+  - `team`: `photo` (a picture slot);
+  - `venues`: `photo` (main picture slot) and `photos` (a list of picture slots with `credit_url` for licensed photos); `venues.hotels[]`: `photo`;
+  - `partners`: `logo_ink` (the one-colour logo);
+  - `press`: `photos` (picture slots) and `files` (`{label, url}` downloads);
+  - `posts`: `kind` (story or interview), `date_display`, `outlet`, `byline`, `source_url`, `also_in` (other outlets that ran the piece, `{outlet, source_url}`), `recording_url`, `quote`, `status` (published or placeholder), `inline_image` (a picture slot inside the text), and for interviews `guest`, `guest_description`, `interviewer`, `year`, `length_minutes`;
   - `partners`: `tier` (partner, sponsor or supporter, empty when not placed), one tier for every city in the entry's `city`; `kind` still says what the organisation is (organiser, venue and so on);
   - `venues.hotels[]`: `address`, `email`, `rooms`, `walk_minutes`, `walk_distance` (as the venue states it, e.g. "400 m"), `whatsapp` (a wa.me link) and `whatsapp_display` (the number as printed);
   - `tickets`: `price_minor` and `currency` (see Money below), `takes_add_ons` (an add-on can be added to this ticket), `add_on` (this ticket is itself an add-on), `highlight` (the ticket to draw attention to);
+  - `data/site.json`: `brand` (the official logos, logos for dark grounds, share pictures and icons) and `launch.london_programme` (false hides `/london/programme` until launch);
   - `editions/2027-lagos.json`: a stub, because the dump names Aké Lagos 2027 with dates to be announced.
 - Picture slots everywhere have one shape: `{image, caption, credit}`. An empty `image` means the design draws the caption in an empty frame.
 - Money is integer minor units plus a currency code. `null` means not set yet, never zero.
