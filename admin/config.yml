@@ -44,6 +44,75 @@ collections:
       name: logo
       required: false
       widget: image
+    - label: Official logos and icons
+      name: brand
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Logo
+        name: logo
+        required: false
+        widget: image
+      - label: Logo, small
+        name: logo_small
+        required: false
+        widget: image
+      - label: Logo on dark
+        name: logo_white
+        required: false
+        widget: image
+      - label: Logo on dark, small
+        name: logo_white_small
+        required: false
+        widget: image
+      - label: London logo
+        name: logo_london
+        required: false
+        widget: image
+      - label: London logo, small
+        name: logo_london_small
+        required: false
+        widget: image
+      - label: London logo on dark
+        name: logo_london_white
+        required: false
+        widget: image
+      - label: London logo on dark, small
+        name: logo_london_white_small
+        required: false
+        widget: image
+      - label: Share picture
+        name: og_image
+        required: false
+        widget: image
+      - label: Share picture, London
+        name: og_image_london
+        required: false
+        widget: image
+      - label: Favicon
+        name: favicon
+        required: false
+        widget: string
+      - label: App icon
+        name: icon
+        required: false
+        widget: string
+      - label: Home screen icon
+        name: apple_touch_icon
+        required: false
+        widget: string
+    - label: Launch switches
+      name: launch
+      required: false
+      widget: object
+      collapsed: true
+      fields:
+      - label: Show the London programme
+        name: london_programme
+        required: false
+        widget: boolean
+        default: false
     - label: Top bar
       name: topbar
       required: false
@@ -1891,6 +1960,19 @@ collections:
     name: outlet
     required: false
     widget: string
+  - label: Files
+    name: files
+    required: false
+    widget: list
+    fields:
+    - label: Label
+      name: label
+      required: false
+      widget: string
+    - label: Link
+      name: url
+      required: false
+      widget: string
 - name: gallery
   label: Gallery
   label_singular: Gallery year

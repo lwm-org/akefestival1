@@ -9,6 +9,24 @@
     "ARTS & BOOK FESTIVAL"
   ],
   "logo": "/images/brand/ake-festival-white.png",
+  "brand": {
+    "logo": "/images/brand/ake-logo.png",
+    "logo_small": "/images/brand/ake-logo-600.png",
+    "logo_white": "/images/brand/ake-festival-white.png",
+    "logo_white_small": "/images/brand/ake-festival-white-600.png",
+    "logo_london": "/images/brand/ake-london-logo.png",
+    "logo_london_small": "/images/brand/ake-london-logo-600.png",
+    "logo_london_white": "/images/brand/ake-london-logo-white.png",
+    "logo_london_white_small": "/images/brand/ake-london-logo-white-600.png",
+    "og_image": "/images/brand/og-card.jpg",
+    "og_image_london": "/images/brand/og-card-london.jpg",
+    "favicon": "/favicon.ico",
+    "icon": "/icon.png",
+    "apple_touch_icon": "/apple-touch-icon.png"
+  },
+  "launch": {
+    "london_programme": false
+  },
   "topbar": {
     "logo_label_lagos": "Aké Arts & Book Festival, home",
     "logo_label_london": "Aké London, home",
