@@ -6,8 +6,12 @@ date_display: ''
 city: lagos
 excerpt: The writer and cancer advocate on turning years of violence and illness into On Close Examination.
 image:
-  image: ''
-  caption: How living with cancer inspired me to write my memoir – Gloria Chinyere Okwu
+  image: /images/news/gloria-okwu-ake-2026.webp
+  caption: Gloria Chinyere Okwu at Aké 2026
+  credit: ''
+inline_image:
+  image: /images/news/gloria-okwu-portrait.webp
+  caption: Gloria Chinyere Okwu
   credit: ''
 tags:
 - Conversations

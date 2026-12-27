@@ -6,8 +6,8 @@ date_display: November 2026
 city: lagos
 excerpt: ''
 image:
-  image: ''
-  caption: Ten books from the 2026 festival to read this holiday
+  image: /images/gallery/2026/2026-bookstore-shelves.webp
+  caption: Over 10,000 books on the shelves
   credit: ''
 tags: []
 outlet: ''

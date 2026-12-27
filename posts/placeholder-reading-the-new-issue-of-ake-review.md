@@ -6,8 +6,8 @@ date_display: November 2026
 city: shared
 excerpt: ''
 image:
-  image: ''
-  caption: Reading the new issue of Aké Review
+  image: /images/review/ake-review-2026-vol13.webp
+  caption: Aké Review 2026, Volume XIII
   credit: ''
 tags:
 - Aké Review

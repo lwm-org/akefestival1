@@ -6,8 +6,8 @@ date_display: December 2026
 city: lagos
 excerpt: ''
 image:
-  image: ''
-  caption: 'Native Intelligence: looking back at Aké 2026'
+  image: /images/gallery/2026/2026-panel-granta-2.webp
+  caption: Granta's Nigeria issue, launched at Aké
   credit: ''
 tags: []
 outlet: ''
