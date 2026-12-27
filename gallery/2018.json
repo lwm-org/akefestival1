@@ -2,5 +2,30 @@
   "year": 2018,
   "title": "Aké 2018",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat at Fantastical Futures, 2018",
+      "image": "/images/gallery/2018/2018-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat, 2018",
+      "image": "/images/gallery/2018/2018-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat, 2018",
+      "image": "/images/gallery/2018/2018-bookchat-3.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A panel, 2018",
+      "image": "/images/gallery/2018/2018-panel-1.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    }
+  ]
 }

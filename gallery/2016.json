@@ -2,5 +2,72 @@
   "year": 2016,
   "title": "Aké 2016",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat, 2016",
+      "image": "/images/gallery/2016/2016-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat, 2016",
+      "image": "/images/gallery/2016/2016-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Authors with their books after a book chat, 2016",
+      "image": "/images/gallery/2016/2016-bookchat-3.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat, 2016",
+      "image": "/images/gallery/2016/2016-bookchat-4.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "The festival bookstore, 2016",
+      "image": "/images/gallery/2016/2016-bookstore-1.webp",
+      "credit": "",
+      "event_type": "Bookstore"
+    },
+    {
+      "caption": "Laughter on the Conversation stage, 2016",
+      "image": "/images/gallery/2016/2016-conversation-1.webp",
+      "credit": "",
+      "event_type": "Conversations"
+    },
+    {
+      "caption": "Conversations, 2016",
+      "image": "/images/gallery/2016/2016-conversation-2.webp",
+      "credit": "",
+      "event_type": "Conversations"
+    },
+    {
+      "caption": "Conversations, 2016",
+      "image": "/images/gallery/2016/2016-conversation-3.webp",
+      "credit": "",
+      "event_type": "Conversations"
+    },
+    {
+      "caption": "Music, 2016",
+      "image": "/images/gallery/2016/2016-music-1.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "A school visit, 2016",
+      "image": "/images/gallery/2016/2016-school-1.webp",
+      "credit": "",
+      "event_type": "School visits"
+    },
+    {
+      "caption": "A school visit, 2016",
+      "image": "/images/gallery/2016/2016-school-2.webp",
+      "credit": "",
+      "event_type": "School visits"
+    }
+  ]
 }

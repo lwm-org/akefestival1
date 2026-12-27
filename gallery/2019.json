@@ -2,5 +2,96 @@
   "year": 2019,
   "title": "Aké 2019",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat, 2019",
+      "image": "/images/gallery/2019/2019-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat, 2019",
+      "image": "/images/gallery/2019/2019-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "The festival bookstore, 2019",
+      "image": "/images/gallery/2019/2019-bookstore-1.webp",
+      "credit": "",
+      "event_type": "Bookstore"
+    },
+    {
+      "caption": "Friends in the bookstore, 2019",
+      "image": "/images/gallery/2019/2019-bookstore-2.webp",
+      "credit": "",
+      "event_type": "Bookstore"
+    },
+    {
+      "caption": "Music, 2019",
+      "image": "/images/gallery/2019/2019-concert-1.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "On stage at the Aké concert, 2019",
+      "image": "/images/gallery/2019/2019-concert-2.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "Eat the Book, 2019",
+      "image": "/images/gallery/2019/2019-eat-the-book-1.webp",
+      "credit": "",
+      "event_type": "Eat the Book"
+    },
+    {
+      "caption": "Lunch at Eat the Book, 2019",
+      "image": "/images/gallery/2019/2019-eat-the-book-2.webp",
+      "credit": "",
+      "event_type": "Eat the Book"
+    },
+    {
+      "caption": "The Marketplace, 2019",
+      "image": "/images/gallery/2019/2019-marketplace-1.webp",
+      "credit": "",
+      "event_type": "Marketplace"
+    },
+    {
+      "caption": "A panel, 2019",
+      "image": "/images/gallery/2019/2019-panel-1.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    },
+    {
+      "caption": "Authors with their books, 2019",
+      "image": "/images/gallery/2019/2019-panel-2.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    },
+    {
+      "caption": "Poetry, 2019",
+      "image": "/images/gallery/2019/2019-poetry-1.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    },
+    {
+      "caption": "Poetry, 2019",
+      "image": "/images/gallery/2019/2019-poetry-2.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    },
+    {
+      "caption": "A school visit, 2019",
+      "image": "/images/gallery/2019/2019-school-1.webp",
+      "credit": "",
+      "event_type": "School visits"
+    },
+    {
+      "caption": "A school visit, 2019",
+      "image": "/images/gallery/2019/2019-school-2.webp",
+      "credit": "",
+      "event_type": "School visits"
+    }
+  ]
 }

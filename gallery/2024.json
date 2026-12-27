@@ -2,5 +2,48 @@
   "year": 2024,
   "title": "Aké 2024",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat, 2024",
+      "image": "/images/gallery/2024/2024-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "After a book chat at Finding Freedom, 2024",
+      "image": "/images/gallery/2024/2024-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Book in hand after a book chat, 2024",
+      "image": "/images/gallery/2024/2024-bookchat-3.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Three authors at Finding Freedom, 2024",
+      "image": "/images/gallery/2024/2024-bookchat-4.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A panel, 2024",
+      "image": "/images/gallery/2024/2024-panel-1.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    },
+    {
+      "caption": "Panellists at Finding Freedom, 2024",
+      "image": "/images/gallery/2024/2024-panel-2.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    },
+    {
+      "caption": "A panel, 2024",
+      "image": "/images/gallery/2024/2024-panel-3.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    }
+  ]
 }

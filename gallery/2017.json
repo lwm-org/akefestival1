@@ -2,5 +2,30 @@
   "year": 2017,
   "title": "Aké 2017",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat, 2017",
+      "image": "/images/gallery/2017/2017-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Music, 2017",
+      "image": "/images/gallery/2017/2017-music-1.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "Music, 2017",
+      "image": "/images/gallery/2017/2017-music-2.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "Guests after a panel, 2017",
+      "image": "/images/gallery/2017/2017-panel-1.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    }
+  ]
 }

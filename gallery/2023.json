@@ -2,5 +2,72 @@
   "year": 2023,
   "title": "Aké 2023",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "Honey & Spice and Love in Colour, 2023",
+      "image": "/images/gallery/2023/2023-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Three authors and their books, 2023",
+      "image": "/images/gallery/2023/2023-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "Authors and their books, 2023",
+      "image": "/images/gallery/2023/2023-bookchat-3.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "The festival bookstore, 2023",
+      "image": "/images/gallery/2023/2023-bookstore-1.webp",
+      "credit": "",
+      "event_type": "Bookstore"
+    },
+    {
+      "caption": "The festival bookstore, 2023",
+      "image": "/images/gallery/2023/2023-bookstore-2.webp",
+      "credit": "",
+      "event_type": "Bookstore"
+    },
+    {
+      "caption": "Poetry, 2023",
+      "image": "/images/gallery/2023/2023-poetry-1.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    },
+    {
+      "caption": "Palm Wine and Poetry, 2023",
+      "image": "/images/gallery/2023/2023-poetry-2.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    },
+    {
+      "caption": "Volunteers, 2023",
+      "image": "/images/gallery/2023/2023-volunteers-1.webp",
+      "credit": "",
+      "event_type": "Volunteers"
+    },
+    {
+      "caption": "Volunteers, 2023",
+      "image": "/images/gallery/2023/2023-volunteers-2.webp",
+      "credit": "",
+      "event_type": "Volunteers"
+    },
+    {
+      "caption": "A volunteer receives her certificate, 2023",
+      "image": "/images/gallery/2023/2023-volunteers-3.webp",
+      "credit": "",
+      "event_type": "Volunteers"
+    },
+    {
+      "caption": "Volunteers, 2023",
+      "image": "/images/gallery/2023/2023-volunteers-4.webp",
+      "credit": "",
+      "event_type": "Volunteers"
+    }
+  ]
 }

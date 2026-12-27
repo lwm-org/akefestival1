@@ -2,5 +2,54 @@
   "year": 2022,
   "title": "Aké 2022",
   "intro": "",
-  "photos": []
+  "photos": [
+    {
+      "caption": "A book chat, 2022",
+      "image": "/images/gallery/2022/2022-bookchat-1.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "A book chat at Homecoming, 2022",
+      "image": "/images/gallery/2022/2022-bookchat-2.webp",
+      "credit": "",
+      "event_type": "Bookchats"
+    },
+    {
+      "caption": "An interview, 2022",
+      "image": "/images/gallery/2022/2022-interview-1.webp",
+      "credit": "",
+      "event_type": "Interviews"
+    },
+    {
+      "caption": "Music at Aké, Homecoming 2022",
+      "image": "/images/gallery/2022/2022-music-1.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "Music, 2022",
+      "image": "/images/gallery/2022/2022-music-2.webp",
+      "credit": "",
+      "event_type": "Music"
+    },
+    {
+      "caption": "A panel, 2022",
+      "image": "/images/gallery/2022/2022-panel-1.webp",
+      "credit": "",
+      "event_type": "Panel discussions"
+    },
+    {
+      "caption": "Poetry, 2022",
+      "image": "/images/gallery/2022/2022-poetry-1.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    },
+    {
+      "caption": "Poetry, 2022",
+      "image": "/images/gallery/2022/2022-poetry-2.webp",
+      "credit": "",
+      "event_type": "Poetry"
+    }
+  ]
 }
