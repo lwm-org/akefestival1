@@ -33,7 +33,7 @@ hero:
     status: live
   subtitle: Gateway House, Woolwich · Elizabeth line
   edition_ref: 2027-london
-  notice: Early bird price until a date to be set
+  notice: Early Bird · £50 · On sale until Sunday 31 January 2027
   countdown: '{number} days to go'
   date_card:
   - 3 July
@@ -77,24 +77,98 @@ blocks:
     status: live
 - type: cards
   id: whats-on
-  kicker: What’s On · Scroll
-  title: 'What’s On: what the day includes'
+  kicker: What’s On · Saturday 3 July 2027
+  title: About the day
   lead: ''
   variant: ''
   source: ''
   filter: {}
+  item_labels:
+    tickets: Included with
+    when: When
+    price: Price
   items:
-  - title: Book chats and panels
-    body: Conversations with writers from Africa and the diaspora.
-  - title: Eat the Book
-    body: Chefs cook dishes from African novels, served at lunch with readings.
+  - title: Speaker sessions
+    body: Seven sessions with writers from Africa and the diaspora.
+    when: ''
+    price: ''
+    points:
+    - Access to all 7 speaker sessions
+    - Conversations with writers from Africa and the diaspora
+    tickets:
+    - Early Bird
+    - Full Day
+    picture:
+      image: /images/gallery/2024/2024-panel-1.webp
+      caption: Four writers in conversation on an Aké stage
+      credit: ''
+  - title: Eat the Book Experience
+    body: Dishes from the pages of African books, cooked by African chefs.
+    when: '12:00 to 15:00'
+    price: £20
+    points:
+    - Eat dishes from the pages of African books, cooked by African chefs
+    - In the Mammy Market at Gateway House
+    - 'Available from 12:00 to 15:00 on 3 July 2027'
+    - Can be added to the Early Bird or Full Day ticket
+    - Limited places; any remaining places sold on the day
+    - Wristband entry
+    tickets:
+    - Add-on to Early Bird
+    - Add-on to Full Day
+    picture:
+      image: /images/gallery/2019/2019-eat-the-book-2.webp
+      caption: Guests tasting dishes at Eat the Book
+      credit: ''
+  - title: The Mammy Market
+    body: The market at Gateway House, open with every ticket.
+    when: ''
+    price: ''
+    points:
+    - Access to the Mammy Market
+    - Stands for food, skincare, crafts and more
+    - Home of the Eat the Book Experience
+    tickets:
+    - Early Bird
+    - Full Day
+    - Word and Song
+    picture:
+      image: /images/gallery/2026/2026-marketplace-2.webp
+      caption: Shoppers at a stall in the Aké market
+      credit: ''
   - title: Ginjaa Bookshop
     body: African titles that are hard to find in the UK, plus signings.
-  - title: Word and Song
-    body: An evening of poetry and live music to close the day.
+    when: ''
+    price: ''
+    points:
+    - African titles that are hard to find in the UK
+    - Book signings with the day's writers
+    tickets:
+    - Early Bird
+    - Full Day
+    - Word and Song
+    picture:
+      image: /images/gallery/2023/2023-bookstore-1.webp
+      caption: A table of African books in the festival bookshop
+      credit: ''
+  - title: Word and Song Night
+    body: 'Session 8: an evening of poetry and live music to close the day.'
+    when: ''
+    price: ''
+    points:
+    - Access to Word and Song Night (session 8)
+    - An evening of poetry and live music to close the day
+    tickets:
+    - Early Bird
+    - Full Day
+    - Word and Song
+    picture:
+      image: /images/gallery/2017/2017-music-1.webp
+      caption: A singer with a guitar on the Aké stage
+      credit: ''
   buttons:
-  - label: Eat the Book
-    href: /london/eat-the-book
+  - label: Buy tickets
+    href: /london/tickets
     status: live
   - label: The programme
     href: /london/programme

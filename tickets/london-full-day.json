@@ -1,0 +1,22 @@
+{
+  "city": "london",
+  "name": "Full Day Ticket",
+  "includes": [
+    "Access to all 7 speaker sessions",
+    "Access to Word and Song Night (session 8)",
+    "Access to the Mammy Market",
+    "An Aké goodie bag"
+  ],
+  "note": "On sale now, while tickets last",
+  "price_display": "£65",
+  "status": "on_sale",
+  "add_ons": [
+    "london-eat-the-book"
+  ],
+  "order": 2,
+  "price_minor": 6500,
+  "currency": "GBP",
+  "takes_add_ons": true,
+  "add_on": false,
+  "highlight": true
+}

@@ -1,0 +1,22 @@
+{
+  "city": "london",
+  "name": "Early Bird Ticket",
+  "includes": [
+    "Access to all 7 speaker sessions",
+    "Access to Word and Song Night (session 8)",
+    "Access to the Mammy Market",
+    "No goodie bag"
+  ],
+  "note": "On sale until Sunday 31 January 2027",
+  "price_display": "£50",
+  "status": "on_sale",
+  "add_ons": [
+    "london-eat-the-book"
+  ],
+  "order": 1,
+  "price_minor": 5000,
+  "currency": "GBP",
+  "takes_add_ons": true,
+  "add_on": false,
+  "highlight": false
+}

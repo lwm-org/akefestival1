@@ -6,11 +6,11 @@ description: ''
 city: london
 side_menu: []
 hero:
-  kicker: Aké London · 3 July 2027
+  kicker: 'Aké Festival London 2027: Tickets'
   title: Tickets
-  lead: Saturday 3 July 2027 · Gateway House, Woolwich
+  lead: Saturday 3 July 2027, Gateway House, Woolwich
   buttons: []
-  notice: Early bird price until a date to be set · Line-up announced soon
+  notice: Early Bird Ticket £50 · On sale until Sunday 31 January 2027
 blocks:
 - type: cards
   id: facts
@@ -21,18 +21,18 @@ blocks:
   source: ''
   filter: {}
   items:
-  - title: 09:00
-    body: Doors
-  - title: '21:00'
-    body: Last event
+  - title: £50
+    body: Early Bird
+  - title: £65
+    body: Full Day
   - title: Pounds sterling
     body: Paid in
   buttons: []
 - type: cards
   id: tickets
-  kicker: Choose your day
+  kicker: Saturday 3 July 2027, Gateway House, Woolwich
   title: Your ticket
-  lead: The whole day
+  lead: Choose a ticket, then add the Eat the Book Experience to an Early Bird or Full Day ticket.
   variant: ''
   source: tickets
   filter:
@@ -45,6 +45,11 @@ blocks:
     add: Add
     added: Added
     enquire: Enquire
+  ticket_labels:
+    includes: What’s included?
+    highlight: An Aké goodie bag
+    add_on_price: + {price}
+    add_on_blocked: Eat the Book Experience cannot be added to the Word and Song Ticket
 - type: cta
   id: checkout
   kicker: In pounds sterling
@@ -56,8 +61,9 @@ blocks:
     status: soon
   labels:
     basket: Your basket
-    add_on: Eat the Book add-on
-    add_on_price: £[price]
+    add_on: Eat the Book Experience
+    add_on_price: £20
+    total: Total
     empty: Choose a ticket above.
     selected: 'Selected: {ticket}. The checkout would open here.'
   placeholder_note: 'The ticketing service’s checkout sits here, in pounds sterling: ticket type, Eat the Book add-on, quantity and payment. Provider not chosen yet (Eventbrite, Ticket Tailor and TicketSource to compare on fees).'
@@ -71,7 +77,7 @@ blocks:
   - Text
   rows:
   - - What the ticket includes
-    - A day pass covers all book chats and panels and the Word and Song evening. Eat the Book is an add-on.
+    - Early Bird and Full Day tickets cover all 7 speaker sessions, Word and Song Night (session 8) and the Mammy Market; Full Day adds an Aké goodie bag. The Word and Song ticket covers Word and Song Night and the Mammy Market. Eat the Book Experience is a £20 add-on to the Early Bird or Full Day ticket.
   - - Refunds and transfers
     - Terms to be set with the ticketing service before sales open.
   - - Accessibility and companion tickets

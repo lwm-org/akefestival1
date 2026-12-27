@@ -1,12 +1,22 @@
 {
   "city": "london",
-  "name": "Add-on: Eat the Book",
+  "name": "Eat the Book Experience",
   "includes": [
-    "Lunch from three chefs, with readings"
+    "Eat dishes from the pages of African books, cooked by African chefs",
+    "In the Mammy Market at Gateway House",
+    "Available from 12:00 to 15:00 on 3 July 2027",
+    "Can be added to the Early Bird or Full Day ticket",
+    "Limited places; any remaining places sold on the day",
+    "Wristband entry"
   ],
-  "note": "Add to a day pass · Limited places",
-  "price_display": "£[price]",
-  "status": "placeholder",
+  "note": "",
+  "price_display": "£20",
+  "status": "on_sale",
   "add_ons": [],
-  "order": 2
+  "order": 4,
+  "price_minor": 2000,
+  "currency": "GBP",
+  "takes_add_ons": false,
+  "add_on": true,
+  "highlight": false
 }

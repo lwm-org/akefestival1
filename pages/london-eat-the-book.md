@@ -13,7 +13,7 @@ hero:
   - label: Add Eat the Book
     href: /london/tickets
     status: live
-  subtitle: Saturday 3 July 2027 · {time} to {time} · Gateway House, Woolwich
+  subtitle: Saturday 3 July 2027 · 12:00 to 15:00 · Gateway House, Woolwich
 blocks:
 - type: picture_slot
   id: photo

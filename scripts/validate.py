@@ -28,7 +28,7 @@ REQUIRED = {
     "partners": ["name", "kind", "city", "logo", "url", "blurb", "order"],
     "team": ["name", "role", "group", "bio"],
     "venues": ["id", "city", "name", "address", "map_note", "travel", "hotels", "accessibility"],
-    "tickets": ["city", "name", "includes", "note", "price_display", "status", "add_ons"],
+    "tickets": ["city", "name", "includes", "note", "price_display", "status", "add_ons", "price_minor", "currency", "takes_add_ons", "add_on", "highlight"],
     "products": ["name", "slug", "category", "price_ngn_minor", "price_gbp_minor", "colours", "sizes", "label", "description", "details", "images", "shops", "featured"],
     "delivery_options": ["shop", "option", "price_minor", "currency", "note", "free_from_minor"],
     "faqs": ["group", "question", "answer"],
@@ -50,6 +50,7 @@ ENUMS = {
     ("team", "group"): {"team", "trustees"},
     ("products", "category"): {"tee", "mug", "bottle", "keyholder", "review"},
     ("faqs", "group"): {"london", "press"},
+    ("tickets", "currency"): {"GBP", "NGN"},
 }
 EVENT_TYPES = {
     "Bookchats", "Panel discussions", "Conversations", "Film", "Poetry", "Music",

@@ -2430,6 +2430,30 @@ collections:
     name: add_ons
     required: false
     widget: list
+  - label: Price in minor units (pence or kobo, empty = not set)
+    name: price_minor
+    required: false
+    widget: number
+    value_type: int
+  - label: Currency
+    name: currency
+    required: false
+    widget: select
+    options:
+    - GBP
+    - NGN
+  - label: Takes add-ons
+    name: takes_add_ons
+    required: false
+    widget: boolean
+  - label: Is an add-on
+    name: add_on
+    required: false
+    widget: boolean
+  - label: Highlight
+    name: highlight
+    required: false
+    widget: boolean
   - label: Order
     name: order
     required: false
@@ -2876,6 +2900,40 @@ collections:
           required: false
           widget: number
           value_type: int
+        - label: When
+          name: when
+          required: false
+          widget: string
+        - label: Price
+          name: price
+          required: false
+          widget: string
+        - label: Points
+          name: points
+          required: false
+          widget: list
+        - label: Included with tickets
+          name: tickets
+          required: false
+          widget: list
+        - label: Picture
+          name: picture
+          required: false
+          widget: object
+          collapsed: true
+          fields:
+          - label: Picture
+            name: image
+            required: false
+            widget: image
+          - label: Caption
+            name: caption
+            required: false
+            widget: string
+          - label: Photo credit
+            name: credit
+            required: false
+            widget: string
       - label: Buttons
         name: buttons
         required: false
@@ -3084,6 +3142,18 @@ collections:
           name: enquire
           required: false
           widget: string
+        - label: Included with
+          name: tickets
+          required: false
+          widget: string
+        - label: When
+          name: when
+          required: false
+          widget: string
+        - label: Price
+          name: price
+          required: false
+          widget: string
       - label: Ticket buttons
         name: ticket_buttons
         required: false
@@ -3108,6 +3178,28 @@ collections:
           widget: string
         - label: Enquire
           name: enquire
+          required: false
+          widget: string
+      - label: Ticket labels
+        name: ticket_labels
+        required: false
+        widget: object
+        collapsed: true
+        fields:
+        - label: What is included
+          name: includes
+          required: false
+          widget: string
+        - label: Highlight flag
+          name: highlight
+          required: false
+          widget: string
+        - label: Add-on price
+          name: add_on_price
+          required: false
+          widget: string
+        - label: Add-on not allowed
+          name: add_on_blocked
           required: false
           widget: string
       - label: Year groups
@@ -3286,6 +3378,10 @@ collections:
           widget: string
         - label: Add on price
           name: add_on_price
+          required: false
+          widget: string
+        - label: Total
+          name: total
           required: false
           widget: string
         - label: Empty

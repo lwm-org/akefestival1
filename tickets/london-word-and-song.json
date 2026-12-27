@@ -1,0 +1,19 @@
+{
+  "city": "london",
+  "name": "Word and Song Ticket",
+  "includes": [
+    "Access to Word and Song Night",
+    "Access to the Mammy Market",
+    "Eat the Book Experience cannot be added to this ticket"
+  ],
+  "note": "",
+  "price_display": "£30",
+  "status": "on_sale",
+  "add_ons": [],
+  "order": 3,
+  "price_minor": 3000,
+  "currency": "GBP",
+  "takes_add_ons": false,
+  "add_on": false,
+  "highlight": false
+}
