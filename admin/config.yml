@@ -1948,6 +1948,31 @@ collections:
     name: recording_url
     required: false
     widget: string
+  - label: Also published in
+    name: also_in
+    required: false
+    widget: list
+    collapsed: true
+    summary: '{{fields.outlet}}'
+    fields:
+    - label: Outlet
+      name: outlet
+      required: false
+      widget: string
+    - label: Link
+      name: source_url
+      required: false
+      widget: string
+  - label: Year recorded (interviews)
+    name: year
+    required: false
+    widget: number
+    value_type: int
+  - label: Length in minutes (interviews)
+    name: length_minutes
+    required: false
+    widget: number
+    value_type: int
   - label: Quote
     name: quote
     required: false

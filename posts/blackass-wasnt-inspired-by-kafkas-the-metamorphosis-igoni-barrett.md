@@ -1,7 +1,7 @@
 ---
 title: Blackass wasn’t inspired by Kafka’s The Metamorphosis – Igoni Barrett
 kind: story
-date: ''
+date: '2026-11-25'
 date_display: ''
 city: lagos
 excerpt: The idea came at the 2012 Occupy Nigeria protests in Abuja, he told his Aké audience.
@@ -13,8 +13,13 @@ tags:
 - Conversations
 outlet: TheNEWS / P.M. News
 byline: Nehru Odeh
-source_url: ''
-recording_url: ''
+source_url: https://thenewsnigeria.com.ng/2026/11/25/blackass-wasnt-inspired-by-kafkas-the-metamorphosis-igoni-barrett/
+recording_url: https://www.youtube.com/watch?v=7cSGUN_rzWk
+also_in:
+- outlet: P.M. News
+  source_url: https://pmnewsnigeria.com/2026/11/25/kafkas-metamorphosis-didnt-inspire-my-novel-blackass-igoni-barrett/
+year: null
+length_minutes: null
 quote: There is no time Blackass gets mentioned without Franz Kafka’s The Metamorphosis getting mentioned.
 status: published
 order: 8

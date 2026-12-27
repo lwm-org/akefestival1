@@ -15,6 +15,9 @@ outlet: Brittle Paper
 byline: Blessing Uwisike
 source_url: ''
 recording_url: ''
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: published
 order: 1

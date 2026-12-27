@@ -1,7 +1,7 @@
 ---
 title: Sexual freedom, Granta on Nigerian writing, a memoir on violence and cancer as Aké Festival 2026 ends
 kind: story
-date: ''
+date: '2026-11-30'
 date_display: ''
 city: lagos
 excerpt: 'The closing day: Nana Darkoa Sekyiamah and Shae Primus, the Granta Nigeria issue, and Gloria Chinyere Okwu.'
@@ -13,8 +13,11 @@ tags:
 - Book chats
 outlet: TheArtHub
 byline: Lordson Noel
-source_url: ''
-recording_url: ''
+source_url: https://thearthubng.com/sexual-freedom-granta-on-nigerian-writing-memoir-on-violence-and-cancer-as-ake-festival-2026-ends/
+recording_url: https://www.youtube.com/watch?v=eafVkA8pSIs
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: published
 order: 4

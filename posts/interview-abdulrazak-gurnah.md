@@ -17,7 +17,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=vR0J5cbLv-g
+also_in: []
+year: 2022
+length_minutes: 55
 quote: ''
 status: published
 guest: Abdulrazak Gurnah

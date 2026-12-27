@@ -1,7 +1,7 @@
 ---
 title: How women can use intimacy and feminine energy to manifest their desires – Shae Primus
 kind: story
-date: ''
+date: '2026-11-30'
 date_display: ''
 city: lagos
 excerpt: The author of Touched on pleasure, power and healing, at her Aké book chat with Nana Darkoa Sekyiamah.
@@ -13,8 +13,11 @@ tags:
 - Conversations
 outlet: TheNEWS
 byline: Nehru Odeh
-source_url: ''
-recording_url: ''
+source_url: https://thenewsnigeria.com.ng/2026/11/30/how-women-can-use-intimacy-and-feminine-energy-to-manifest-whatever-they-want-shae-primus/
+recording_url: https://www.youtube.com/watch?v=9yPCuqHNgjI
+also_in: []
+year: null
+length_minutes: null
 quote: We’re not tapping into our power. We’re the creators.
 status: published
 order: 5

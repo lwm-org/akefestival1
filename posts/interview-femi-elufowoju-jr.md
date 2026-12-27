@@ -17,7 +17,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=s9nkWSpRLjA
+also_in: []
+year: 2022
+length_minutes: 69
 quote: ''
 status: published
 guest: Femi Elufowoju jr

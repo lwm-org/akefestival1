@@ -18,7 +18,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=WZZO7fMA4bY
+also_in: []
+year: 2025
+length_minutes: 63
 quote: ''
 status: published
 guest: Bernardine Evaristo

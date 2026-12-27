@@ -151,6 +151,16 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
                 continue
             keys, fm = parsed
             check_required(rel, keys, REQUIRED[collection])
+            if collection == "posts":
+                m = re.search(r"^recording_url: '?([^'\n]*)'?$", fm, re.M)
+                check_youtube(rel, "recording_url", m.group(1) if m else "")
+                m = re.search(r"^date: '?([^'\n]*)'?$", fm, re.M)
+                if m and m.group(1) and not re.match(r"^\d{4}-\d{2}(-\d{2})?$", m.group(1)):
+                    problems.append(f"{rel}: 'date' is '{m.group(1)}', expected YYYY-MM-DD (or YYYY-MM)")
+                for field in ("year", "length_minutes"):
+                    m = re.search(rf"^{field}: (.*)$", fm, re.M)
+                    if m and m.group(1) not in ("null", "") and not m.group(1).isdigit():
+                        problems.append(f"{rel}: '{field}' must be a whole number or null")
             if collection == "pages":
                 for t in re.findall(r"^- type: (\S+)$", fm, re.M):
                     if t not in BLOCK_TYPES:

@@ -1,7 +1,7 @@
 ---
 title: How living with cancer inspired me to write my memoir – Gloria Chinyere Okwu
 kind: story
-date: ''
+date: '2026-12-11'
 date_display: ''
 city: lagos
 excerpt: The writer and cancer advocate on turning years of violence and illness into On Close Examination.
@@ -17,8 +17,13 @@ tags:
 - Conversations
 outlet: TheNEWS / P.M. News
 byline: Nehru Odeh
-source_url: ''
-recording_url: ''
+source_url: https://thenewsnigeria.com.ng/2026/12/11/how-living-with-cancer-inspired-me-to-write-my-memoir-gloria-chinyere-okwu/
+recording_url: https://www.youtube.com/watch?v=3WpzRvlxwqc
+also_in:
+- outlet: P.M. News
+  source_url: https://pmnewsnigeria.com/2026/12/11/why-i-turned-my-cancer-journey-into-a-memoir-gloria-chinyere-okwu/
+year: null
+length_minutes: null
 quote: I remember it was on this same stage two years ago that I came to talk about cancer.
 status: published
 order: 2

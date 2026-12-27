@@ -1,7 +1,7 @@
 ---
 title: Celebrated African writers converge in Lagos for Aké Festival
 kind: story
-date: ''
+date: '2026-11-21'
 date_display: ''
 city: lagos
 excerpt: Nnedi Okorafor, Chika Unigwe, Wole Talabi and A. Igoni Barrett at the 14th edition.
@@ -13,8 +13,11 @@ tags:
 - Festival
 outlet: Punch
 byline: Punch reporters
-source_url: ''
-recording_url: ''
+source_url: https://punchng.com/celebrated-african-writers-converge-in-lagos-for-ake-festival/
+recording_url: https://www.youtube.com/watch?v=TNK0x_i-VM8
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: published
 order: 12

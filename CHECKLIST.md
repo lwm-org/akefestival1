@@ -85,8 +85,10 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## News (`/news`)
 
-- [ ] Date, picture and original link for each of the 14 press stories (News stories): "Read it on {outlet}".
-- [ ] For the six guest interviews: year, length in minutes and video link.
+- [x] Date, original link and the recording of the session for 13 of the 14 press stories, from the redesign; a second outlet that ran the same piece is under *Also published in* (News stories).
+- [ ] Lola Shoneyin elected a Fellow of the Royal Society of Literature: date and original link (Brittle Paper). The redesign does not carry this story.
+- [ ] Pictures for 13 of the 14 press stories (News stories > Picture); only the Gloria Chinyere Okwu story has one.
+- [x] For the six guest interviews: year, length in minutes, video link and interviewer.
 - [ ] Ten Questions: the series has a sample layout only.
 
 ## Aké Review (`/review`)

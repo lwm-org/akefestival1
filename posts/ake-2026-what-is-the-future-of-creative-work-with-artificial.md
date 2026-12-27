@@ -1,7 +1,7 @@
 ---
 title: 'Aké 2026: What is the future of creative work with artificial intelligence?'
 kind: story
-date: ''
+date: '2026-11-25'
 date_display: ''
 city: lagos
 excerpt: 'From the Ife bronzes to AI detectors: an essay on why African writers are now asked to prove their humanity.'
@@ -13,8 +13,11 @@ tags:
 - AI & writing
 outlet: The Culture Custodian
 byline: Seyi Lasisi
-source_url: ''
-recording_url: ''
+source_url: https://culturecustodian.com/ake-2026-what-is-the-future-of-creative-work-with-artificial-intelligence/
+recording_url: https://www.youtube.com/watch?v=qZRvfYSBnHI
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: published
 order: 9

@@ -1,7 +1,7 @@
 ---
 title: AI bias and colonial prejudice in western publishing take the spotlight at Aké Festival ‘26
 kind: story
-date: ''
+date: '2026-11-27'
 date_display: ''
 city: lagos
 excerpt: Jerry Falade, Marvellous Michael Anson and Osahon Ize-Iyamu on who gets accused of using AI, and who has to prove otherwise.
@@ -13,8 +13,11 @@ tags:
 - AI & writing
 outlet: TheArtHub
 byline: Godwin Okondo
-source_url: ''
-recording_url: ''
+source_url: https://thearthubng.com/ai-bias-colonial-prejudice-in-western-publishing-prizes-take-spotlight-at-ake-festival-26/
+recording_url: https://www.youtube.com/watch?v=qZRvfYSBnHI
+also_in: []
+year: null
+length_minutes: null
 quote: How many white writers have been accused of using AI?
 status: published
 order: 6

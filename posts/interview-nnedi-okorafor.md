@@ -17,7 +17,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=E1-Kq0XWIds
+also_in: []
+year: 2022
+length_minutes: 54
 quote: ''
 status: published
 guest: Nnedi Okorafor

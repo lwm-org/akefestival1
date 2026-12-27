@@ -1,7 +1,7 @@
 ---
 title: 'Aké Arts and Book Festival at 14: examining the ripple effects of AI on today’s Black creatives'
 kind: story
-date: ''
+date: '2026-12-08'
 date_display: ''
 city: lagos
 excerpt: 'From writers accused of using AI to book chats on grief, faith and building institutions: a look back at the 14th edition.'
@@ -13,8 +13,11 @@ tags:
 - AI & writing
 outlet: JAY Lit
 byline: Sarah Adeyemo
-source_url: ''
-recording_url: ''
+source_url: https://jaylit.com/ake-book-and-art-festival-at-14-examining-the-ripple-effects-of-ai-on-todays-black-creatives/
+recording_url: https://www.youtube.com/watch?v=CAC4shrUliU
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: published
 order: 3

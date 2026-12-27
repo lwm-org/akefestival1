@@ -17,7 +17,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=jKe_iKHclhc
+also_in: []
+year: 2022
+length_minutes: 50
 quote: ''
 status: published
 guest: Tunde Onakoya

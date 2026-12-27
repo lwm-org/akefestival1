@@ -17,7 +17,10 @@ tags:
 outlet: ''
 byline: ''
 source_url: ''
-recording_url: ''
+recording_url: https://www.youtube.com/watch?v=78p4wpuzaOQ
+also_in: []
+year: 2022
+length_minutes: 52
 quote: ''
 status: published
 guest: Véronique Tadjo

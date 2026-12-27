@@ -14,6 +14,9 @@ outlet: ''
 byline: ''
 source_url: ''
 recording_url: ''
+also_in: []
+year: null
+length_minutes: null
 quote: ''
 status: placeholder
 order: 107

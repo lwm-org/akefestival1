@@ -1,7 +1,7 @@
 ---
 title: 'Aké Festival: Writers, creatives meet at the intersection of native intelligence and artificial intelligence'
 kind: story
-date: ''
+date: '2026-11-22'
 date_display: ''
 city: lagos
 excerpt: What native intelligence means, to Africans especially, in an age of AI.
@@ -13,8 +13,11 @@ tags:
 - Festival
 outlet: Naira Stories
 byline: Grateful Ogunjebe
-source_url: ''
-recording_url: ''
+source_url: https://nairastories.com/ake-festival-writers-creatives-meet-at-intersection-of-native-intelligence-and-artificial-intelligence/
+recording_url: https://www.youtube.com/watch?v=hkWOIArPwGw
+also_in: []
+year: null
+length_minutes: null
 quote: Whose intelligence are we building the future on?
 status: published
 order: 11

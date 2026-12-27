@@ -1,7 +1,7 @@
 ---
 title: 'Aké Festival: Jerry Falade revisits publishing deal controversy over AI allegations'
 kind: story
-date: ''
+date: '2026-11-22'
 date_display: ''
 city: lagos
 excerpt: His debut drew 14 publishers in the US alone. Then came the rumour that AI wrote it.
@@ -13,8 +13,11 @@ tags:
 - AI & writing
 outlet: Naira Stories
 byline: Grateful Ogunjebe
-source_url: ''
-recording_url: ''
+source_url: https://nairastories.com/ake-festival-jerry-falade-revisits-publishing-deal-controversy-over-ai-allegations/
+recording_url: https://www.youtube.com/watch?v=qZRvfYSBnHI
+also_in: []
+year: null
+length_minutes: null
 quote: Imagine having to livestream your writing process just to demonstrate that you actually wrote your own work.
 status: published
 order: 10

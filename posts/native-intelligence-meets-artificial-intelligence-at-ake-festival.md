@@ -1,7 +1,7 @@
 ---
 title: Native intelligence meets artificial intelligence at Aké Festival
 kind: story
-date: ''
+date: '2026-11-20'
 date_display: ''
 city: lagos
 excerpt: Lola Shoneyin opens the 14th edition with a question for the age of AI.
@@ -13,8 +13,11 @@ tags:
 - Festival
 outlet: Tribune
 byline: Kingsley Alumona
-source_url: ''
-recording_url: ''
+source_url: https://tribuneonlineng.com/native-intelligence-meets-artificial-intelligence-at-ake-festival/
+recording_url: https://www.youtube.com/watch?v=Nv7RfcOaNNs
+also_in: []
+year: null
+length_minutes: null
 quote: Machines have learnt from our knowledge, instructions, essays and stories, often without permission or compensation.
 status: published
 order: 13
