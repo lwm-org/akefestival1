@@ -3,5 +3,10 @@
   "role": "Administrative Manager",
   "group": "team",
   "bio": "",
-  "order": 2
+  "order": 2,
+  "photo": {
+    "image": "/images/team/tobechukwu-anyachebelu.webp",
+    "caption": "Tobechukwu Anyachebelu",
+    "credit": ""
+  }
 }

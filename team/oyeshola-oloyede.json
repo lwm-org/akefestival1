@@ -3,5 +3,10 @@
   "role": "Digital Communications Manager",
   "group": "team",
   "bio": "",
-  "order": 4
+  "order": 4,
+  "photo": {
+    "image": "/images/team/oyeshola-oloyede.webp",
+    "caption": "Oyeshola Oloyede",
+    "credit": ""
+  }
 }

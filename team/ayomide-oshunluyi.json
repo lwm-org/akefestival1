@@ -3,5 +3,10 @@
   "role": "Logistics Manager",
   "group": "team",
   "bio": "",
-  "order": 3
+  "order": 3,
+  "photo": {
+    "image": "/images/team/ayomide-oshunluyi.webp",
+    "caption": "Ayomide Oshunluyi",
+    "credit": ""
+  }
 }

@@ -3,5 +3,10 @@
   "role": "Trustee",
   "group": "trustees",
   "bio": "",
-  "order": 6
+  "order": 6,
+  "photo": {
+    "image": "",
+    "caption": "Lola Shoneyin",
+    "credit": ""
+  }
 }

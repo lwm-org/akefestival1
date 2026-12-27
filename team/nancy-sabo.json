@@ -3,5 +3,10 @@
   "role": "Personal Assistant to the Director",
   "group": "team",
   "bio": "",
-  "order": 5
+  "order": 5,
+  "photo": {
+    "image": "",
+    "caption": "Nancy Sabo",
+    "credit": ""
+  }
 }

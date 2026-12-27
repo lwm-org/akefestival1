@@ -3,5 +3,10 @@
   "role": "Trustee",
   "group": "trustees",
   "bio": "",
-  "order": 7
+  "order": 7,
+  "photo": {
+    "image": "",
+    "caption": "Mojisola Adeniran",
+    "credit": ""
+  }
 }
