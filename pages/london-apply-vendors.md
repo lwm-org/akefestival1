@@ -13,9 +13,9 @@ hero:
 blocks:
 - type: cta
   id: closed
-  kicker: Not taking applications right now
+  kicker: Not taking vendor applications right now
   title: Stay on top of our news
-  body: When Aké opens its call for stands, we post it on our socials first. Follow Aké so you hear the moment it goes live.
+  body: When Aké London opens its call for vendors, we post it on our socials first. Follow Aké so you hear the moment it goes live.
   buttons: []
 - type: cards
   id: what-we-post
