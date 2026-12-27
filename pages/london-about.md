@@ -1,7 +1,7 @@
 ---
 route: /london/about
 title: About Us
-tab_title: About Us
+tab_title: About Us · Aké London
 description: ''
 city: london
 side_menu: []

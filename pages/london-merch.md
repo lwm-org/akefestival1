@@ -1,7 +1,7 @@
 ---
 route: /london/merch
 title: Merch
-tab_title: Merch
+tab_title: Merch · Aké London
 description: ''
 city: london
 side_menu: []

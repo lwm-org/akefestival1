@@ -1,7 +1,7 @@
 ---
 route: /lagos/guests
 title: Guests
-tab_title: Guests · Aké Lagos
+tab_title: Aké Festival 2026 guests · Aké Lagos
 description: ''
 city: lagos
 side_menu: []

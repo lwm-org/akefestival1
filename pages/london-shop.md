@@ -1,7 +1,7 @@
 ---
 route: /london/shop
 title: Shop
-tab_title: Shop
+tab_title: Shop · Aké London
 description: ''
 city: london
 side_menu: []

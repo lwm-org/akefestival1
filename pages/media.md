@@ -1,7 +1,7 @@
 ---
 route: /media
 title: Media
-tab_title: Media
+tab_title: Watch on demand
 description: ''
 city: shared
 side_menu:
