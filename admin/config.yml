@@ -2315,6 +2315,14 @@ collections:
       name: email
       required: false
       widget: string
+    - label: WhatsApp link
+      name: whatsapp
+      required: false
+      widget: string
+    - label: WhatsApp number as shown
+      name: whatsapp_display
+      required: false
+      widget: string
     - label: Rooms and rates
       name: rooms
       required: false
@@ -2324,6 +2332,10 @@ collections:
       required: false
       widget: number
       value_type: int
+    - label: Walking distance
+      name: walk_distance
+      required: false
+      widget: string
     - label: Photo
       name: photo
       required: false

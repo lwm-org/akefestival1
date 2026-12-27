@@ -8,16 +8,19 @@
   "hotels": [
     {
       "name": "Ivy Emerald Hotel",
-      "note": "",
+      "note": "400m walking distance to the festival venue",
       "url": "",
       "address": "36, Ladoke Akintola Street, GRA, Ikeja, Lagos",
       "email": "ivyemeraldhotel@gmail.com",
+      "whatsapp": "",
+      "whatsapp_display": "",
       "rooms": [
-        "Classic Room, 1 Full Bed Size, N95,000",
-        "Superior Room, 1 Queen Size Bed, N110,000",
-        "Deluxe Room, 1 Queen Size Bed, N130,000"
+        "Classic Room, 1 Full Bed Size, N95,000 (Breakfast for 1 guest)",
+        "Superior Room, 1 Queen Size Bed, N110,000 (Breakfast for 1 guest)",
+        "Deluxe Room, 1 Queen Size Bed, N130,000 (Breakfast for 1 guest)"
       ],
       "walk_minutes": null,
+      "walk_distance": "400 m",
       "photo": {
         "image": "/images/venues/ivy-emerald.webp",
         "caption": "Ivy Emerald Hotel",
@@ -26,15 +29,18 @@
     },
     {
       "name": "Radisson Blu Hotel, Ikeja",
-      "note": "",
-      "url": "",
+      "note": "500m walking distance to the festival venue",
+      "url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-ikeja-lagos",
       "address": "38/40 Isaac John Street, Ikeja GRA, Lagos, Nigeria.",
       "email": "reservations.ikeja@radissonblu.com",
+      "whatsapp": "",
+      "whatsapp_display": "",
       "rooms": [
-        "Superior Bedroom, 1 Queen Size Bed, N400,000",
-        "Executive Room- Lounge Access, 1 Queen Size Bed, N460,000"
+        "Superior Bedroom, 1 Queen Size Bed, N400,000 (Breakfast for 1 guest)",
+        "Executive Room- Lounge Access, 1 Queen Size Bed, N460,000 (Breakfast for 1 guest)"
       ],
       "walk_minutes": null,
+      "walk_distance": "500 m",
       "photo": {
         "image": "/images/venues/radisson.webp",
         "caption": "Radisson Blu Hotel, Ikeja",
@@ -43,16 +49,19 @@
     },
     {
       "name": "LimeRidge Signature Hotel",
-      "note": "",
-      "url": "",
+      "note": "550m walking distance to the festival venue",
+      "url": "https://limeridgesignaturehotel.com/",
       "address": "30a, Ladoke Akintola Street, GRA, Ikeja, Lagos",
       "email": "reservation@limeridgesignaturehotel.com",
+      "whatsapp": "",
+      "whatsapp_display": "",
       "rooms": [
-        "Classic Room, 1 Full Bed Size, N95,000",
-        "Executive Room, 1 Full Bed Size, N110,000",
-        "Superior Room, 1 Full Bed Size, N120,000"
+        "Classic Room, 1 Full Bed Size, N95,000 (Breakfast for 1 guest)",
+        "Executive Room, 1 Full Bed Size, N110,000 (Breakfast for 1 guest)",
+        "Superior Room, 1 Full Bed Size, N120,000 (Breakfast for 1 guest)"
       ],
       "walk_minutes": null,
+      "walk_distance": "550 m",
       "photo": {
         "image": "/images/venues/limeridge.webp",
         "caption": "LimeRidge Signature Hotel",
@@ -61,15 +70,18 @@
     },
     {
       "name": "Savoy Summerset Hotel",
-      "note": "",
-      "url": "",
+      "note": "800m walking distance to the festival venue",
+      "url": "https://savoysummerset.com/",
       "address": "43 Isaac John Street G.R.A Ikeja",
       "email": "reservation@savoysummerset.com",
+      "whatsapp": "",
+      "whatsapp_display": "",
       "rooms": [
-        "Standard Room, 1 Full Size Bed, N100,000",
-        "Executive Room, 1 Full Size Bed, N115,000"
+        "Standard Room, 1 Full Size Bed, N100,000 (Breakfast for 1 guest)",
+        "Executive Room, 1 Full Size Bed, N115,000 (Breakfast for 1 guest)"
       ],
       "walk_minutes": null,
+      "walk_distance": "800 m",
       "photo": {
         "image": "/images/venues/savoy.webp",
         "caption": "Savoy Summerset Hotel",
@@ -82,11 +94,14 @@
       "url": "",
       "address": "11 Joel Ogunnaike Street, G.R.A Ikeja",
       "email": "",
+      "whatsapp": "https://wa.me/2348100400869",
+      "whatsapp_display": "+234 810 040 0869",
       "rooms": [
-        "Standard Bedroom, 1 Full Size Bed, N60,000",
+        "Standard Bedroom, 1 Full Size Bed, N60,000 (Breakfast for 1 guest)",
         "Deluxe Bedroom, 1 Full Size Bed, N70,000 (Breakfast for 1 guest)"
       ],
       "walk_minutes": null,
+      "walk_distance": "1.2 km",
       "photo": {
         "image": "",
         "caption": "The Classio Hotel by House J",
