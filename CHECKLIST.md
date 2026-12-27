@@ -4,10 +4,11 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## Every page
 
-- [ ] **WhatsApp link** for "Chat with the Book Buzz Foundation on WhatsApp": not found on akefestival.org. Site settings > Site-wide text > Footer > Social links > WhatsApp.
+- [x] **WhatsApp link** for "Chat with the Book Buzz Foundation on WhatsApp": `https://wa.me/2348180389525`, from the sponsor's site. Site settings > Site-wide text > Footer > Social links > WhatsApp.
 - [ ] **TikTok link** (shown on the London Volunteering and Vendors pages): not found on akefestival.org. Same place, TikTok.
-- [ ] X link is `https://twitter.com/akefestival`, as on the current site. Confirm, or replace with the x.com address.
-- [ ] Privacy policy text: "Text to be written and checked before launch." Pages > `/privacy`.
+- [x] X link is `https://x.com/akefestival`, as on the sponsor's site.
+- [x] Privacy policy text written for this site from the sponsor's policy (dated 21 December 2026). Pages > `/privacy`.
+- [ ] Privacy policy: Aké to approve it, and confirm how long the hosting keeps server request logs. Update it before any form or the shop checkout is switched on.
 
 ## Home (`/`)
 
@@ -39,10 +40,10 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [x] Eleven more placed from Aké’s 2026 playlist: nine book chats, The Future of Creative Work with Artificial Intelligence, and the Opening ceremony (`Nv7RfcOaNNs`, the welcome ceremony the press stories cite; confirm).
 - [ ] The Bone River & Firstborn of the Sun: the session, both books and the redesign disagree on the year. Aké's channel has the book chat in the 2025 playlist (`https://www.youtube.com/watch?v=HsZIxNRLYWU`), and the redesign lists both books as 2025. The link is on both books; the 2026 session has none until the year is settled.
 - [ ] Venue page: "{minutes} from Murtala Muhammed International Airport" and "{number} hotels". The welcome paragraph says "twelve minutes" and spells the airport "Murtala Mohammed"; pick one spelling.
-- [ ] Hotel websites, walking minutes ("{n} min walk") and The Classio Hotel's email (Venues > Silkwood Hotel Ikeja > Hotels).
+- [x] Hotel websites, walking distances and The Classio Hotel's WhatsApp, from the sponsor's site (Venues > Silkwood Hotel Ikeja > Hotels). Ivy Emerald and The Classio have no website; distances are in metres, so *Minutes on foot* stays empty; The Classio has no email.
 - [x] Book chat recording link on all 18 festival books (Festival books > Book chat recording).
 - [ ] Buy links for the 18 festival books (Festival books > Buy link): the redesign gives none.
-- [ ] Partner kind (sponsor or partner) is not stated; all are listed as partners.
+- [x] Partner tier (partner, sponsor or supporter) placed from the sponsor's list (Partners > Tier). Book Buzz Foundation, Ecobank and MTN have no tier: they are not on the sponsor's list.
 
 ## Watch on demand (`/media/watch`)
 
@@ -54,12 +55,12 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## Aké London (`/london` and sub-pages)
 
-- [ ] Early bird price: `£[price]` (Tickets > Day pass).
-- [ ] Early bird end date: "Early bird price until a date to be set".
-- [ ] Eat the Book add-on price: `£[price]`.
-- [ ] Evening only price, and the group rate.
+- [x] Early bird price: £50 (Tickets > Early Bird Ticket).
+- [x] Early bird end date: on sale until Sunday 31 January 2027.
+- [x] Eat the Book add-on price: £20 (Tickets > Eat the Book Experience).
+- [x] Evening only price, and the group rate: replaced by the sponsor's four tickets (Word and Song Ticket £30, Full Day Ticket £65); there is no group rate, so the Groups ticket is removed.
 - [ ] Ticketing provider: "Provider not chosen yet (Eventbrite, Ticket Tailor and TicketSource to compare on fees)".
-- [ ] Eat the Book times: "{time} to {time}".
+- [x] Eat the Book times: 12:00 to 15:00.
 - [ ] Chefs and books for the three courses: "Chef and book announced with the line-up".
 - [ ] The line-up ("Line-up announced soon"); London guests.
 - [ ] Stand price, size and set-up times: "Stand price, size and set-up times go here."
@@ -67,12 +68,15 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [ ] Accessibility and companion tickets ("Details to be confirmed with the venue").
 - [ ] Gateway House full address, postcode and map link (Venues > Gateway House).
 - [ ] Hotels near Woolwich (Venues > Gateway House > Hotels).
-- [ ] Partner package for "Friends of": number of places.
+- [ ] Aké London collaborators: confirm the spellings of Bukola Akeemi and Temin Showudio, and add photos (Pages > `/london/about` > london-collaborators).
+- [ ] Ticket prices are shown as on sale while the checkout is not connected. Confirm Aké wants the prices public now.
+- [ ] Partner package for "Friends of": number of places. The sponsor's site has no Friends of package; keep it or remove it.
 
 ## About Us (`/about`)
 
-- [ ] The facts strip shows "Years" and "Since" with no values. Pages > `/about` > facts.
+- [x] The facts strip: 14 years, since 2013, as on the sponsor's About page. Pages > `/about` > facts.
 - [ ] Team bios (all but Lola Shoneyin) and photos.
+- [ ] Nancy Sabo is removed from the team, following the sponsor's team list. Confirm.
 
 ## Media and press (`/media`, `/media/press`, `/media/gallery`)
 
