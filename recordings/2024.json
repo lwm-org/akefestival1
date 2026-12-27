@@ -1,12 +1,134 @@
 {
   "edition_year": 2024,
   "theme": "Finding Freedom",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi8uERAGPIO5c4tOZQu6zslO",
+  "count": 20,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "The Rest of You & An Angel’s Demise",
+      "url": "https://www.youtube.com/watch?v=Z2C-sfWkaB8",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "She Who Knows & The Incredible Dreams of Garba Dakaskus",
+      "url": "https://www.youtube.com/watch?v=qxa5VCSdZqI",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Broken: Not a Halal Love Story & The Bishop’s Prodigal Daughter",
+      "url": "https://www.youtube.com/watch?v=QUfN5AOZP-g",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "These Letters End in Tears & And Then He Sang a Lullaby",
+      "url": "https://www.youtube.com/watch?v=tEHA41YeQrw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "African Goth: The Djinn Waits a Hundred Years",
+      "url": "https://www.youtube.com/watch?v=XmIp_hLGU14",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Parlour Wife & The Stolen Daughter",
+      "url": "https://www.youtube.com/watch?v=InXIrcmyxhQ",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "We Were Girls Once, and Abi Dare’s sequel to The Girl with the Louding Voice",
+      "url": "https://www.youtube.com/watch?v=FZvLgh2Gb6M",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Maid and the Crocodile & The Smoke that Thunders",
+      "url": "https://www.youtube.com/watch?v=2g8c2Sx9azY",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "I’ll See You in Ijebu & Ugo and Sim Sim Learn about Down Syndrome",
+      "url": "https://www.youtube.com/watch?v=75NK1iPEx_c",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "For Such A Time As This & The Brevity of Beautiful Things",
+      "url": "https://www.youtube.com/watch?v=7Mu6DSUCpsM",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Curating Black Culture",
+      "url": "https://www.youtube.com/watch?v=96-vVrgBPBg",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Finding Freedom",
+      "url": "https://www.youtube.com/watch?v=JfRgyE8jgWE",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Spreading the Magic of Books and Reading",
+      "url": "https://www.youtube.com/watch?v=N0JQjcMr0Ug",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Documenting New Voices",
+      "url": "https://www.youtube.com/watch?v=eCAXbBCFbAM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "A Case for Democracy",
+      "url": "https://www.youtube.com/watch?v=jCJLQ4pNwjQ",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Let the Music Move You",
+      "url": "https://www.youtube.com/watch?v=-XxY0uILRgM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Demystifying Cancer",
+      "url": "https://www.youtube.com/watch?v=jPRP1wQCzMk",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Film Screening",
+      "url": "https://www.youtube.com/watch?v=Izcq25hdF4U",
+      "event_type": "Film",
+      "thumbnail": ""
+    },
+    {
+      "title": "Palm wine and Poetry",
+      "url": "https://www.youtube.com/watch?v=5JaFVN3Zw2M",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "Comedy and Music",
+      "url": "https://www.youtube.com/watch?v=YVCuOS_9CLs",
+      "event_type": "Music",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

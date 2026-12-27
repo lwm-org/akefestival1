@@ -1,12 +1,38 @@
 {
   "edition_year": 2018,
   "theme": "Fantastical Futures",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi_BsdalDzuW2SZRn1iuURd3",
+  "count": 4,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Ade Bantu",
+      "url": "https://www.youtube.com/watch?v=A3J4bP3MLuI",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Arit Okpo",
+      "url": "https://www.youtube.com/watch?v=LgO7SM34rgs",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bisi Adjapon",
+      "url": "https://www.youtube.com/watch?v=_w7yY1uZFGY",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bobo Omotayo",
+      "url": "https://www.youtube.com/watch?v=bZLcNinHrjQ",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

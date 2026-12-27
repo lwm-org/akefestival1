@@ -1,12 +1,176 @@
 {
   "edition_year": 2022,
   "theme": "Homecoming",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi-A4D64xISuG8vxbGr-0Pu_",
+  "count": 27,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Olaokun Soyinka, Wanjiru Koinange, Ayesha Attah",
+      "url": "https://www.youtube.com/watch?v=V_JNcBI9kew",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Kovie Biakolo, Howard French, Kojo Karam",
+      "url": "https://www.youtube.com/watch?v=v-3aIqhXQhk",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bisi Adjapon, Zukiswa Wanner",
+      "url": "https://www.youtube.com/watch?v=T9N9hQbHdjE",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ifedayo Agoro, Jennifer Nansubuga Makumbi",
+      "url": "https://www.youtube.com/watch?v=n3SsS_OgFBw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Omotoke Solarin-Sodara, Tendai Huchu",
+      "url": "https://www.youtube.com/watch?v=SP7V2u7rOik",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Amyn Bawa-Allah, Francesca Ekwuyasi, Aiwanose Odafen",
+      "url": "https://www.youtube.com/watch?v=dc7lItOdivs",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Alexandra Antwi-Boasiako, Umar Turaki, Nokuthula Mazibuko-Msimang",
+      "url": "https://www.youtube.com/watch?v=oO2lKp7SBX0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mohale Mashigo, Nnedi Okorafor",
+      "url": "https://www.youtube.com/watch?v=E1-Kq0XWIds",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Kenanao Phele, Khadija Abdalla Bajaber, Leye Adenle",
+      "url": "https://www.youtube.com/watch?v=NH8Bed7g9Ho",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Toni Kan, Celeste Mohammed, Chimeka Garricks",
+      "url": "https://www.youtube.com/watch?v=_W6scSpOrUU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "In Conversation With Abdulrazak Gurnah",
+      "url": "https://www.youtube.com/watch?v=vR0J5cbLv-g",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Navigating Vulnerability In A Macho World",
+      "url": "https://www.youtube.com/watch?v=nJ5913w-IeI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "New Approaches To Publishing And Distribution In Africa",
+      "url": "https://www.youtube.com/watch?v=hMSEHFClu8k",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Sauuti:The Making Of A Shared World Of African Science Fiction",
+      "url": "https://www.youtube.com/watch?v=qKxN2EdNLZM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Japa Vs Civic And Political Participation",
+      "url": "https://www.youtube.com/watch?v=x7mIacmlSvs",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "When The Lion Tells Its Tale: Who Gets To Tell African Stories?",
+      "url": "https://www.youtube.com/watch?v=J6oE1rUlKhU",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Does Africa Need A Sexual Revolution?",
+      "url": "https://www.youtube.com/watch?v=AzoMqB7bCro",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Art For Advancing Civic Participation",
+      "url": "https://www.youtube.com/watch?v=J-swRrEFfYM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Introducing New Ya Fiction From Across Africa",
+      "url": "https://www.youtube.com/watch?v=Po2R17dE9h0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Will We See Inclusive Economic Growth In Our Lifetime?",
+      "url": "https://www.youtube.com/watch?v=qWZX7EBW3wc",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "African Feminist Identities Across Generations",
+      "url": "https://www.youtube.com/watch?v=iIBTykbwi2M",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The King'S Horseman",
+      "url": "https://www.youtube.com/watch?v=E1ll1QVCAe0",
+      "event_type": "Film",
+      "thumbnail": ""
+    },
+    {
+      "title": "Palm Wine & Poetry",
+      "url": "https://www.youtube.com/watch?v=8F7ly_gBpws",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "Concert: Ade Bantu, Brymo, Adunni & Nefertiti, Ria Sean, Abeni Salawa",
+      "url": "https://www.youtube.com/watch?v=Rr69jbkkAwk",
+      "event_type": "Music",
+      "thumbnail": ""
+    },
+    {
+      "title": "Chess in Slum",
+      "url": "https://www.youtube.com/watch?v=jKe_iKHclhc",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "FAR FROM BEING A COUNTRY - Ade Bantu, Femi Elufowoju jr",
+      "url": "https://www.youtube.com/watch?v=s9nkWSpRLjA",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "LIFE AND TIMES SERIES | Kinna Likimani, Veronique Tadjo",
+      "url": "https://www.youtube.com/watch?v=78p4wpuzaOQ",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

@@ -1,12 +1,326 @@
 {
   "edition_year": 2020,
   "theme": "African Time",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi_7Gtvc8-2qBGJOpdZSc7wH",
+  "count": 52,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Echoes Across the Niger: Historical Tales of Contemporary Events | Olanrewaju Akinsola",
+      "url": "https://www.youtube.com/watch?v=60Vx3kyZG0I",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "This Skin We’re In | Desmond Cole",
+      "url": "https://www.youtube.com/watch?v=YR-qHc_TsBQ",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Way of the Junglepreneur | David O. Fasanya",
+      "url": "https://www.youtube.com/watch?v=ufckHDjL5hs",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Washington Black | Esi Edugyan",
+      "url": "https://www.youtube.com/watch?v=4_KhWf1jZN4",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Lote | Shola von Reinhold",
+      "url": "https://www.youtube.com/watch?v=m1r4s7dagPQ",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "That Reminds Me | Derek Owusu",
+      "url": "https://www.youtube.com/watch?v=zS6tbjaWSps",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Riot Baby | Tochi Onyebuchi",
+      "url": "https://www.youtube.com/watch?v=XkIbdUEnISo",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Love In Colour | Bolu Babalola",
+      "url": "https://www.youtube.com/watch?v=RKzvUgwSTe8",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Chiffon Trenches | André Leon Talley",
+      "url": "https://www.youtube.com/watch?v=v-UgQYxi_6g",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Back to Black: Retelling Black Radicalism for the 21st Century | Kehinde Andrews",
+      "url": "https://www.youtube.com/watch?v=r-iVxK7Nzdw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Girl With the Louding Voice | Abi Dare",
+      "url": "https://www.youtube.com/watch?v=fBkDDJ7oMds",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Luster | Raven Leilani",
+      "url": "https://www.youtube.com/watch?v=Krt2dkN19s0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Loin de Douala | Max Lobe",
+      "url": "https://www.youtube.com/watch?v=epymnSZ0Qao",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "We, the Scarred | Mukoma wa Ngugi",
+      "url": "https://www.youtube.com/watch?v=gzBXHmvgJhA",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Silver Sparrow | Tayari Jones",
+      "url": "https://www.youtube.com/watch?v=wWu2Q9H42wo",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Private Joys of Nnenna Maloney | Okechukwu Nzelu",
+      "url": "https://www.youtube.com/watch?v=8YQqJ9Q-ssU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ogadinma | Ukamaka Olisakwe",
+      "url": "https://www.youtube.com/watch?v=-xQ8UqDEsvU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tous tes Enfants Dispersés | Beata U Mairesse",
+      "url": "https://www.youtube.com/watch?v=TinR2XlDo0M",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dictionnaire enjoué des cultures africaines | Abdourahman Waberi",
+      "url": "https://www.youtube.com/watch?v=7AXWDiYSQAE",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Out of Darkness, Shining Light | Petina Gapah",
+      "url": "https://www.youtube.com/watch?v=A4FNfxWHBQc",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Hubris: A Brief Political History of the Nigerian Army | Akintunde Akinkunmi",
+      "url": "https://www.youtube.com/watch?v=s58BkCGIpUo",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Dragonfly Sea | Yvonne A. Owuor",
+      "url": "https://www.youtube.com/watch?v=Q1Oq_G-UACw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dreams and Assorted Nightmares | Abubakar Adam Ibrahim",
+      "url": "https://www.youtube.com/watch?v=fCNQ8oi6z30",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Shadow King | Maaza Mengiste",
+      "url": "https://www.youtube.com/watch?v=ly2PJEsaGNw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "‘The Place of Faith’ in a Health Crisis",
+      "url": "https://www.youtube.com/watch?v=ZNK0YKv2gP4",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Africa's Isms: Colourism and Racism",
+      "url": "https://www.youtube.com/watch?v=au_2by3Ph1k",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Media and Their Duty to Africa’s Youth",
+      "url": "https://www.youtube.com/watch?v=QuYZ_x0YUnI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Exploring the Life and Legacy of Winnie Mandela",
+      "url": "https://www.youtube.com/watch?v=2cj6QZmpE2c",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Harnessing Anger for Change",
+      "url": "https://www.youtube.com/watch?v=o-tCaw1V1DE",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Folktales Sans Moonlight: Writing for Today’s African Children",
+      "url": "https://www.youtube.com/watch?v=3yW7IZzH8dQ",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Why Africa Needs Feminist Giants",
+      "url": "https://www.youtube.com/watch?v=wYNdwR2JQMo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Experience v Energy: Filling the Vacuum of Leadership in Africa",
+      "url": "https://www.youtube.com/watch?v=RhSRDexBQE0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Writing Queer, Writing Black",
+      "url": "https://www.youtube.com/watch?v=zodLoXP9Bak",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "How Efficiently Can Technology Solve Africa’s Problems?",
+      "url": "https://www.youtube.com/watch?v=ayIcDCQvvWI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Social Media, the Truth, and the Threat of State Policing",
+      "url": "https://www.youtube.com/watch?v=Sa_Hk6Z_Xjo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Agba Meji: Yoruba Comedy on Social Media",
+      "url": "https://www.youtube.com/watch?v=AywFl66QDw8",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "When African History Meets Futurism",
+      "url": "https://www.youtube.com/watch?v=kmQsIzk4QpI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Emerging Technologies for Development in Africa",
+      "url": "https://www.youtube.com/watch?v=khFueKWtAxo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Publishing while Black",
+      "url": "https://www.youtube.com/watch?v=lXGOp8E7HmQ",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "A Cultural Response to Coronavirus in Africa",
+      "url": "https://www.youtube.com/watch?v=bSX8EV88ICI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Building Sustainable Cultural Institutions for Africa",
+      "url": "https://www.youtube.com/watch?v=huC6lKTtJBM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "“Esu is not Satan” and Other Entanglements – A New Anthology of Yoruba Deities",
+      "url": "https://www.youtube.com/watch?v=o_ngw6ouwqs",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Revolutionary Power of Sexual Pleasure",
+      "url": "https://www.youtube.com/watch?v=8gVoke9BKuo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dealing with a Post-COVID-19 Mental Health Crisis",
+      "url": "https://www.youtube.com/watch?v=a6HXKC3IF6Q",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Securing the Intellectual Property of Creative Africans",
+      "url": "https://www.youtube.com/watch?v=u-FkUzokKM4",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Decolonising Africa on Feminist Time",
+      "url": "https://www.youtube.com/watch?v=IzqmQJCxoQY",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Preserving Our Land for Our Children",
+      "url": "https://www.youtube.com/watch?v=Q_XvLmkt3yE",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Music to Our Ears: Chronicling Nigeria’s Music",
+      "url": "https://www.youtube.com/watch?v=I_giw-rXdy8",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Teeming African Youth: New Approaches to Tackling Unemployment",
+      "url": "https://www.youtube.com/watch?v=dfrwDCfFqP0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "A propos de traduction et de la circulation de nos œuvres French",
+      "url": "https://www.youtube.com/watch?v=4Hz6hdTZUOA",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Poetry | South Africa, Nigeria, Ghana, Senegal, Jamaica, UK, Uganda, and Sudan.",
+      "url": "https://www.youtube.com/watch?v=TLswrLNLTyQ",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "African Time",
+      "url": "https://www.youtube.com/watch?v=r3m75JDh5ww",
+      "event_type": "Music",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

@@ -43,9 +43,11 @@ Everything the source text leaves open, by page. Each line says where the answer
 
 ## Watch on demand (`/media/watch`)
 
-- [ ] Playlist link for each year, 2013 to 2025, and the number of recordings in every year (Recordings).
+- [x] Playlist links for 2017 to 2025 and the 229 recordings of 2016 to 2026 (title, link, event type), from Aké's YouTube channel (Recordings > each year > Recordings).
+- [ ] Playlist link for 2016 (two recordings, no playlist) and any recordings for 2013 to 2015: none on the channel.
 - [x] Placed: 2026 playlist `https://www.youtube.com/playlist?list=PLIQoT2R_0WG8`, from akefestival.org; confirm.
-- [ ] Featured recording link: "Opening ceremony" (Recordings > 2026 > Featured > Link).
+- [ ] Thumbnail for "There is Goodness Waiting at Home & The Lies We Tell": no programme card yet (the other 19 of 2026 use their cards).
+- [ ] Featured recording link, "Opening ceremony": placed `https://www.youtube.com/watch?v=Nv7RfcOaNNs`, the welcome ceremony recording the press stories cite. The redesign's Watch page still says it has no recording; confirm (Recordings > 2026 > Featured > Link).
 
 ## Aké London (`/london` and sub-pages)
 

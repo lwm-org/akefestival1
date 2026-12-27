@@ -1,12 +1,140 @@
 {
   "edition_year": 2023,
   "theme": "Blood Ties",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi_dJDmBJedXFw0XO1Khwnwf",
+  "count": 21,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Beata Mairesse Umubyeyi, Hemley Boum, Edwige Dro",
+      "url": "https://www.youtube.com/watch?v=_5ZlTthc7s0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Petina Gappah, Kinna Likimani",
+      "url": "https://www.youtube.com/watch?v=vfOolT-zVJU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=YcgDopw04Gk",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=oCUbTYRXKqw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=dVZBWyso6wU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=YRwTE0zOGr4",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=NM_Dn5NCubs",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bolu Babalola, Amyn Bawa-Allah",
+      "url": "https://www.youtube.com/watch?v=dFru47e0SPs",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=cS96Singd9Q",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=abvVXM75hx0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Book chat",
+      "url": "https://www.youtube.com/watch?v=Na2NF81HoUw",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Using Film to Drive Narrative Change in Africa",
+      "url": "https://www.youtube.com/watch?v=HuAOiQPiXhw",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "African Women in Publishing",
+      "url": "https://www.youtube.com/watch?v=jX0Uv2rONvg",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Impact of Artificial Intelligence on Africa",
+      "url": "https://www.youtube.com/watch?v=PjQlvrPycIo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Towards a Sustainable Publishing Industry in Africa",
+      "url": "https://www.youtube.com/watch?v=sdK5dXf7B-k",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Democratisation of Knowledge",
+      "url": "https://www.youtube.com/watch?v=-To7OJB3jO4",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "What’s Cooking in Nigeria’s Gender Wars",
+      "url": "https://www.youtube.com/watch?v=2CtUFG0oL0U",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Using Film to Drive Narrative Change in Africa",
+      "url": "https://www.youtube.com/watch?v=jTqOfQJPbhs",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "BTS and Conversation | Jagun Jagun with Femi Adebayo",
+      "url": "https://www.youtube.com/watch?v=5XrjomNAsTo",
+      "event_type": "Film",
+      "thumbnail": ""
+    },
+    {
+      "title": "Palm wine and Poetry",
+      "url": "https://www.youtube.com/watch?v=q0owY8RsJyA",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "BANTU Plays the Classics",
+      "url": "https://www.youtube.com/watch?v=c2NGeUVQo3k",
+      "event_type": "Music",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

@@ -1808,6 +1808,42 @@ collections:
       name: url
       required: false
       widget: string
+  - label: Recordings
+    name: items
+    required: false
+    widget: list
+    collapsed: true
+    summary: '{{fields.event_type}}: {{fields.title}}'
+    fields:
+    - label: Title
+      name: title
+      required: false
+      widget: string
+    - label: YouTube link
+      name: url
+      required: false
+      widget: string
+    - label: Event type
+      name: event_type
+      required: false
+      widget: select
+      options:
+      - Bookchats
+      - Panel discussions
+      - Conversations
+      - Film
+      - Poetry
+      - Music
+      - Bookstore
+      - Marketplace
+      - Eat the Book
+      - School visits
+      - Volunteers
+      - Interviews
+    - label: Thumbnail
+      name: thumbnail
+      required: false
+      widget: image
   - label: Text when not online yet
     name: not_yet_text
     required: false

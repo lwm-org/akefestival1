@@ -2,11 +2,133 @@
   "edition_year": 2026,
   "theme": "Native Intelligence",
   "playlist_url": "https://www.youtube.com/playlist?list=PLIQoT2R_0WG8",
-  "count": null,
+  "count": 20,
   "featured": {
     "title": "Opening ceremony",
     "description": "The opening of Aké Lagos 2026, Native Intelligence",
-    "url": ""
+    "url": "https://www.youtube.com/watch?v=Nv7RfcOaNNs"
   },
+  "items": [
+    {
+      "title": "Death of the Author & The Fist Of Memory",
+      "url": "https://www.youtube.com/watch?v=TNK0x_i-VM8",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/death-of-the-author-fist-of-memory.webp"
+    },
+    {
+      "title": "On Close Examination",
+      "url": "https://www.youtube.com/watch?v=3WpzRvlxwqc",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/on-close-examination.webp"
+    },
+    {
+      "title": "Seeking Sexual Freedom & Touched",
+      "url": "https://www.youtube.com/watch?v=9yPCuqHNgjI",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/seeking-sexual-freedom-touched.webp"
+    },
+    {
+      "title": "The Most Unremarkable Things & Grace",
+      "url": "https://www.youtube.com/watch?v=-k8K0jh5vcQ",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/unremarkable-things-grace.webp"
+    },
+    {
+      "title": "Season Of The Serpent & Heir of the Shadow",
+      "url": "https://www.youtube.com/watch?v=z5vTN6bmg5s",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/heir-of-the-shadow-season-of-the-serpent.webp"
+    },
+    {
+      "title": "There is Goodness Waiting at Home & The Lies We Tell",
+      "url": "https://www.youtube.com/watch?v=VPTAx6mYTL0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Comfort of Distant Stars & Mother/Land",
+      "url": "https://www.youtube.com/watch?v=LuU1XfSE47I",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/mother-land-distant-stars.webp"
+    },
+    {
+      "title": "Asantewaa Your Turn Now & Sanya",
+      "url": "https://www.youtube.com/watch?v=IGUj0kMiIGc",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/asantewaa-sanya.webp"
+    },
+    {
+      "title": "Ours & Where You Go, I Will Go",
+      "url": "https://www.youtube.com/watch?v=aBetDfpejuQ",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/ours-where-you-go.webp"
+    },
+    {
+      "title": "Communities Networks Ecosystems: Why they fail and how to build them",
+      "url": "https://www.youtube.com/watch?v=CAC4shrUliU",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/building-beyond-you-communities.webp"
+    },
+    {
+      "title": "It Comes In Waves & Whyteface",
+      "url": "https://www.youtube.com/watch?v=7cSGUN_rzWk",
+      "event_type": "Bookchats",
+      "thumbnail": "/images/watch/2026/whyteface-it-comes-in-waves.webp"
+    },
+    {
+      "title": "Granta Magazine – Nigerian Literature Now",
+      "url": "https://www.youtube.com/watch?v=eafVkA8pSIs",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/granta-nigerian-literature-now.webp"
+    },
+    {
+      "title": "Heroes of Our Own: Nigerian Comics and Animation Go Global",
+      "url": "https://www.youtube.com/watch?v=c5WHll53maw",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/heroes-of-our-own.webp"
+    },
+    {
+      "title": "Built to Last",
+      "url": "https://www.youtube.com/watch?v=tgT0E_T62bM",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/built-to-last.webp"
+    },
+    {
+      "title": "The State of Verse",
+      "url": "https://www.youtube.com/watch?v=61nXmYipMyo",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/state-of-verse.webp"
+    },
+    {
+      "title": "Memory, Myth and the Machine",
+      "url": "https://www.youtube.com/watch?v=hkWOIArPwGw",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/memory-myth-machine.webp"
+    },
+    {
+      "title": "The Future of Creative Work with Artificial Intelligence",
+      "url": "https://www.youtube.com/watch?v=qZRvfYSBnHI",
+      "event_type": "Panel discussions",
+      "thumbnail": "/images/watch/2026/future-of-creative-work-ai.webp"
+    },
+    {
+      "title": "How to Build a Library",
+      "url": "https://www.youtube.com/watch?v=T4OXwUzG-00",
+      "event_type": "Film",
+      "thumbnail": "/images/watch/2026/how-to-build-a-library.webp"
+    },
+    {
+      "title": "Palm Wine and Poetry",
+      "url": "https://www.youtube.com/watch?v=wZaXDgpN1fA",
+      "event_type": "Poetry",
+      "thumbnail": "/images/watch/2026/palm-wine-and-poetry.webp"
+    },
+    {
+      "title": "Savy Henry",
+      "url": "https://www.youtube.com/watch?v=OvVZQNy3X3c",
+      "event_type": "Music",
+      "thumbnail": "/images/watch/2026/savy-henry.webp"
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

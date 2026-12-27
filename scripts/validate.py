@@ -21,7 +21,7 @@ REQUIRED = {
     "guests": ["name", "role", "edition_year", "city", "bio", "book", "session_refs", "portrait"],
     "books": ["title", "author", "edition_year", "session_ref", "host", "cover", "blurb", "buy_url"],
     "review_issues": ["year", "volume", "price_ngn_minor", "cover_image", "cover_quote", "interviewee", "inside", "description_sentence", "buy_email"],
-    "recordings": ["edition_year", "theme", "playlist_url", "count", "featured", "not_yet_text"],
+    "recordings": ["edition_year", "theme", "playlist_url", "count", "featured", "items", "not_yet_text"],
     "posts": ["title", "date", "city", "excerpt", "image", "tags"],
     "press": ["kind", "title", "date", "summary", "file_url", "outlet"],
     "gallery": ["year", "title", "intro", "photos"],
@@ -51,6 +51,11 @@ ENUMS = {
     ("products", "category"): {"tee", "mug", "bottle", "keyholder", "review"},
     ("faqs", "group"): {"london", "press"},
 }
+EVENT_TYPES = {
+    "Bookchats", "Panel discussions", "Conversations", "Film", "Poetry", "Music",
+    "Bookstore", "Marketplace", "Eat the Book", "School visits", "Volunteers", "Interviews",
+}
+YOUTUBE_URL = re.compile(r"^https://www\.youtube\.com/watch\?v=[A-Za-z0-9_-]{11}$")
 BLOCK_TYPES = {"text", "cards", "cta", "form", "picture_slot", "table"}
 SKIP_DIRS = {".git", "public", "node_modules"}
 TEXT_EXT = (".json", ".md", ".yml", ".yaml", ".py", ".txt")
@@ -72,6 +77,30 @@ def frontmatter_keys(text):
         if m:
             keys.add(m.group(1))
     return keys, text[4:end]
+
+
+def check_youtube(rel, field, url):
+    if url and not YOUTUBE_URL.match(url):
+        problems.append(f"{rel}: '{field}' is not a YouTube watch link: {url}")
+
+
+def check_recordings(rel, data):
+    items = data.get("items")
+    if not isinstance(items, list):
+        problems.append(f"{rel}: 'items' must be a list")
+        return
+    if items and data.get("count") != len(items):
+        problems.append(f"{rel}: 'count' is {data.get('count')}, but there are {len(items)} items")
+    for n, item in enumerate(items, 1):
+        for k in ("title", "url", "event_type", "thumbnail"):
+            if k not in item:
+                problems.append(f"{rel}: item {n} missing field '{k}'")
+        if not item.get("url"):
+            problems.append(f"{rel}: item {n} has no 'url'")
+        check_youtube(rel, f"items[{n}].url", item.get("url", ""))
+        if item.get("event_type") not in EVENT_TYPES:
+            problems.append(f"{rel}: item {n} 'event_type' is '{item.get('event_type')}', expected one of {sorted(EVENT_TYPES)}")
+    check_youtube(rel, "featured.url", (data.get("featured") or {}).get("url", ""))
 
 
 def check_required(rel, keys, required):
@@ -108,6 +137,8 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
                 check_required(rel, data.keys(), SPECIAL[rel])
             elif collection in REQUIRED:
                 check_required(rel, data.keys(), REQUIRED[collection])
+                if collection == "recordings":
+                    check_recordings(rel, data)
                 for (coll, field), allowed in ENUMS.items():
                     if coll == collection and field in data and data[field] not in allowed:
                         problems.append(f"{rel}: '{field}' is '{data[field]}', expected one of {sorted(allowed)}")

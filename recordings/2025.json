@@ -1,12 +1,122 @@
 {
   "edition_year": 2025,
   "theme": "Reclaiming Truth",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi89dg--mFzD7v4rrSA-xojH",
+  "count": 18,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Pride and Joy & Wilderness of Mirrors",
+      "url": "https://www.youtube.com/watch?v=q9eoLsWXcdg",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Gas Light & The Crimson Vigilante",
+      "url": "https://www.youtube.com/watch?v=PVjXJ9duBvY",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tunde Onakoya, The Chess Champion",
+      "url": "https://www.youtube.com/watch?v=L91dYrdyv2I",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Sweet Heat & Hafsatu Bebe",
+      "url": "https://www.youtube.com/watch?v=XNtS44Y6rAk",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Bone River & Firstborn of the Sun",
+      "url": "https://www.youtube.com/watch?v=HsZIxNRLYWU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mrs Kuti",
+      "url": "https://www.youtube.com/watch?v=MkQLaU9Wdi8",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Lion’s Den & Let Me Liberate You",
+      "url": "https://www.youtube.com/watch?v=W_h9AxvTEdU",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dealing with the Dead & Congo Inc",
+      "url": "https://www.youtube.com/watch?v=3T2IsDdAG3E",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mainstream Media and the Loss of Trust",
+      "url": "https://www.youtube.com/watch?v=zWv7OURzFEA",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Global Media and Selective Empathy",
+      "url": "https://www.youtube.com/watch?v=1uT5S6ryJpo",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Why Speculative Fiction Matters",
+      "url": "https://www.youtube.com/watch?v=dSJbedTFe-4",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Children's Stories that Matter",
+      "url": "https://www.youtube.com/watch?v=F1Fq7XnL_pM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Whose Truth Is It Anyway?",
+      "url": "https://www.youtube.com/watch?v=15umn-OjTDg",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Rise of Romance",
+      "url": "https://www.youtube.com/watch?v=UkgsJM_C6GU",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "When Nigeria Happens",
+      "url": "https://www.youtube.com/watch?v=D--L-zIa08M",
+      "event_type": "Film",
+      "thumbnail": ""
+    },
+    {
+      "title": "Palm Wine and Poetry",
+      "url": "https://www.youtube.com/watch?v=BkcV8UjJJ3Y",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Recurrence",
+      "url": "https://www.youtube.com/watch?v=AGxSci_5ipY",
+      "event_type": "Music",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bernardine Evaristo",
+      "url": "https://www.youtube.com/watch?v=WZZO7fMA4bY",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

@@ -1,12 +1,74 @@
 {
   "edition_year": 2021,
   "theme": "Generational Discordance",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi8tzRU6BQTjHi_GfnhxW5Fh",
+  "count": 10,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Formation: The Making of Nigeria from Jihad to Amalgamation",
+      "url": "https://www.youtube.com/watch?v=DElDP8D54f0",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Gender & Feminism",
+      "url": "https://www.youtube.com/watch?v=31doZq-NJJg",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Wealth & Success",
+      "url": "https://www.youtube.com/watch?v=oUw72pr5814",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Spirituality & Religion",
+      "url": "https://www.youtube.com/watch?v=-jAxUcAv9Nk",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Politics & Activism",
+      "url": "https://www.youtube.com/watch?v=FB9hFMznIA4",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Navigating Manhood/Personhood",
+      "url": "https://www.youtube.com/watch?v=g7bGf3Lc-C8",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Out of the Shadows",
+      "url": "https://www.youtube.com/watch?v=qR9KipTRYQQ",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Love, Sex & Relationship",
+      "url": "https://www.youtube.com/watch?v=KJ8YLr2u8lA",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Consequences of Conspiracy Theories on Healthcare in Africa",
+      "url": "https://www.youtube.com/watch?v=RC8qLRurKjQ",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Taking Back Africa's Stolen Treasures",
+      "url": "https://www.youtube.com/watch?v=UPqSDxwoKFg",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

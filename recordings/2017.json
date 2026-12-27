@@ -1,12 +1,170 @@
 {
   "edition_year": 2017,
   "theme": "This F-Word",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi8Ql7hDVoQdpgwVCP4adhLk",
+  "count": 26,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Zukiswa Wanner",
+      "url": "https://www.youtube.com/watch?v=4T9r008tNWo",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Yolanda Mercy",
+      "url": "https://www.youtube.com/watch?v=29UkL2C53fQ",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tope Oshin",
+      "url": "https://www.youtube.com/watch?v=vcCqGoQ4xgM",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Pumla Gqola",
+      "url": "https://www.youtube.com/watch?v=_rfCQ-hlzTE",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tom Illube",
+      "url": "https://www.youtube.com/watch?v=6eRt21dcnYo",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Oreva Irri",
+      "url": "https://www.youtube.com/watch?v=mqYVnGRdNT8",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Maimouna Jallow",
+      "url": "https://www.youtube.com/watch?v=imGhaYJKAPk",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ojoma Ochai",
+      "url": "https://www.youtube.com/watch?v=30_8bRCgFpE",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Leyla Hussein",
+      "url": "https://www.youtube.com/watch?v=dsFVgDRK8Sw",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Kikelomo Woleosho",
+      "url": "https://www.youtube.com/watch?v=aC4gk3IG6dg",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Jessica Horn",
+      "url": "https://www.youtube.com/watch?v=ZXai-BK1awk",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Giles Foden",
+      "url": "https://www.youtube.com/watch?v=8FQe4ME05LA",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Hannah Azieb Pool",
+      "url": "https://www.youtube.com/watch?v=C07GvoHZZrg",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Femi Oyebode",
+      "url": "https://www.youtube.com/watch?v=3bGJ_8PRSCo",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ishmael Beah",
+      "url": "https://www.youtube.com/watch?v=HcMwcNM3CKs",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Isabella Akinseye",
+      "url": "https://www.youtube.com/watch?v=DCDMIRX8Wo8",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ifeoma Chukwuogo",
+      "url": "https://www.youtube.com/watch?v=NNs1yu4U-jk",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Henry Bassey",
+      "url": "https://www.youtube.com/watch?v=0Lk8f9jwL-k",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Esther Armah",
+      "url": "https://www.youtube.com/watch?v=uH_stLrGjLA",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Emmanuel Iduma",
+      "url": "https://www.youtube.com/watch?v=s0JT31gUQxE",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Diekara Oloruntoba",
+      "url": "https://www.youtube.com/watch?v=Xx6CCoIB_Cs",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Dayo Olopade",
+      "url": "https://www.youtube.com/watch?v=lVsmxxJHt64",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Charmaine Pereira",
+      "url": "https://www.youtube.com/watch?v=0--74aVHQfM",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "C J Obasi",
+      "url": "https://www.youtube.com/watch?v=gzVW0MnXBo4",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Amara Okolo",
+      "url": "https://www.youtube.com/watch?v=SMUzoSht8Xo",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    },
+    {
+      "title": "Adebola Williams",
+      "url": "https://www.youtube.com/watch?v=Iv8KZLekvwM",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

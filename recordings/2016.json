@@ -2,11 +2,25 @@
   "edition_year": 2016,
   "theme": "Beneath this Skin",
   "playlist_url": "",
-  "count": null,
+  "count": 2,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Panashe Chigumadzi and Chinelo Okparanta",
+      "url": "https://www.youtube.com/watch?v=JlQ8ayE0BME",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Teju Cole and Helon Habila",
+      "url": "https://www.youtube.com/watch?v=XinqXo9r3lo",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }

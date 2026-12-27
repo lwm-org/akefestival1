@@ -1,12 +1,188 @@
 {
   "edition_year": 2019,
   "theme": "Black Bodies and Grey Matter",
-  "playlist_url": "",
-  "count": null,
+  "playlist_url": "https://www.youtube.com/playlist?list=PLTaabSM9NNi9BLR_4ErIKuJpZtARdWz0E",
+  "count": 29,
   "featured": {
     "title": "",
     "description": "",
     "url": ""
   },
+  "items": [
+    {
+      "title": "Jumoke Verissimo",
+      "url": "https://www.youtube.com/watch?v=hh07w_kDrTM",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Abdourahman Waberi, Leila Aboulela",
+      "url": "https://www.youtube.com/watch?v=pvDqfX2mPpI",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Temi Oh, Wole Talabi",
+      "url": "https://www.youtube.com/watch?v=TI9PcwyQwzg",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Uzodinma Iweala, Thando Mgqolozana",
+      "url": "https://www.youtube.com/watch?v=K9DRFRzrpII",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Bernadine Evaristo, Nicole Dennis-Benn",
+      "url": "https://www.youtube.com/watch?v=5REoUBpt8iQ",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mohale Mashigo, Leye Adenle",
+      "url": "https://www.youtube.com/watch?v=H6gkvV4ftGk",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Tope Folarin, Bassey Ikpi",
+      "url": "https://www.youtube.com/watch?v=W5zQDUgPwSM",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Mona Eltahawy",
+      "url": "https://www.youtube.com/watch?v=Dhe646zJvgE",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Helon Habila",
+      "url": "https://www.youtube.com/watch?v=d8o3HVOgLAM",
+      "event_type": "Bookchats",
+      "thumbnail": ""
+    },
+    {
+      "title": "Intimacy and the Exploration of Self; New Nonfiction Writing",
+      "url": "https://www.youtube.com/watch?v=FUxedHfUc7s",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Demystifying Skin",
+      "url": "https://www.youtube.com/watch?v=XJpz0ueLVQI",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Fifty Years after Things Fall Apart",
+      "url": "https://www.youtube.com/watch?v=ZKuXvZ_9M70",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Making of a Graphic Novel",
+      "url": "https://www.youtube.com/watch?v=j9yzh8zjEh8",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Changing Shape of Corporate Africa",
+      "url": "https://www.youtube.com/watch?v=eQDaBWXXsVs",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Looking Back on Four Hundred Years Of Slavery",
+      "url": "https://www.youtube.com/watch?v=aCrlCR9O85I",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Teetering on the Brink Religious Extremism in Nigeria",
+      "url": "https://www.youtube.com/watch?v=Y74FH2ccBqE",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Panel Discussion Pan Africanism, A Fantasy?",
+      "url": "https://www.youtube.com/watch?v=crb38rHKO9w",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Scars, Body Modification & Self/Social Acceptance",
+      "url": "https://www.youtube.com/watch?v=_tyoVDM1Jx0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Eliminating Sexual Violence in Public/Private Places",
+      "url": "https://www.youtube.com/watch?v=pZb72eOi3BA",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Long of the Short Story",
+      "url": "https://www.youtube.com/watch?v=ZsDz8VUs2i0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Roots and Representation: Black Women in Film",
+      "url": "https://www.youtube.com/watch?v=CAfQGCQx7XY",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Yoruba; Linguistic Vehicle or Value System",
+      "url": "https://www.youtube.com/watch?v=-LF-HOzyqK0",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "A Ticking Time Bomb; Mental Health in Nigeria",
+      "url": "https://www.youtube.com/watch?v=Pm7Z3oX7yts",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Are Women Dominating African Speculative Fiction?",
+      "url": "https://www.youtube.com/watch?v=Y77ZLDy6v3E",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "What's Brewing in Nigeria Beverage Sector?",
+      "url": "https://www.youtube.com/watch?v=06iGVJCML5U",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "Historical Fiction for Today's Africa",
+      "url": "https://www.youtube.com/watch?v=J77OBKMQFaM",
+      "event_type": "Panel discussions",
+      "thumbnail": ""
+    },
+    {
+      "title": "The Poetry Event",
+      "url": "https://www.youtube.com/watch?v=5fziJxK-LT8",
+      "event_type": "Poetry",
+      "thumbnail": ""
+    },
+    {
+      "title": "Ake Concert 2019",
+      "url": "https://www.youtube.com/watch?v=5RE-Fxr_0Qs",
+      "event_type": "Music",
+      "thumbnail": ""
+    },
+    {
+      "title": "Life and Times Series (Tsitsi Dangarembga)",
+      "url": "https://www.youtube.com/watch?v=gwk1T-ALYrs",
+      "event_type": "Interviews",
+      "thumbnail": ""
+    }
+  ],
   "not_yet_text": "Recordings from Aké Lagos {year} aren’t on the YouTube channel yet."
 }
