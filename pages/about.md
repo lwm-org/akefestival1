@@ -114,21 +114,29 @@ blocks:
   address: Book Buzz Foundation, 34 Ajanaku Street, Off Salvation Road, Awuse Estate, Opebi, Ikeja, Lagos.
 - type: cards
   id: privacy
-  kicker: UK GDPR
+  kicker: Your details
   title: Privacy policy
-  lead: Text to be written and checked before launch.
+  lead: How Aké uses the details you give us, under Nigeria's Data Protection Act and UK GDPR. Last updated 21 December 2026.
   variant: ''
   source: ''
   filter: {}
   items:
+  - title: Who we are
+    body: Book Buzz Foundation, which organises Aké.
   - title: What we collect
-    body: Newsletter sign-ups, tickets and contact messages.
-  - title: Why we collect it
-    body: To send festival news, run ticketing and answer you.
+    body: Nothing through the forms, for now.
+  - title: Why we use it
+    body: To send news and answer you, once forms are on.
+  - title: Who helps us
+    body: Hosting, Google Fonts and YouTube.
+  - title: Cookies and storage
+    body: No cookies. Theme and cart stay in your browser.
   - title: How long we keep it
-    body: Kept only as long as it is needed, then deleted.
-  - title: Asking for deletion
-    body: How to ask for your details to be deleted.
+    body: Nothing is kept from the forms yet.
+  - title: Your rights
+    body: See, correct or delete your details.
+  - title: Changes to this policy
+    body: Updated before anything new is collected.
   buttons:
   - label: Privacy policy
     href: /privacy
