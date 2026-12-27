@@ -1707,6 +1707,10 @@ collections:
     name: buy_url
     required: false
     widget: string
+  - label: Book chat recording
+    name: recording_url
+    required: false
+    widget: string
   - label: Order
     name: order
     required: false

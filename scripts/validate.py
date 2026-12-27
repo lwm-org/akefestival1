@@ -19,7 +19,7 @@ REQUIRED = {
     "strands": ["id", "name", "short", "description", "order"],
     "sessions": ["title", "edition_year", "city", "strand_ref", "day", "start", "end", "people", "description", "recording_url", "status"],
     "guests": ["name", "role", "edition_year", "city", "bio", "book", "session_refs", "portrait"],
-    "books": ["title", "author", "edition_year", "session_ref", "host", "cover", "blurb", "buy_url"],
+    "books": ["title", "author", "edition_year", "session_ref", "host", "cover", "blurb", "buy_url", "recording_url"],
     "review_issues": ["year", "volume", "price_ngn_minor", "cover_image", "cover_quote", "interviewee", "inside", "description_sentence", "buy_email"],
     "recordings": ["edition_year", "theme", "playlist_url", "count", "featured", "items", "not_yet_text"],
     "posts": ["title", "date", "city", "excerpt", "image", "tags"],
@@ -139,6 +139,8 @@ for dirpath, dirnames, filenames in os.walk(ROOT):
                 check_required(rel, data.keys(), REQUIRED[collection])
                 if collection == "recordings":
                     check_recordings(rel, data)
+                if collection in ("books", "sessions"):
+                    check_youtube(rel, "recording_url", data.get("recording_url", ""))
                 for (coll, field), allowed in ENUMS.items():
                     if coll == collection and field in data and data[field] not in allowed:
                         problems.append(f"{rel}: '{field}' is '{data[field]}', expected one of {sorted(allowed)}")

@@ -31,14 +31,17 @@ Everything the source text leaves open, by page. Each line says where the answer
 - [ ] Programme slots marked "To be added": Thu 19 Nov 10:00, 12:30, 15:30; Fri 20 Nov 10:00, 14:00; Sat 21 Nov 11:15.
 - [ ] Day and time for the ten book chats named under Festival books, The Future of Creative Work with Artificial Intelligence panel and the Opening ceremony (Programme sessions, status *unscheduled*).
 - [ ] The 2026 programme PDF ("coming soon").
-- [ ] Recording link for every other 2026 session. These four, published on akefestival.org, are placed; confirm them:
+- [x] Recording links for the 2026 sessions. These four, published on akefestival.org, were placed first; confirm them:
   - Book chat, Shae Primus and Nana Darkoa Sekyiamah: `https://www.youtube.com/watch?v=9yPCuqHNgjI` (placed)
   - Heroes Of Our Own panel: `https://www.youtube.com/watch?v=c5WHll53maw` (placed)
   - Music, Savy Henry: `https://www.youtube.com/watch?v=OvVZQNy3X3c` (placed)
   - Book chat, Nnedi Okorafor and Wole Talabi: `https://www.youtube.com/watch?v=TNK0x_i-VM8` (placed)
+- [x] Eleven more placed from Aké’s 2026 playlist: nine book chats, The Future of Creative Work with Artificial Intelligence, and the Opening ceremony (`Nv7RfcOaNNs`, the welcome ceremony the press stories cite; confirm).
+- [ ] The Bone River & Firstborn of the Sun: the session, both books and the redesign disagree on the year. Aké's channel has the book chat in the 2025 playlist (`https://www.youtube.com/watch?v=HsZIxNRLYWU`), and the redesign lists both books as 2025. The link is on both books; the 2026 session has none until the year is settled.
 - [ ] Venue page: "{minutes} from Murtala Muhammed International Airport" and "{number} hotels". The welcome paragraph says "twelve minutes" and spells the airport "Murtala Mohammed"; pick one spelling.
 - [ ] Hotel websites, walking minutes ("{n} min walk") and The Classio Hotel's email (Venues > Silkwood Hotel Ikeja > Hotels).
-- [ ] Book covers (18) and buy links (Festival books).
+- [x] Book chat recording link on all 18 festival books (Festival books > Book chat recording).
+- [ ] Buy links for the 18 festival books (Festival books > Buy link): the redesign gives none.
 - [ ] Partner kind (sponsor or partner) is not stated; all are listed as partners.
 
 ## Watch on demand (`/media/watch`)
