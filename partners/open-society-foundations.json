@@ -3,11 +3,12 @@
   "kind": "partner",
   "city": "lagos",
   "logo": {
-    "image": "",
+    "image": "/images/partners/osf.png",
     "caption": "Open Society Foundations",
     "credit": ""
   },
   "url": "",
   "blurb": "",
-  "order": 6
+  "order": 6,
+  "logo_ink": "/images/partners/osf-ink.png"
 }

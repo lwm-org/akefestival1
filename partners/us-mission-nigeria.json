@@ -3,11 +3,12 @@
   "kind": "partner",
   "city": "lagos",
   "logo": {
-    "image": "",
+    "image": "/images/partners/us-mission.png",
     "caption": "U.S. Mission Nigeria",
     "credit": ""
   },
   "url": "",
   "blurb": "",
-  "order": 4
+  "order": 4,
+  "logo_ink": "/images/partners/us-mission-ink.png"
 }

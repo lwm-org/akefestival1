@@ -3,11 +3,12 @@
   "kind": "partner",
   "city": "lagos",
   "logo": {
-    "image": "",
+    "image": "/images/partners/british-council-supported.png",
     "caption": "British Council",
     "credit": ""
   },
   "url": "",
   "blurb": "",
-  "order": 3
+  "order": 3,
+  "logo_ink": "/images/partners/british-council-supported-ink.png"
 }

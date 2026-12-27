@@ -3,11 +3,12 @@
   "kind": "partner",
   "city": "lagos",
   "logo": {
-    "image": "",
+    "image": "/images/partners/lasg.png",
     "caption": "Lagos State Government",
     "credit": ""
   },
   "url": "",
   "blurb": "",
-  "order": 8
+  "order": 8,
+  "logo_ink": "/images/partners/lasg-ink.png"
 }
